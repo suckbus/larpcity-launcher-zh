@@ -1,0 +1,4544 @@
+diff --git a/apps/launcher/assets/mods-catalog.json b/apps/launcher/assets/mods-catalog.json
+index 907352c..248607f 100644
+--- a/apps/launcher/assets/mods-catalog.json
++++ b/apps/launcher/assets/mods-catalog.json
+@@ -1,330 +1,332 @@
+ {
+-  "about": "Links to mods made by other people, for the Browse tab of the Mods page. Links only: the launcher downloads and installs none of them. Every address is the author's own page on one of the hosts listed here.",
+-  "hosts": ["github.com"],
++  "about": "由其他玩家制作的模组链接，用于模组页面的“浏览模组”标签。这里只提供链接：启动器不会下载或安装其中任何一个。所有地址均为作者在下列网站上自己的页面。",
++  "hosts": [
++    "github.com"
++  ],
+   "categories": [
+-    "Script hooks and loaders",
+-    "Quality of life",
+-    "Graphics",
+-    "Interface and HUD",
+-    "Controllers and input",
+-    "Performance and diagnostics",
+-    "Camera",
+-    "Gameplay",
+-    "Audio",
+-    "Subtitles",
+-    "Trainers and mod menus"
++    "脚本钩子与加载器",
++    "体验优化",
++    "画面",
++    "界面与 HUD",
++    "手柄与输入",
++    "性能与诊断",
++    "镜头",
++    "玩法",
++    "音频",
++    "字幕",
++    "修改器与模组菜单"
+   ],
+   "mods": [
+     {
+       "name": "ViceHook",
+       "author": "0x000NULL",
+       "url": "https://github.com/0x000NULL/vicehook",
+-      "category": "Script hooks and loaders",
++      "category": "脚本钩子与加载器",
+       "licence": "MIT",
+-      "about": "Script hook and loader for .asi and Lua plugins. Many mods listed here need it.",
+-      "note": "Its installer offers to add a mod menu. For a plain install choose none: install.bat -Menu None"
++      "about": "用于 .asi 和 Lua 插件的脚本钩子与加载器。此处列出的许多模组都需要它。",
++      "note": "其安装程序会询问是否添加模组菜单。普通安装请选择不要：install.bat -Menu None"
+     },
+     {
+       "name": "VISE",
+       "author": "letilav0",
+       "url": "https://github.com/letilav0/VISE",
+-      "category": "Script hooks and loaders",
++      "category": "脚本钩子与加载器",
+       "licence": "MIT",
+-      "about": "Script extender: Luau scripts, C and C++ plugins, data and texture overrides.",
+-      "note": "Its installer offers a menu choice: pick None in Install-VISE.cmd for a plain install. It installs beside larp.exe, so \"Start without any mods\" does not switch it off."
++      "about": "脚本扩展器：支持 Luau 脚本、C 和 C++ 插件，以及数据与纹理覆盖。",
++      "note": "其安装程序会提供菜单选项：普通安装请在 Install-VISE.cmd 中选择 None。它安装在 larp.exe 旁，因此“不加载任何模组启动”不会将其关闭。"
+     },
+     {
+       "name": "x3GPS",
+       "author": "Alexr03",
+       "url": "https://github.com/Alexr03/x3GPS",
+-      "category": "Quality of life",
++      "category": "体验优化",
+       "licence": "MIT",
+-      "about": "Better GPS navigation: chevrons on the road and routing."
++      "about": "更好的 GPS 导航：道路上的箭头指示和路线规划。"
+     },
+     {
+       "name": "Rotating Quicksave",
+       "author": "JiggsNephron",
+       "url": "https://github.com/JiggsNephron/rotating-quicksave",
+-      "category": "Quality of life",
++      "category": "体验优化",
+       "licence": "GPL-3.0",
+-      "about": "Quicksave on F6, optional timed autosave and a rotating save history.",
+-      "note": "It writes to the save folder: back up your saves first."
++      "about": "按 F6 快速存档，可选的定时自动存档，以及循环保留的存档历史。",
++      "note": "它会写入存档文件夹：请先备份存档。"
+     },
+     {
+       "name": "NativeQuit",
+       "author": "0xAuro",
+       "url": "https://github.com/0xAuro/NativeQuit",
+-      "category": "Quality of life",
++      "category": "体验优化",
+       "licence": "GPL-3.0",
+       "needs": "VISE",
+-      "about": "Adds Quit Game to the pause menu, with a confirmation."
++      "about": "在暂停菜单中添加“退出游戏”，并带确认提示。"
+     },
+     {
+       "name": "CompletionistVI",
+       "author": "bigFloofster",
+       "url": "https://github.com/bigFloofster/completionistVI",
+-      "category": "Quality of life",
++      "category": "体验优化",
+       "licence": "MIT",
+       "needs": "VISE",
+-      "about": "In-game completion menu: what is left, where it is, and a route."
++      "about": "游戏内完成度菜单：还差什么、在哪里，以及路线。"
+     },
+     {
+       "name": "Persistent Cars",
+       "author": "affifuddin-hazam",
+       "url": "https://github.com/affifuddin-hazam/persistent-cars",
+-      "category": "Quality of life",
++      "category": "体验优化",
+       "licence": "GPL-3.0",
+       "needs": "ViceHook",
+-      "about": "Kept cars come back to your safehouse with their parts."
++      "about": "保留的车辆会带着改装部件回到你的安全屋。"
+     },
+     {
+       "name": "hdr-larp",
+       "author": "sov87",
+       "url": "https://github.com/sov87/hdr-larp",
+-      "category": "Graphics",
++      "category": "画面",
+       "licence": "GPL-3.0",
+-      "needs": "ReShade 6.8 or newer with add-on support",
+-      "about": "ReShade add-on that turns on and fixes HDR10 and scRGB output."
++      "needs": "ReShade 6.8 或更新版本（需支持插件）",
++      "about": "启用并修复 HDR10 和 scRGB 输出的 ReShade 插件。"
+     },
+     {
+       "name": "No Filter",
+       "author": "keiranross",
+       "url": "https://github.com/keiranross/nofilter",
+-      "category": "Graphics",
++      "category": "画面",
+       "licence": "GPL-3.0",
+       "needs": "VISE",
+-      "about": "Removes the screen vignette and the yellow-green tint, each with its own switch."
++      "about": "去除屏幕暗角和偏黄绿色调，可分别开关。"
+     },
+     {
+       "name": "VIbrant",
+       "author": "properrrr",
+       "url": "https://github.com/properrrr/VIbrant",
+-      "category": "Graphics",
++      "category": "画面",
+       "licence": "GPL-3.0",
+       "needs": "VISE",
+-      "about": "Emergency-light patterns, light spill on the surroundings and siren control."
++      "about": "警灯闪烁模式、周围环境的光照溢出以及警笛控制。"
+     },
+     {
+       "name": "VI-CopBlips",
+       "author": "IkBrian",
+       "url": "https://github.com/IkBrian/VI-CopBlips",
+-      "category": "Interface and HUD",
++      "category": "界面与 HUD",
+       "licence": "MIT",
+-      "about": "Puts police dots back on the minimap.",
+-      "note": "It comes as two builds. Install only one of them."
++      "about": "把小地图上的警察标记加回来。",
++      "note": "它提供两种构建，只安装其中一种即可。"
+     },
+     {
+       "name": "SumoNoir Achievements",
+       "author": "Sumo1433",
+       "url": "https://github.com/Sumo1433/SumoNoir-Achievements",
+-      "category": "Interface and HUD",
+-      "licence": "MIT (code)",
+-      "about": "Unlock notices, a progress list and a completion checklist in the game."
++      "category": "界面与 HUD",
++      "licence": "MIT（代码）",
++      "about": "游戏内的解锁提示、进度列表和完成清单。"
+     },
+     {
+       "name": "Local Achievements",
+       "author": "Kindeeer",
+       "url": "https://github.com/Kindeeer/local-achievements",
+-      "category": "Interface and HUD",
++      "category": "界面与 HUD",
+       "licence": "GPL-3.0",
+-      "about": "Achievements, a completion checklist and a map with photos of places."
++      "about": "成就、完成清单，以及带地点照片的地图。"
+     },
+     {
+       "name": "Meritline",
+       "author": "iamdopamine",
+       "url": "https://github.com/iamdopamine/Meritline",
+-      "category": "Interface and HUD",
+-      "licence": "No licence stated",
+-      "about": "Achievement overlay.",
+-      "note": "It updates itself from its own releases page."
++      "category": "界面与 HUD",
++      "licence": "未声明许可",
++      "about": "成就叠加显示。",
++      "note": "它会从自己的发布页面自动更新。"
+     },
+     {
+       "name": "Side Mission Markers",
+       "author": "Peron4TheWin",
+       "url": "https://github.com/Peron4TheWin/SideMissionMarkers",
+-      "category": "Interface and HUD",
++      "category": "界面与 HUD",
+       "licence": "MIT",
+       "needs": "ViceHook",
+-      "about": "Side-mission markers with description cards on the map."
++      "about": "地图上的支线任务标记及说明卡片。"
+     },
+     {
+       "name": "ImpulseTriggersVI",
+       "author": "okone1995",
+       "url": "https://github.com/okone1995/ImpulseTriggersVI",
+-      "category": "Controllers and input",
++      "category": "手柄与输入",
+       "licence": "GPL-3.0",
+-      "about": "Xbox controller impulse-trigger haptics for braking, traction, gear shifts and impacts."
++      "about": "为 Xbox 手柄提供刹车、抓地、换挡和碰撞的脉冲扳机触觉反馈。"
+     },
+     {
+       "name": "gVIro Aim",
+       "author": "SixEyedVixen",
+       "url": "https://github.com/SixEyedVixen/gVIro-Aim",
+-      "category": "Controllers and input",
++      "category": "手柄与输入",
+       "licence": "GPL-3.0",
+-      "about": "Gyro aiming and tilt steering for DualShock 4, DualSense and other motion controllers."
++      "about": "为 DualShock 4、DualSense 及其他体感手柄提供陀螺仪瞄准和倾斜转向。"
+     },
+     {
+       "name": "WheelFFB",
+       "author": "gorys4121",
+       "url": "https://github.com/gorys4121/Larp-FFB-mod",
+-      "category": "Controllers and input",
+-      "licence": "No licence stated",
+-      "about": "Steering wheel, pedals, H-shifter, force feedback and a cockpit camera."
++      "category": "手柄与输入",
++      "licence": "未声明许可",
++      "about": "方向盘、踏板、H 档换挡、力反馈和驾驶舱视角。"
+     },
+     {
+       "name": "ViceCrash",
+       "author": "PEVsufferer",
+       "url": "https://github.com/PEVsufferer/ViceCrash",
+-      "category": "Performance and diagnostics",
++      "category": "性能与诊断",
+       "licence": "GPL-3.0",
+-      "about": "Crash catcher that names the faulting mod, with a viewer for graphics-device crash reports."
++      "about": "崩溃捕获工具，可指出出错的模组，并附带显卡设备崩溃报告查看器。"
+     },
+     {
+       "name": "ViceMon",
+       "author": "PEVsufferer",
+       "url": "https://github.com/PEVsufferer/ViceMon",
+-      "category": "Performance and diagnostics",
++      "category": "性能与诊断",
+       "licence": "GPL-3.0",
+-      "about": "Frame-pacing and video-memory overlay, with benchmark logs as CSV."
++      "about": "帧时间和显存占用叠加显示，可将基准测试日志导出为 CSV。"
+     },
+     {
+       "name": "fp-drivecam",
+       "author": "reqlay",
+       "url": "https://github.com/reqlay/fp-drivecam",
+-      "category": "Camera",
++      "category": "镜头",
+       "licence": "MIT",
+-      "about": "Dynamic first-person driving camera."
++      "about": "动态第一人称驾驶镜头。"
+     },
+     {
+       "name": "Simple Camera",
+       "author": "crxhvrd",
+       "url": "https://github.com/crxhvrd/simplecameraVI",
+-      "category": "Camera",
++      "category": "镜头",
+       "licence": "MIT",
+-      "needs": "ViceHook or VISE",
+-      "about": "Camera tweaks: field of view and offsets."
++      "needs": "ViceHook 或 VISE",
++      "about": "镜头调整：视野范围和偏移。"
+     },
+     {
+       "name": "ViceCam",
+       "author": "PEVsufferer",
+       "url": "https://github.com/PEVsufferer/ViceCam",
+-      "category": "Camera",
++      "category": "镜头",
+       "licence": "GPL-3.0",
+-      "about": "Free camera, saved photo positions and scripted benchmark tours."
++      "about": "自由镜头、保存拍照位置以及脚本化的基准测试路线。"
+     },
+     {
+       "name": "x3Inferno",
+       "author": "Alexr03",
+       "url": "https://github.com/Alexr03/x3Inferno",
+-      "category": "Gameplay",
++      "category": "玩法",
+       "licence": "MIT",
+-      "about": "Better aircraft crash effects."
++      "about": "更真实的飞机坠毁效果。"
+     },
+     {
+       "name": "Help Me!",
+       "author": "keiranross",
+       "url": "https://github.com/keiranross/HelpMe",
+-      "category": "Gameplay",
++      "category": "玩法",
+       "licence": "GPL-3.0",
+       "needs": "VISE",
+-      "about": "Call police, fire or an ambulance from the in-game phone."
++      "about": "用游戏内手机呼叫警察、消防或救护车。"
+     },
+     {
+       "name": "Sorry Officer!",
+       "author": "keiranross",
+       "url": "https://github.com/keiranross/SorryOfficer",
+-      "category": "Gameplay",
++      "category": "玩法",
+       "licence": "GPL-3.0",
+       "needs": "VISE",
+-      "about": "Police pull you over for speeding and for running red lights."
++      "about": "超速或闯红灯时警察会拦停你。"
+     },
+     {
+       "name": "lightbar",
+       "author": "keiranross",
+       "url": "https://github.com/keiranross/lightbar",
+-      "category": "Gameplay",
++      "category": "玩法",
+       "licence": "GPL-3.0",
+       "needs": "VISE",
+-      "about": "Staged emergency lights and siren on police vehicles."
++      "about": "警车上的分阶段警灯与警笛。"
+     },
+     {
+       "name": "Real Garages VI",
+       "author": "korpsicle",
+       "url": "https://github.com/korpsicle/real-garages-vi",
+-      "category": "Gameplay",
++      "category": "玩法",
+       "licence": "MIT",
+-      "needs": "VISE and its phone-kit plugin",
+-      "about": "Buy lots and garages through a company system."
++      "needs": "VISE 及其 phone-kit 插件",
++      "about": "通过公司系统购买地块和车库。"
+     },
+     {
+       "name": "Fight Club VI",
+       "author": "eyedeuh",
+       "url": "https://github.com/eyedeuh/Fight-Club-VI",
+-      "category": "Gameplay",
+-      "licence": "All rights reserved",
++      "category": "玩法",
++      "licence": "保留所有权利",
+       "needs": "ViceHook",
+-      "about": "Underground fight nights with a title belt."
++      "about": "带冠军腰带的地下拳赛之夜。"
+     },
+     {
+       "name": "Spotify Radio",
+       "author": "alexguale0508",
+       "url": "https://github.com/alexguale0508/LARP-SpotifyRadio",
+-      "category": "Audio",
++      "category": "音频",
+       "licence": "GPL-3.0",
+-      "needs": "ViceHook or VISE",
+-      "about": "Spotify, YouTube Music and local files as an in-game radio station, with spatial audio.",
+-      "note": "It installs through its own setup program."
++      "needs": "ViceHook 或 VISE",
++      "about": "将 Spotify、YouTube Music 和本地文件作为游戏内电台播放，支持空间音频。",
++      "note": "它需要通过自己的安装程序安装。"
+     },
+     {
+       "name": "KeepHeadphones",
+       "author": "realdegrees",
+       "url": "https://github.com/realdegrees/KeepHeadphones",
+-      "category": "Audio",
++      "category": "音频",
+       "licence": "MIT",
+       "needs": "VISE",
+-      "about": "Keeps headphones on in vehicles that have a radio."
++      "about": "在带收音机的载具中保持耳机播放。"
+     },
+     {
+       "name": "VolumeTiers",
+       "author": "realdegrees",
+       "url": "https://github.com/realdegrees/VolumeTiers",
+-      "category": "Audio",
++      "category": "音频",
+       "licence": "MIT",
+       "needs": "VISE",
+-      "about": "Low, medium and high volume for radios and headphones."
++      "about": "为收音机和耳机提供低、中、高三档音量。"
+     },
+     {
+       "name": "Radio Volume Control",
+       "author": "SpurgtFuglen",
+       "url": "https://github.com/SpurgtFuglen/Radio-Volume-Control",
+-      "category": "Audio",
++      "category": "音频",
+       "licence": "MIT",
+-      "about": "Volume control for the car radio.",
+-      "note": "It installs as winmm.dll beside larp.exe. Only one mod can use that file name."
++      "about": "车载收音机的音量控制。",
++      "note": "它以 winmm.dll 的形式安装在 larp.exe 旁，同一文件名只能被一个模组使用。"
+     },
+     {
+       "name": "radio-subs",
+       "author": "Kronik19",
+       "url": "https://github.com/Kronik19/radio-subs",
+-      "category": "Subtitles",
++      "category": "字幕",
+       "licence": "GPL-3.0",
+-      "about": "Subtitles for radio talk shows."
++      "about": "电台访谈节目的字幕。"
+     },
+     {
+       "name": "GameSub Overlay",
+       "author": "jimokulou2-ops",
+       "url": "https://github.com/jimokulou2-ops/gamesub-overlay",
+-      "category": "Subtitles",
++      "category": "字幕",
+       "licence": "GPL-3.0",
+-      "about": "Subtitles found by matching the game's audio. A separate program, not a mod file."
++      "about": "通过匹配游戏音频生成字幕。它是独立程序，不是模组文件。"
+     },
+     {
+       "name": "Kerosene",
+       "author": "ACDevkit",
+       "url": "https://github.com/ACDevkit/Kerosene",
+-      "category": "Trainers and mod menus",
++      "category": "修改器与模组菜单",
+       "licence": "MIT",
+-      "about": "Trainer and mod menu. For single-player use."
++      "about": "修改器和模组菜单，仅限单人游戏使用。"
+     }
+   ]
+ }
+diff --git a/apps/launcher/src/core/achievements.rs b/apps/launcher/src/core/achievements.rs
+index ddc7b71..9c5b684 100644
+--- a/apps/launcher/src/core/achievements.rs
++++ b/apps/launcher/src/core/achievements.rs
+@@ -25,7 +25,7 @@ impl Achievement {
+     pub fn title(&self) -> String {
+         self.name
+             .clone()
+-            .unwrap_or_else(|| format!("Achievement {}", self.id))
++            .unwrap_or_else(|| format!("成就 {}", self.id))
+     }
+ }
+ 
+diff --git a/apps/launcher/src/core/config.rs b/apps/launcher/src/core/config.rs
+index 01222b2..c8fc951 100644
+--- a/apps/launcher/src/core/config.rs
++++ b/apps/launcher/src/core/config.rs
+@@ -193,8 +193,8 @@ pub enum Unreadable {
+ impl std::fmt::Display for Unreadable {
+     fn fmt(&self, f: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {
+         match self {
+-            Unreadable::Io(e) => write!(f, "it could not be read ({e})"),
+-            Unreadable::Invalid(e) => write!(f, "it could not be understood ({e})"),
++            Unreadable::Io(e) => write!(f, "无法读取（{e}）"),
++            Unreadable::Invalid(e) => write!(f, "无法解析（{e}）"),
+         }
+     }
+ }
+@@ -271,7 +271,7 @@ pub fn load_own<T: Default + for<'de> Deserialize<'de>>(path: &Path, what: &str)
+     let (problem, may_write) = match &why {
+         Unreadable::Io(_) => (
+             format!(
+-                "The file with the launcher's {what}, {shown}, is there, but {why}. Close whatever holds that file and start the launcher again. Until then the defaults are used and changes are not saved, so the file stays as it is."
++                "启动器的{what}文件 {shown} 存在，但{why}。请关闭占用该文件的程序并重新启动启动器。在此之前将使用默认值且不保存更改，文件保持原样。"
+             ),
+             false,
+         ),
+@@ -280,14 +280,14 @@ pub fn load_own<T: Default + for<'de> Deserialize<'de>>(path: &Path, what: &str)
+             match std::fs::copy(path, &copy) {
+                 Ok(_) => (
+                     format!(
+-                        "The file with the launcher's {what}, {shown}, is there, but {why}. The defaults are used instead. The file as it was is kept as {}.",
++                        "启动器的{what}文件 {shown} 存在，但{why}。将改用默认值，原文件已保留为 {}。",
+                         copy.display()
+                     ),
+                     true,
+                 ),
+                 Err(e) => (
+                     format!(
+-                        "The file with the launcher's {what}, {shown}, is there, but {why}, and no copy of the file could be made ({e}). The defaults are used and changes are not saved, so the file stays as it is."
++                        "启动器的{what}文件 {shown} 存在，但{why}，且无法创建该文件的副本（{e}）。将使用默认值且不保存更改，文件保持原样。"
+                     ),
+                     false,
+                 ),
+@@ -320,7 +320,7 @@ impl Config {
+     /// As `load`, and says when the file was there and gave nothing, and whether
+     /// the settings may be saved over it (see `load_own`).
+     pub fn load_checked(dirs: &AppDirs) -> Loaded<Self> {
+-        let mut loaded: Loaded<Config> = load_own(&dirs.config_file(), "settings");
++        let mut loaded: Loaded<Config> = load_own(&dirs.config_file(), "设置");
+         loaded.value = loaded.value.checked();
+         loaded
+     }
+diff --git a/apps/launcher/src/core/discord.rs b/apps/launcher/src/core/discord.rs
+index da47eef..de73624 100644
+--- a/apps/launcher/src/core/discord.rs
++++ b/apps/launcher/src/core/discord.rs
+@@ -19,7 +19,7 @@ pub fn read_frame(stream: &mut (impl Read + ?Sized)) -> std::io::Result<(u32, St
+     stream.read_exact(&mut head)?;
+     let len = u32::from_le_bytes([head[4], head[5], head[6], head[7]]) as usize;
+     if len > 1 << 20 {
+-        return Err(std::io::Error::other("frame too large"));
++        return Err(std::io::Error::other("帧过大"));
+     }
+     let mut body = vec![0u8; len];
+     stream.read_exact(&mut body)?;
+@@ -80,7 +80,7 @@ impl Presence {
+             .filter_map(|v| std::env::var_os(v))
+             .map(std::path::PathBuf::from)
+             .chain([std::path::PathBuf::from("/tmp")]);
+-        let mut last = std::io::Error::other("no Discord pipe");
++        let mut last = std::io::Error::other("没有 Discord 管道");
+         for dir in dirs {
+             for sub in ["", "app/com.discordapp.Discord", "snap.discord"] {
+                 match std::os::unix::net::UnixStream::connect(
+@@ -101,24 +101,24 @@ impl Presence {
+     pub fn connect(client_id: &str) -> Result<Presence, String> {
+         if !valid_client_id(client_id) {
+             return Err(
+-                "Rich presence needs a Discord application ID (digits only) in Settings.".into(),
++                "Discord 动态状态需要在设置中填写 Discord 应用 ID（仅数字）。".into(),
+             );
+         }
+         let mut pipe = (0..10)
+             .find_map(|slot| Self::open(slot).ok())
+-            .ok_or("Discord is not running.")?;
++            .ok_or("Discord 未运行。")?;
+         Self::over(&mut *pipe, client_id)?;
+         Ok(Presence { pipe, nonce: 0 })
+     }
+ 
+     fn over(pipe: &mut dyn Pipe, client_id: &str) -> Result<(), String> {
+-        let io = |e: std::io::Error| format!("Discord did not answer: {e}");
++        let io = |e: std::io::Error| format!("Discord 没有响应：{e}");
+         pipe.write_all(&frame(0, &handshake_json(client_id)))
+             .map_err(io)?;
+         pipe.flush().map_err(io)?;
+         let (op, body) = read_frame(pipe).map_err(io)?;
+         if op == 2 {
+-            return Err(format!("Discord refused the application ID: {body}"));
++            return Err(format!("Discord 拒绝了这个应用 ID：{body}"));
+         }
+         Ok(())
+     }
+@@ -127,7 +127,7 @@ impl Presence {
+         self.pipe
+             .write_all(&frame(1, json))
+             .and_then(|_| self.pipe.flush())
+-            .map_err(|e| format!("Discord went away: {e}"))
++            .map_err(|e| format!("Discord 已断开：{e}"))
+     }
+ 
+     pub fn set(&mut self, details: &str, state: &str, start_unix: u64) -> Result<(), String> {
+diff --git a/apps/launcher/src/core/download.rs b/apps/launcher/src/core/download.rs
+index 1e2afcc..a55b989 100644
+--- a/apps/launcher/src/core/download.rs
++++ b/apps/launcher/src/core/download.rs
+@@ -53,11 +53,11 @@ pub fn download(
+     let sha256 = sha256.to_ascii_lowercase();
+     if sha256.len() != 64 || !sha256.bytes().all(|b| b.is_ascii_hexdigit()) {
+         return Err(
+-            "No valid SHA-256 checksum is known for this file, so it will not be downloaded."
++            "此文件没有已知的有效 SHA-256 校验和，因此不会下载。"
+                 .into(),
+         );
+     }
+-    let io = |e: std::io::Error| format!("Could not write the download: {e}");
++    let io = |e: std::io::Error| format!("无法写入下载文件：{e}");
+     if dest.is_file() && sha256_file(dest).map_err(io)? == sha256 {
+         return Ok(()); // Already here and intact: nothing to fetch.
+     }
+@@ -114,7 +114,7 @@ pub fn download(
+             if cancel.load(Ordering::Relaxed) {
+                 return Err(CANCELLED.into()); // The part stays for the next attempt.
+             }
+-            let n = reader.read(&mut buf).map_err(|e| format!("The download was interrupted ({e}). Start it again to continue where it stopped."))?;
++            let n = reader.read(&mut buf).map_err(|e| format!("下载中断（{e}）。请重新开始，以便从断点继续。"))?;
+             if n == 0 {
+                 break;
+             }
+@@ -126,7 +126,7 @@ pub fn download(
+         file.flush().map_err(io)?;
+         if total > 0 && have < total {
+             return Err(
+-                "The download stopped early. Start it again to continue where it stopped.".into(),
++                "下载提前停止。请重新开始，以便从断点继续。".into(),
+             );
+         }
+     }
+@@ -134,7 +134,7 @@ pub fn download(
+     if actual != sha256 {
+         let _ = fs::remove_file(&part);
+         return Err(format!(
+-            "The downloaded file does not match its published SHA-256 checksum and was deleted.\nExpected {sha256}\nGot      {actual}"
++            "下载的文件与公布的 SHA-256 校验和不匹配，已被删除。\n预期：{sha256}\n实际：{actual}"
+         ));
+     }
+     // The rename replaces a package of the same name in one step.
+diff --git a/apps/launcher/src/core/game.rs b/apps/launcher/src/core/game.rs
+index 7e6984a..c87c87a 100644
+--- a/apps/launcher/src/core/game.rs
++++ b/apps/launcher/src/core/game.rs
+@@ -66,14 +66,14 @@ fn resource(dir: &Path, rel: &str) -> Option<PathBuf> {
+ /// Reads the game folder. Errors say what the player should do next.
+ pub fn read(dir: &Path) -> Result<GameInfo, String> {
+     if !dir.is_dir() {
+-        return Err("That folder does not exist.".into());
++        return Err("该文件夹不存在。".into());
+     }
+-    let manifest = find_file(dir, "appxmanifest.xml").ok_or("There is no appxmanifest.xml in this folder. Choose the folder that contains appxmanifest.xml and the game's executable.")?;
++    let manifest = find_file(dir, "appxmanifest.xml").ok_or("此文件夹中没有 appxmanifest.xml。请选择包含 appxmanifest.xml 和游戏可执行文件的文件夹。")?;
+     let bytes =
+-        std::fs::read(&manifest).map_err(|e| format!("Could not read appxmanifest.xml: {e}"))?;
++        std::fs::read(&manifest).map_err(|e| format!("无法读取 appxmanifest.xml：{e}"))?;
+     let text = String::from_utf8_lossy(&bytes);
+     let doc = roxmltree::Document::parse(text.trim_start_matches('\u{feff}'))
+-        .map_err(|e| format!("appxmanifest.xml could not be read ({e})."))?;
++        .map_err(|e| format!("无法读取 appxmanifest.xml（{e}）。"))?;
+     let by_name = |name: &str| {
+         doc.descendants()
+             .find(|n| n.is_element() && n.tag_name().name() == name)
+@@ -86,13 +86,13 @@ pub fn read(dir: &Path) -> Result<GameInfo, String> {
+             .map(str::to_owned)
+     };
+ 
+-    let app = by_name("Application").ok_or("appxmanifest.xml names no application.")?;
++    let app = by_name("Application").ok_or("appxmanifest.xml 中没有指定应用。")?;
+     let exe_name = app
+         .attribute("Executable")
+         .filter(|e| !e.is_empty())
+-        .ok_or("appxmanifest.xml names no executable.")?;
++        .ok_or("appxmanifest.xml 中没有指定可执行文件。")?;
+     let exe = resource(dir, exe_name)
+-        .ok_or_else(|| format!("The game's executable ({exe_name}) is not in this folder."))?;
++        .ok_or_else(|| format!("此文件夹中没有游戏的可执行文件（{exe_name}）。"))?;
+ 
+     let visual = by_name("VisualElements");
+     let attr = |name: &str| {
+diff --git a/apps/launcher/src/core/gpu.rs b/apps/launcher/src/core/gpu.rs
+index 2cc0432..f2c8997 100644
+--- a/apps/launcher/src/core/gpu.rs
++++ b/apps/launcher/src/core/gpu.rs
+@@ -34,7 +34,7 @@ impl Vendor {
+             Vendor::Nvidia => "NVIDIA",
+             Vendor::Amd => "AMD",
+             Vendor::Intel => "Intel",
+-            Vendor::Unknown => "Unknown",
++            Vendor::Unknown => "未知",
+         }
+     }
+ }
+@@ -104,7 +104,7 @@ impl GpuInfo {
+         match self.primary() {
+             Some(a) if a.vram > 0 => format!("{} ({} GB)", a.name, (a.vram + (1 << 29)) >> 30),
+             Some(a) => a.name.clone(),
+-            None => "No graphics card recognised".into(),
++            None => "未识别到显卡".into(),
+         }
+     }
+ }
+@@ -138,9 +138,9 @@ pub fn intel_card_series(device: u32) -> Option<char> {
+ pub fn sysfs_name(vendor: Vendor, device: &str, vram: u64) -> String {
+     let device = device.trim();
+     match (vendor, parse_vendor_id(device).and_then(intel_card_series)) {
+-        (Vendor::Intel, Some(series)) => format!("Intel Arc {series}-series ({device})"),
+-        (Vendor::Intel, None) if vram >= 3 << 30 => format!("Intel Arc A-series ({device})"),
+-        _ => format!("{} graphics ({device})", vendor.label()),
++        (Vendor::Intel, Some(series)) => format!("Intel Arc {series} 系列（{device}）"),
++        (Vendor::Intel, None) if vram >= 3 << 30 => format!("Intel Arc A 系列（{device}）"),
++        _ => format!("{} 显卡（{device}）", vendor.label()),
+     }
+ }
+ 
+@@ -314,7 +314,7 @@ mod tests {
+             0,
+         )]);
+         assert_eq!(none.vendor(), Vendor::Unknown);
+-        assert_eq!(none.summary(), "No graphics card recognised");
++        assert_eq!(none.summary(), "未识别到显卡");
+         assert_eq!(Vendor::from_setting(" ARC "), Some(Vendor::Intel));
+         assert_eq!(Vendor::from_setting(""), None);
+     }
+diff --git a/apps/launcher/src/core/inifile.rs b/apps/launcher/src/core/inifile.rs
+index d9ff7ec..41105a9 100644
+--- a/apps/launcher/src/core/inifile.rs
++++ b/apps/launcher/src/core/inifile.rs
+@@ -64,7 +64,7 @@ impl KeyValueFile {
+                 Ok(text) => Ok(Self::parse(&text, dialect)),
+                 Err(_) => Err(std::io::Error::new(
+                     std::io::ErrorKind::InvalidData,
+-                    "the file is not UTF-8 text",
++                    "该文件不是 UTF-8 文本",
+                 )),
+             },
+             Err(e) if e.kind() == std::io::ErrorKind::NotFound => Ok(Self::parse("", dialect)),
+diff --git a/apps/launcher/src/core/install.rs b/apps/launcher/src/core/install.rs
+index 5492718..2fedd23 100644
+--- a/apps/launcher/src/core/install.rs
++++ b/apps/launcher/src/core/install.rs
+@@ -94,7 +94,7 @@ pub fn rollback_target(root: &Path) -> Option<String> {
+         previous
+             .map(|p| p.tag)
+             .filter(|t| !t.is_empty())
+-            .unwrap_or_else(|| "the previous files".into()),
++            .unwrap_or_else(|| "之前的文件".into()),
+     )
+ }
+ 
+@@ -143,17 +143,17 @@ fn discard_spent(store: &Path) -> Result<(), String> {
+         Ok(files) => {
+             let more = files.len() - 1;
+             Err(format!(
+-                "There are files in {shown} that no plan of an install accounts for: {}{}. They may be the files of the version before, so nothing was removed. Copy them back over the Larp folder by hand if they are, then move that folder away to go on.",
++                "{shown} 中有文件不属于任何安装计划：{}{}。它们可能是上一版本的文件，因此没有删除任何内容。如果确实是，请手动将它们复制回 Larp 文件夹，然后移走该文件夹以继续。",
+                 files[0],
+                 if more == 0 {
+                     String::new()
+                 } else {
+-                    format!(" and {more} more")
++                    format!(" 以及另外 {more} 个")
+                 }
+             ))
+         }
+         Err(e) => Err(format!(
+-            "The folder {shown} could not be looked into ({e}), so it was left as it is. Close whatever holds it and try again."
++            "无法查看文件夹 {shown}（{e}），因此保持原样。请关闭占用它的程序后重试。"
+         )),
+     }
+ }
+@@ -163,11 +163,11 @@ fn discard_spent(store: &Path) -> Result<(), String> {
+ fn plan_unreadable(store: &Path, why: &Unreadable) -> String {
+     let shown = store.display();
+     let mut text = format!(
+-        "The plan rollback.json in {shown} is there, but {why}.\nThat folder holds the files of the version before, and nothing in it was removed or changed. Close whatever may hold the file (the game, an editor, a virus scanner) and try again."
++        "{shown} 中的计划文件 rollback.json 存在，但{why}。\n该文件夹保存着上一版本的文件，其中的内容没有被删除或更改。请关闭可能占用该文件的程序（游戏、编辑器、杀毒软件）后重试。"
+     );
+     if matches!(why, Unreadable::Invalid(_)) {
+         text.push_str(
+-            " If this message stays, the plan is damaged: the files in that folder can be copied back over the Larp folder by hand.",
++            " 如果此消息持续出现，说明计划文件已损坏：可以手动将该文件夹中的文件复制回 Larp 文件夹。",
+         );
+     }
+     text
+@@ -240,7 +240,7 @@ impl Undone {
+             Ok(())
+         } else {
+             Err(format!(
+-                "These files are not as they were; go back again to finish:\n{}",
++                "这些文件未恢复原状，请再次回退以完成：\n{}",
+                 problems.join("\n")
+             ))
+         }
+@@ -336,12 +336,12 @@ fn undo(
+ /// Takes an install that did not finish back: its files, then the version record.
+ /// Its rollback folder is removed only when both are as they were.
+ fn abandon(root: &Path, pending: &Path, rb: &RollbackRecord) -> Result<(), String> {
+-    const LATER: &str = "Part of the new version is still in place. Close the game and start the launcher again: it takes the unfinished install back before anything else.";
++    const LATER: &str = "新版本的部分文件仍在原处。请关闭游戏并重新启动启动器：它会先撤销未完成的安装。";
+     undo(root, pending, rb, false)
+-        .map_err(|f| format!("Could not put back {}.\n{LATER}", f.what))?
++        .map_err(|f| format!("无法恢复 {}。\n{LATER}", f.what))?
+         .commit();
+     put_record(root, rb.previous.as_ref())
+-        .map_err(|e| format!("The version record could not be put back: {e}.\n{LATER}"))?;
++        .map_err(|e| format!("无法恢复版本记录：{e}。\n{LATER}"))?;
+     // Every file the plan names is back in place: nothing but the plan is left.
+     discard_spent(pending)
+ }
+@@ -387,14 +387,14 @@ fn settle_install(root: &Path) -> Result<bool, String> {
+         root.join(RETIRED_DIR),
+     );
+     let found = pending.is_dir() || retired.is_dir();
+-    const NOT_TAKEN_BACK: &str = "An install that did not finish could not be taken back.";
++    const NOT_TAKEN_BACK: &str = "未能撤销未完成的安装。";
+     let unfinished = if pending.is_dir() {
+         match read_journal(&pending) {
+             Ok(Some(rb)) => abandon(root, &pending, &rb),
+             // No plan: the install stopped before its first file moved, so the
+             // folder should be empty. It goes only if it is.
+             Ok(None) => discard_spent(&pending)
+-                .map_err(|e| format!("Its plan (rollback.json) is missing.\n{e}")),
++                .map_err(|e| format!("其计划文件（rollback.json）缺失。\n{e}")),
+             // A plan that cannot be read says nothing about what moved. The folder
+             // may hold every file of the version before: it stays.
+             Err(why) => Err(plan_unreadable(&pending, &why)),
+@@ -409,7 +409,7 @@ fn settle_install(root: &Path) -> Result<bool, String> {
+             let _ = fs::remove_dir_all(&retired);
+         } else {
+             fs::rename(&retired, &live)
+-                .map_err(|e| format!("The files of the version before could not be kept: {e}"))?;
++                .map_err(|e| format!("无法保留上一版本的文件：{e}"))?;
+         }
+     }
+     unfinished?;
+@@ -424,7 +424,7 @@ pub fn recover(root: &Path) -> Result<bool, String> {
+     let mut found = settle_install(root)?;
+     if root.join(ROLLBACK_DIR).join(ASIDE).is_dir() {
+         go_back(root).map_err(|e| {
+-            format!("Going back to the earlier version did not finish, and still cannot be finished.\n{e}")
++            format!("回退到上一版本的操作未完成，且仍无法完成。\n{e}")
+         })?;
+         found = true;
+     }
+@@ -442,14 +442,14 @@ pub fn install_zip(
+     progress: &dyn Fn(u64, u64),
+     cancel: &AtomicBool,
+ ) -> Result<InstallReport, String> {
+-    let io = |e: std::io::Error| format!("Could not install: {e}");
++    let io = |e: std::io::Error| format!("无法安装：{e}");
+     let name = root
+         .file_name()
+         .and_then(|n| n.to_str())
+-        .ok_or("The install folder has no name.")?;
++        .ok_or("安装文件夹没有名称。")?;
+     let parent = root
+         .parent()
+-        .ok_or("The install folder has no parent folder.")?;
++        .ok_or("安装文件夹没有上级文件夹。")?;
+     fs::create_dir_all(root).map_err(io)?;
+     recover(root)?;
+     // The version to return to goes into the plan. A record that is there and cannot
+@@ -458,7 +458,7 @@ pub fn install_zip(
+         Ok(record) => record,
+         Err(Unreadable::Io(e)) => {
+             return Err(format!(
+-                "Could not install: the record of the installed version, {}, could not be read ({e}). Close whatever holds it and try again.\nNothing was changed.",
++                "无法安装：无法读取已安装版本的记录 {}（{e}）。请关闭占用它的程序后重试。\n未做任何更改。",
+                 root.join(RECORD_FILE).display()
+             ));
+         }
+@@ -481,7 +481,7 @@ pub fn install_zip(
+         // `recover` settled any earlier try. A folder still here is one it could
+         // not delete, and goes only if no file of an earlier version is in it.
+         if pending.exists() {
+-            discard_spent(&pending).map_err(|e| format!("{e}\nNothing was changed."))?;
++            discard_spent(&pending).map_err(|e| format!("{e}\n未做任何更改。"))?;
+         }
+         fs::create_dir_all(&pending).map_err(io)?;
+         let mut rb = RollbackRecord {
+@@ -508,7 +508,7 @@ pub fn install_zip(
+         {
+             // Made just above, and no file has moved into it.
+             let _ = discard_spent(&pending);
+-            return Err(format!("{}\nNothing was changed.", io(e)));
++            return Err(format!("{}\n未做任何更改。", io(e)));
+         }
+         let moved = (|| -> Result<(), String> {
+             for rel in &rb.replaced {
+@@ -516,23 +516,23 @@ pub fn install_zip(
+                 move_file(&target, &pending.join(rel))
+                     .and_then(|_| move_file(&staging.join(rel), &target))
+                     .map_err(|e| {
+-                        format!("Could not replace {rel}: {e}. Close the game and try again.")
++                        format!("无法替换 {rel}：{e}。请关闭游戏后重试。")
+                     })?;
+             }
+             for rel in &rb.added {
+                 move_file(&staging.join(rel), &root.join(rel))
+-                    .map_err(|e| format!("Could not add {rel}: {e}."))?;
++                    .map_err(|e| format!("无法添加 {rel}：{e}。"))?;
+             }
+             failpoint::check("install", "record")
+                 .and_then(|_| super::config::write_json(&root.join(RECORD_FILE), &record))
+-                .map_err(|e| format!("Could not record the new version: {e}."))?;
++                .map_err(|e| format!("无法记录新版本：{e}。"))?;
+             commit_rollback(root)
+-                .map_err(|e| format!("Could not keep the files of the version before: {e}."))
++                .map_err(|e| format!("无法保留上一版本的文件：{e}。"))
+         })();
+         match moved {
+             Ok(()) => Ok(report),
+             Err(message) => Err(match abandon(root, &pending, &rb) {
+-                Ok(()) => format!("{message}\nNothing was changed."),
++                Ok(()) => format!("{message}\n未做任何更改。"),
+                 Err(more) => format!("{message}\n{more}"),
+             }),
+         }
+@@ -555,22 +555,22 @@ fn go_back(root: &Path) -> Result<Option<InstallRecord>, String> {
+     let store = root.join(ROLLBACK_DIR);
+     let rb = match read_journal(&store) {
+         Ok(Some(rb)) => rb,
+-        Ok(None) => return Err("There is no earlier version to go back to.".into()),
++        Ok(None) => return Err("没有可回退的上一版本。".into()),
+         Err(why) => return Err(plan_unreadable(&store, &why)),
+     };
+     let undone = undo(root, &store, &rb, true).map_err(|f| match f.left {
+         None => format!(
+-            "Could not put back {}. Close the game and try again.\nNothing was changed.",
++            "无法恢复 {}。请关闭游戏后重试。\n未做任何更改。",
+             f.what
+         ),
+-        Some(left) => format!("Could not put back {}.\n{left}", f.what),
++        Some(left) => format!("无法恢复 {}。\n{left}", f.what),
+     })?;
+     if let Err(e) =
+         failpoint::check("rollback", "record").and_then(|_| put_record(root, rb.previous.as_ref()))
+     {
+-        let message = format!("Could not record the earlier version: {e}.");
++        let message = format!("无法记录上一版本：{e}。");
+         return Err(match undone.revert() {
+-            Ok(()) => format!("{message}\nNothing was changed."),
++            Ok(()) => format!("{message}\n未做任何更改。"),
+             Err(more) => format!("{message}\n{more}"),
+         });
+     }
+@@ -1087,7 +1087,7 @@ mod tests {
+         failpoint::arm(&["read rollback.json"]);
+         assert_eq!(
+             rollback_target(&root).as_deref(),
+-            Some("the previous files"),
++            Some("之前的文件"),
+             "going back is still offered, so the player hears what is wrong"
+         );
+         let said = rollback(&root).expect_err("nothing to go back with");
+diff --git a/apps/launcher/src/core/larp.rs b/apps/launcher/src/core/larp.rs
+index 9f91f61..e0bc9be 100644
+--- a/apps/launcher/src/core/larp.rs
++++ b/apps/launcher/src/core/larp.rs
+@@ -266,10 +266,10 @@ impl InputPreset {
+     ];
+     pub fn label(self) -> &'static str {
+         match self {
+-            InputPreset::Auto => "Automatic",
+-            InputPreset::KeyboardMouse => "Keyboard and mouse",
+-            InputPreset::GamepadXbox => "Gamepad, Xbox prompts",
+-            InputPreset::GamepadPlayStation => "Gamepad, PlayStation prompts",
++            InputPreset::Auto => "自动",
++            InputPreset::KeyboardMouse => "键盘和鼠标",
++            InputPreset::GamepadXbox => "手柄（Xbox 提示）",
++            InputPreset::GamepadPlayStation => "手柄（PlayStation 提示）",
+         }
+     }
+     /// The switches the matching packaged `.bat` launcher sets (docs/launchers).
+@@ -347,7 +347,7 @@ pub fn launch_plan(
+ ) -> Result<LaunchPlan, String> {
+     let missing = |script: &Path| {
+         format!(
+-            "{} is missing from the Larp folder. Install or repair LARP first.",
++            "Larp 文件夹中缺少 {}。请先安装或修复 LARP。",
+             script.display()
+         )
+     };
+@@ -534,7 +534,7 @@ impl Running {
+         }
+         let mut child = cmd
+             .spawn()
+-            .map_err(|e| format!("Could not start {}: {e}", plan.program))?;
++            .map_err(|e| format!("无法启动 {}：{e}", plan.program))?;
+         #[cfg(windows)]
+         let job = win::job_for(&child);
+         if let Some(s) = child.stdout.take() {
+diff --git a/apps/launcher/src/core/links.rs b/apps/launcher/src/core/links.rs
+index 20cccff..477d5c6 100644
+--- a/apps/launcher/src/core/links.rs
++++ b/apps/launcher/src/core/links.rs
+@@ -12,14 +12,14 @@ use std::process::{Command, Stdio};
+ pub fn check_web_url(url: &str) -> Result<(), String> {
+     let rest = url
+         .strip_prefix("https://")
+-        .ok_or_else(|| format!("Only https:// links are opened, not {url}"))?;
++        .ok_or_else(|| format!("只打开 https:// 链接，不打开 {url}"))?;
+     let host = rest.split(['/', '?', '#']).next().unwrap_or("");
+     let bad = url.len() > 2000
+         || url
+             .chars()
+             .any(|c| c.is_control() || c.is_whitespace() || "\"'`<>|^%!&;$(){}[]\\".contains(c));
+     if host.is_empty() || host.contains('@') || !host.contains('.') || bad {
+-        return Err(format!("This link is not safe to open: {url}"));
++        return Err(format!("此链接不安全，无法打开：{url}"));
+     }
+     Ok(())
+ }
+@@ -40,9 +40,9 @@ fn opener() -> &'static str {
+ pub fn not_started(program: &str, error: &std::io::Error) -> String {
+     use std::io::ErrorKind::{NotFound, PermissionDenied};
+     if program == "xdg-open" && matches!(error.kind(), NotFound | PermissionDenied) {
+-        "Nothing could be opened: xdg-open is not installed. Install the package xdg-utils to open links and folders from the launcher.".to_owned()
++        "无法打开任何内容：未安装 xdg-open。请安装 xdg-utils 软件包，以便从启动器打开链接和文件夹。".to_owned()
+     } else {
+-        format!("Could not start {program}: {error}")
++        format!("无法启动 {program}：{error}")
+     }
+ }
+ 
+@@ -73,9 +73,9 @@ fn start(
+     std::thread::spawn(move || {
+         let code = child.wait().ok().and_then(|status| status.code());
+         if !ok(&program, code) {
+-            let ended = code.map_or(String::new(), |c| format!(" (it ended with code {c})"));
++            let ended = code.map_or(String::new(), |c| format!("（退出码 {c}）"));
+             failed(format!(
+-                "{what} was not opened: {program} found no program set up for it{ended}."
++                "未能打开 {what}：{program} 没有找到可用于打开它的程序{ended}。"
+             ));
+         }
+     });
+@@ -89,7 +89,7 @@ pub fn open_url(url: &str, failed: Failed) -> Result<(), String> {
+ 
+ pub fn open_folder(dir: &Path, failed: Failed) -> Result<(), String> {
+     if !dir.is_dir() {
+-        return Err(format!("{} does not exist yet.", dir.display()));
++        return Err(format!("{} 尚不存在。", dir.display()));
+     }
+     start(
+         opener(),
+@@ -120,7 +120,7 @@ pub fn ask_dialog(
+     }
+     let names: Vec<&str> = tries.iter().map(|(program, _)| *program).collect();
+     Err(format!(
+-        "No file dialog was found. Install {}, or type the path in instead.",
++        "未找到文件选择对话框。请安装 {}，或直接手动输入路径。",
+         names.join(" or ")
+     ))
+ }
+diff --git a/apps/launcher/src/core/logs.rs b/apps/launcher/src/core/logs.rs
+index 80eb992..a98f914 100644
+--- a/apps/launcher/src/core/logs.rs
++++ b/apps/launcher/src/core/logs.rs
+@@ -106,7 +106,7 @@ fn trimmed_text(bytes: &[u8]) -> String {
+     }
+     let half = MAX_TEXT / 2;
+     format!(
+-        "{}\n\n[... {} bytes left out by the launcher ...]\n\n{}",
++        "{}\n\n[... 启动器省略了 {} 字节 ...]\n\n{}",
+         String::from_utf8_lossy(&bytes[..half]),
+         bytes.len() - MAX_TEXT,
+         String::from_utf8_lossy(&bytes[bytes.len() - half..])
+@@ -167,7 +167,7 @@ pub fn host_name(from_env: &str, kernel_file: &Path) -> String {
+ /// each profile's crash list and settings, system information and the launcher's
+ /// console. Saves are never included; crash dumps only when asked for.
+ pub fn bundle(req: &BundleRequest) -> Result<Bundle, String> {
+-    let io = |e: std::io::Error| format!("Could not write the report: {e}");
++    let io = |e: std::io::Error| format!("无法写入报告：{e}");
+     let dest = req
+         .out_dir
+         .join(format!("larp-report-{}.zip", timefmt::stamp(req.now)));
+diff --git a/apps/launcher/src/core/mods.rs b/apps/launcher/src/core/mods.rs
+index fc6cca3..47a85d7 100644
+--- a/apps/launcher/src/core/mods.rs
++++ b/apps/launcher/src/core/mods.rs
+@@ -49,19 +49,19 @@ impl Place {
+             (Place::Profile, Os::Windows) => "%LOCALAPPDATA%\\larp\\mods",
+             (Place::Larp, Os::Linux) => "Larp/mods",
+             (Place::Bin, Os::Linux) => "Larp/bin/mods",
+-            (Place::Profile, Os::Linux) => "AppData/Local/larp/mods in the Proton prefix",
++            (Place::Profile, Os::Linux) => "Proton 前缀内的 AppData/Local/larp/mods",
+         }
+     }
+ 
+     pub fn about(self) -> &'static str {
+         match (self, Os::current()) {
+-            (Place::Larp, _) => "In the Larp folder. Read first.",
+-            (Place::Bin, _) => "Beside larp.exe. Read second.",
++            (Place::Larp, _) => "位于 Larp 文件夹中，最先读取。",
++            (Place::Bin, _) => "位于 larp.exe 旁，其次读取。",
+             (Place::Profile, Os::Windows) => {
+-                "In your Windows profile, shared by every Larp folder. Read last."
++                "位于你的 Windows 用户配置中，所有 Larp 文件夹共用，最后读取。"
+             }
+             (Place::Profile, Os::Linux) => {
+-                "In the Windows profile inside LARP's Proton prefix, shared by every Larp folder. Read last."
++                "位于 LARP 的 Proton 前缀内的 Windows 用户配置中，所有 Larp 文件夹共用，最后读取。"
+             }
+         }
+     }
+@@ -179,7 +179,7 @@ pub fn set_enabled(m: &Mod, enabled: bool) -> Result<PathBuf, String> {
+     if m.enabled == enabled {
+         return Ok(m.path.clone());
+     }
+-    let dir = m.path.parent().ok_or("The mod has no folder.")?;
++    let dir = m.path.parent().ok_or("该模组没有所在文件夹。")?;
+     let target = dir.join(if enabled {
+         m.name.clone()
+     } else {
+@@ -187,12 +187,12 @@ pub fn set_enabled(m: &Mod, enabled: bool) -> Result<PathBuf, String> {
+     });
+     if target.exists() {
+         return Err(format!(
+-            "{} already exists; remove one of the two copies first.",
++            "{} 已存在，请先删除两个副本中的一个。",
+             target.file_name().unwrap_or_default().to_string_lossy()
+         ));
+     }
+     fs::rename(&m.path, &target)
+-        .map_err(|e| format!("Could not rename {}: {e}. Close the game first.", m.name))?;
++        .map_err(|e| format!("无法重命名 {}：{e}。请先关闭游戏。", m.name))?;
+     Ok(target)
+ }
+ 
+@@ -204,26 +204,26 @@ pub fn add(folders: &Folders, target: Place, source: &Path) -> Result<String, St
+     let name = source
+         .file_name()
+         .map(|n| n.to_string_lossy().into_owned())
+-        .ok_or("That is not a file.")?;
++        .ok_or("那不是文件。")?;
+     if !source.is_file() {
+-        return Err(format!("{name} is not a file."));
++        return Err(format!("{name} 不是文件。"));
+     }
+     if !loadable(&name) {
+-        return Err(format!("{name} is not a .dll or .asi file."));
++        return Err(format!("{name} 不是 .dll 或 .asi 文件。"));
+     }
+     let dir = folders
+         .get(target)
+-        .ok_or_else(|| format!("{} is not known on this system.", target.label()))?;
++        .ok_or_else(|| format!("此系统上不存在 {}。", target.label()))?;
+     if let Some(there) = list_all(folders)
+         .iter()
+         .find(|m| m.name.eq_ignore_ascii_case(&name))
+     {
+         return Err(format!(
+-            "A mod named {name} is already in {}.",
++            "名为 {name} 的模组已在 {} 中。",
+             there.place.label()
+         ));
+     }
+-    fs::create_dir_all(dir).map_err(|e| format!("Could not create {}: {e}", target.label()))?;
++    fs::create_dir_all(dir).map_err(|e| format!("无法创建 {}：{e}", target.label()))?;
+     // Copied under a name the game does not load, and given its own name only when
+     // the whole file is there: a copy that stops halfway leaves no broken mod.
+     let (tmp, dest) = (dir.join(format!("{name}.launcher-tmp")), dir.join(&name));
+@@ -232,7 +232,7 @@ pub fn add(folders: &Folders, target: Place, source: &Path) -> Result<String, St
+         .and_then(|_| fs::rename(&tmp, &dest));
+     if let Err(e) = copied {
+         let _ = fs::remove_file(&tmp);
+-        return Err(format!("Could not copy {name}: {e}"));
++        return Err(format!("无法复制 {name}：{e}"));
+     }
+     Ok(name)
+ }
+@@ -256,8 +256,8 @@ impl BinHook {
+     pub fn note(&self) -> String {
+         let count = |n: usize, folder: &str| match n {
+             0 => None,
+-            1 => Some(format!("1 entry in bin\\{folder}")),
+-            n => Some(format!("{n} entries in bin\\{folder}")),
++            1 => Some(format!("bin\\{folder} 中有 1 个条目")),
++            n => Some(format!("bin\\{folder} 中有 {n} 个条目")),
+         };
+         let with: Vec<String> = [
+             count(self.plugins, "plugins"),
+@@ -267,12 +267,12 @@ impl BinHook {
+         .flatten()
+         .collect();
+         format!(
+-            "{} is beside larp.exe{}. Windows loads it when the game starts, whatever LARP's own loader does, so \"Start without any mods\" does not switch it off. The launcher does not manage, rename or remove it: to take it out, follow the uninstall steps of the hook you installed.",
++            "{} 位于 larp.exe 旁{}。游戏启动时 Windows 会加载它，不受 LARP 自身加载器影响，因此“不加载任何模组启动”不会将其关闭。启动器不会管理、重命名或删除它：如需移除，请按所安装钩子的卸载步骤操作。",
+             self.proxy.file_name().unwrap_or_default().to_string_lossy(),
+             if with.is_empty() {
+                 String::new()
+             } else {
+-                format!(" (with {})", with.join(" and "))
++                format!("（包含 {}）", with.join(" 和 "))
+             },
+         )
+     }
+diff --git a/apps/launcher/src/core/net.rs b/apps/launcher/src/core/net.rs
+index cd3735c..c3f1445 100644
+--- a/apps/launcher/src/core/net.rs
++++ b/apps/launcher/src/core/net.rs
+@@ -34,7 +34,7 @@ impl Net {
+     /// Accepts `https://host/...`; plain HTTP only for loopback when tests allow it.
+     pub fn check_url(&self, url: &str) -> Result<(), String> {
+         if url.chars().any(|c| c.is_control() || c.is_whitespace()) {
+-            return Err("The address contains spaces or control characters.".into());
++            return Err("地址中包含空格或控制字符。".into());
+         }
+         if let Some(rest) = url.strip_prefix("https://") {
+             if rest
+@@ -44,7 +44,7 @@ impl Net {
+             {
+                 return Ok(());
+             }
+-            return Err(format!("Not a valid address: {url}"));
++            return Err(format!("不是有效的地址：{url}"));
+         }
+         if self.allow_loopback_http {
+             if let Some(rest) = url.strip_prefix("http://") {
+@@ -54,7 +54,7 @@ impl Net {
+                 }
+             }
+         }
+-        Err(format!("Only https:// addresses are used, not {url}"))
++        Err(format!("仅使用 https:// 地址，不使用 {url}"))
+     }
+ 
+     /// A GET with the policy applied to the address and to every redirect on the way.
+@@ -81,7 +81,7 @@ impl Net {
+             }
+             let location = resp
+                 .header("Location")
+-                .ok_or_else(|| format!("{} sent a redirect without a target.", host_of(&url)))?;
++                .ok_or_else(|| format!("{} 返回了没有目标地址的重定向。", host_of(&url)))?;
+             url = if location.starts_with('/') {
+                 let scheme_end = url.find("://").map_or(0, |i| i + 3);
+                 let host_end = url[scheme_end..]
+@@ -92,7 +92,7 @@ impl Net {
+                 location.to_owned()
+             };
+         }
+-        Err(format!("Too many redirects from {}.", host_of(&url)))
++        Err(format!("来自 {} 的重定向次数过多。", host_of(&url)))
+     }
+ 
+     /// A small text body (release lists, checksum files), capped at `limit` bytes.
+@@ -103,10 +103,10 @@ impl Net {
+             .into_reader()
+             .take(limit + 1)
+             .read_to_string(&mut body)
+-            .map_err(|e| format!("Could not read the answer from {}: {e}", host_of(url)))?;
++            .map_err(|e| format!("无法读取来自 {} 的响应：{e}", host_of(url)))?;
+         if body.len() as u64 > limit {
+             return Err(format!(
+-                "The answer from {} is larger than expected.",
++                "来自 {} 的响应比预期更大。",
+                 host_of(url)
+             ));
+         }
+@@ -127,14 +127,14 @@ fn describe(e: ureq::Error, url: &str) -> String {
+     let host = host_of(url);
+     match e {
+         ureq::Error::Status(451, _) => format!(
+-            "{host} has blocked this address (HTTP 451). Choose another release source in Settings."
++            "{host} 已屏蔽此地址（HTTP 451）。请在设置中选择其他版本来源。"
+         ),
+-        ureq::Error::Status(404, _) => format!("{host} has nothing at this address (HTTP 404)."),
++        ureq::Error::Status(404, _) => format!("{host} 在此地址没有内容（HTTP 404）。"),
+         ureq::Error::Status(403 | 429, _) => {
+-            format!("{host} is limiting requests. Try again in a few minutes.")
++            format!("{host} 正在限制请求频率，请几分钟后重试。")
+         }
+-        ureq::Error::Status(code, _) => format!("{host} answered HTTP {code}."),
+-        ureq::Error::Transport(t) => format!("Could not reach {host}: {t}"),
++        ureq::Error::Status(code, _) => format!("{host} 返回了 HTTP {code}。"),
++        ureq::Error::Transport(t) => format!("无法连接到 {host}：{t}"),
+     }
+ }
+ 
+diff --git a/apps/launcher/src/core/releases.rs b/apps/launcher/src/core/releases.rs
+index 096d322..72f2988 100644
+--- a/apps/launcher/src/core/releases.rs
++++ b/apps/launcher/src/core/releases.rs
+@@ -24,9 +24,9 @@ impl Source {
+     pub fn parse(text: &str, net: &Net) -> Result<Source, String> {
+         let text = text.trim().trim_end_matches('/');
+         net.check_url(text)?;
+-        let (scheme, rest) = text.split_once("://").ok_or("Not an address.")?;
++        let (scheme, rest) = text.split_once("://").ok_or("不是有效地址。")?;
+         let (host, path) = rest.split_once('/').ok_or_else(|| {
+-            format!("{text} names no repository (https://host/owner/repository).")
++            format!("{text} 不是仓库地址（应为 https://host/owner/repository）。")
+         })?;
+         let path = path.trim_end_matches("/releases").trim_end_matches(".git");
+         let parts: Vec<&str> = path.split('/').collect();
+@@ -38,7 +38,7 @@ impl Source {
+             });
+         if !ok {
+             return Err(format!(
+-                "{text} names no repository (https://host/owner/repository)."
++                "{text} 不是仓库地址（应为 https://host/owner/repository）。"
+             ));
+         }
+         let github = host.eq_ignore_ascii_case("github.com");
+@@ -94,9 +94,9 @@ pub enum Flavor {
+ impl Flavor {
+     pub fn label(self) -> &'static str {
+         match self {
+-            Flavor::Nvidia => "Windows, NVIDIA",
+-            Flavor::Amd => "Windows, AMD",
+-            Flavor::Arc => "Windows, Intel Arc",
++            Flavor::Nvidia => "Windows · NVIDIA",
++            Flavor::Amd => "Windows · AMD",
++            Flavor::Arc => "Windows · Intel Arc",
+             Flavor::Linux => "Linux",
+         }
+     }
+@@ -191,10 +191,10 @@ pub fn offered<'a>(
+ /// addresses that are not acceptable to `net` are dropped.
+ pub fn parse_releases(json: &str, net: &Net) -> Result<Vec<Release>, String> {
+     let data: serde_json::Value = serde_json::from_str(json)
+-        .map_err(|e| format!("The release list is not valid JSON ({e})."))?;
++        .map_err(|e| format!("版本列表不是有效的 JSON（{e}）。"))?;
+     let list = data
+         .as_array()
+-        .ok_or("The release list has an unexpected shape.")?;
++        .ok_or("版本列表的格式不符合预期。")?;
+     let text = |v: &serde_json::Value| v.as_str().unwrap_or("").to_owned();
+     let mut out: Vec<Release> = list
+         .iter()
+@@ -288,7 +288,7 @@ pub fn expected_sha256(release: &Release, asset: &Asset, net: &Net) -> Result<St
+     }
+     let missing = || {
+         format!(
+-            "{} has no published SHA-256 checksum, so it will not be installed.",
++            "{} 没有公布 SHA-256 校验和，因此不会安装。",
+             asset.name
+         )
+     };
+@@ -408,7 +408,7 @@ pub fn load_releases(
+         return Ok((cache, Freshness::Stale));
+     }
+     Err(if errors.is_empty() {
+-        "No release source is configured.".into()
++        "未配置版本来源。".into()
+     } else {
+         errors.join("\n")
+     })
+diff --git a/apps/launcher/src/core/saves.rs b/apps/launcher/src/core/saves.rs
+index 2a3d789..2088d02 100644
+--- a/apps/launcher/src/core/saves.rs
++++ b/apps/launcher/src/core/saves.rs
+@@ -95,7 +95,7 @@ fn backup_with(
+ ) -> Result<PathBuf, String> {
+     let found = profiles(data_dir);
+     if found.is_empty() {
+-        return Err("There are no saves to back up yet.".into());
++        return Err("还没有可备份的存档。".into());
+     }
+     let mut missing = Vec::new();
+     for profile in &found {
+@@ -103,7 +103,7 @@ fn backup_with(
+             if !data_dir.join(profile).join(part).is_dir() {
+                 if strict {
+                     return Err(format!(
+-                        "Profile {profile} has no {part} folder. Saves and storage belong together, so no backup was made."
++                        "存档配置 {profile} 缺少 {part} 文件夹。存档和存储必须一起备份，因此未创建备份。"
+                     ));
+                 }
+                 missing.push(format!("{profile}/{part}"));
+@@ -126,7 +126,7 @@ fn backup_with(
+         dest = backups.join(format!("{base}-{n}.zip"));
+         n += 1;
+     }
+-    let io = |e: std::io::Error| format!("Could not write the backup: {e}");
++    let io = |e: std::io::Error| format!("无法写入备份：{e}");
+     let mut zip = ZipBuilder::create(&dest).map_err(io)?;
+     let mut write = || -> std::io::Result<()> {
+         for profile in &found {
+@@ -140,12 +140,12 @@ fn backup_with(
+             }
+         }
+         let mut note = format!(
+-            "LarpCity Launcher save backup\r\nmade: {}\r\nprofiles: {}\r\n",
++            "LarpCity 启动器存档备份\r\n创建时间：{}\r\n存档配置：{}\r\n",
+             timefmt::date_time(now),
+             found.join(", ")
+         );
+         for m in &missing {
+-            note.push_str(&format!("was missing when this copy was made: {m}\r\n"));
++            note.push_str(&format!("制作此副本时缺少：{m}\r\n"));
+         }
+         zip.add_bytes("backup.txt", note.as_bytes())
+     };
+@@ -170,7 +170,7 @@ pub fn restore(
+     backups: &Path,
+     now: u64,
+ ) -> Result<Option<PathBuf>, String> {
+-    let io = |e: std::io::Error| format!("Could not restore: {e}");
++    let io = |e: std::io::Error| format!("无法恢复：{e}");
+     let stage = data_dir.join(format!(".restore-{}", std::process::id()));
+     let _ = fs::remove_dir_all(&stage);
+     let result = (|| {
+@@ -178,7 +178,7 @@ pub fn restore(
+         let incoming = profiles(&stage);
+         if incoming.is_empty() {
+             return Err(
+-                "This archive holds no saves (no profile with saves and storage).".to_string(),
++                "该压缩包中没有任何存档（没有同时包含 saves 和 storage 的存档配置）。".to_string(),
+             );
+         }
+         for profile in &incoming {
+@@ -188,7 +188,7 @@ pub fn restore(
+                     && !archive_has_dir(archive, &format!("{profile}/{part}/"))
+                 {
+                     return Err(format!(
+-                        "The archive's profile {profile} has no {part} folder, so it was not restored."
++                        "压缩包中的存档配置 {profile} 缺少 {part} 文件夹，因此未恢复。"
+                     ));
+                 }
+                 fs::create_dir_all(stage.join(profile).join(part)).map_err(io)?;
+@@ -236,7 +236,7 @@ fn swap_in(
+     // Profile folders that did not exist before.
+     let mut made: Vec<PathBuf> = Vec::new();
+     let failed = (|| -> Result<(), String> {
+-        let io = |e: std::io::Error| format!("Could not restore: {e}.");
++        let io = |e: std::io::Error| format!("无法恢复：{e}。");
+         for profile in incoming {
+             let home = data_dir.join(profile);
+             if !home.exists() {
+@@ -252,7 +252,7 @@ fn swap_in(
+                         .and_then(|_| fs::rename(&target, held.join(&rel)))
+                         .map_err(|e| {
+                             format!(
+-                                "Could not replace {profile}\\{part}: {e}. Close the game and try again."
++                                "无法替换 {profile}\\{part}：{e}。请关闭游戏后重试。"
+                             )
+                         })?;
+                 }
+@@ -297,21 +297,21 @@ fn swap_in(
+     }
+     if stuck.is_empty() {
+         let _ = fs::remove_dir_all(&held);
+-        return Err(format!("{why}\nYour saves are as they were."));
++        return Err(format!("{why}\n你的存档保持原样。"));
+     }
+     let mut message = format!(
+-        "{why}\nThese folders could not be put back as they were:\n{}",
++        "{why}\n以下文件夹无法恢复原状：\n{}",
+         stuck.join("\n")
+     );
+     if let Some(safety) = safety {
+         message.push_str(&format!(
+-            "\nEverything from before the restore is in this backup: {}\nClose the game and restore that backup to get your saves back.",
++            "\n恢复前的所有内容都在此备份中：{}\n请关闭游戏并恢复该备份，以取回你的存档。",
+             safety.display()
+         ));
+     }
+     if held.exists() {
+         message.push_str(&format!(
+-            "\nThe folders themselves were kept in {}",
++            "\n原文件夹保留在 {}",
+             held.display()
+         ));
+     }
+diff --git a/apps/launcher/src/core/settings_schema.rs b/apps/launcher/src/core/settings_schema.rs
+index e18c11c..45a15ec 100644
+--- a/apps/launcher/src/core/settings_schema.rs
++++ b/apps/launcher/src/core/settings_schema.rs
+@@ -84,7 +84,7 @@ pub const LINUX_ENV_KEYS: &[&str] = &[
+ ];
+ 
+ /// Said beside a setting the Linux start script does not pass on.
+-pub const NOT_ON_LINUX: &str = "Not used by the Linux build of LARP.";
++pub const NOT_ON_LINUX: &str = "LARP 的 Linux 版本不使用此项。";
+ 
+ pub fn on_linux(key: &str) -> OnLinux {
+     if LAUNCH_INI_KEYS.contains(&key) {
+@@ -121,7 +121,7 @@ pub struct Setting {
+     pub experimental: bool,
+ }
+ 
+-const ON_OFF: &[(&str, &str)] = &[("1", "On"), ("0", "Off")];
++const ON_OFF: &[(&str, &str)] = &[("1", "开"), ("0", "关")];
+ 
+ fn number_in(v: &str, lo: u32, hi: u32) -> bool {
+     v.parse::<u32>().is_ok_and(|n| (lo..=hi).contains(&n))
+@@ -132,7 +132,7 @@ fn resolution(v: &str) -> bool {
+             .is_some_and(|(w, h)| number_in(w, 320, 16_384) && number_in(h, 200, 16_384))
+ }
+ fn stream_budget(v: &str) -> bool {
+-    v == "default" || number_in(v, 1, 9_999_999)
++    v == "default（默认）" || number_in(v, 1, 9_999_999)
+ }
+ fn nits(v: &str) -> bool {
+     number_in(v, 80, 10_000)
+@@ -171,123 +171,123 @@ const fn x(mut setting: Setting) -> Setting {
+     setting
+ }
+ 
+-pub const GROUP_DISPLAY: &str = "Display";
+-pub const GROUP_UPSCALING: &str = "Upscaling and frame generation";
+-pub const GROUP_PERFORMANCE: &str = "Performance";
+-pub const GROUP_INPUT: &str = "Input";
+-pub const GROUP_MODS: &str = "Mods and safety";
+-pub const GROUP_DIAGNOSTICS: &str = "Diagnostics";
+-pub const GROUP_CONTROLS: &str = "Controls file (controls.ini)";
++pub const GROUP_DISPLAY: &str = "显示";
++pub const GROUP_UPSCALING: &str = "超分辨率与帧生成";
++pub const GROUP_PERFORMANCE: &str = "性能";
++pub const GROUP_INPUT: &str = "输入";
++pub const GROUP_MODS: &str = "模组与安全";
++pub const GROUP_DIAGNOSTICS: &str = "诊断";
++pub const GROUP_CONTROLS: &str = "操控文件（controls.ini）";
+ 
+ pub const SETTINGS: &[Setting] = &[
+     s(
+         "frame_rate",
+-        "Frame rate target",
++        "帧率目标",
+         GROUP_DISPLAY,
+         Target::Options,
+         Kind::Choice(&[("30", "30"), ("40", "40"), ("60", "60")]),
+-        "60 in a new package",
+-        "Frames a second the game aims for. Wins over the cap in the in-game menu (F10).",
++        "新安装包中为 60",
++        "游戏的目标帧率（帧/秒）。优先于游戏内菜单（F10）中的帧率上限。",
+     ),
+     s(
+         "LARP_RESOLUTION",
+-        "Resolution",
++        "分辨率",
+         GROUP_DISPLAY,
+         Target::Env,
+         Kind::Text {
+-            hint: "1440p, 4k or 2560x1080",
++            hint: "1440p、4k 或 2560x1080",
+             validate: resolution,
+         },
+-        "the game's own",
+-        "Output size at start: 4k, 1440p, 1080p, 936p, 720p or WIDTHxHEIGHT (ultrawide sizes work).",
++        "游戏自身设置",
++        "启动时的输出分辨率：4k、1440p、1080p、936p、720p 或 宽x高（支持超宽分辨率）。",
+     ),
+     s(
+         "LARP_DISPLAY_MODE",
+-        "Window mode",
++        "窗口模式",
+         GROUP_DISPLAY,
+         Target::Env,
+         Kind::Choice(&[
+-            ("windowed", "Windowed"),
+-            ("borderless", "Borderless full screen"),
++            ("窗口化", "窗口化"),
++            ("borderless", "无边框全屏"),
+         ]),
+-        "windowed",
+-        "Borderless covers the monitor without a frame. Alt+Enter switches while playing.",
++        "窗口化",
++        "无边框模式铺满显示器且没有边框。游玩时按 Alt+Enter 切换。",
+     ),
+     s(
+         "LARP_HDR",
+-        "HDR10 output",
++        "HDR10 输出",
+         GROUP_DISPLAY,
+         Target::Env,
+         Kind::Choice(ON_OFF),
+-        "off",
+-        "Needs HDR switched on in Windows.",
++        "关闭",
++        "需要在 Windows 中开启 HDR。",
+     ),
+     s(
+         "LARP_HDR_MAX_NITS",
+-        "HDR peak brightness (nits)",
++        "HDR 峰值亮度（尼特）",
+         GROUP_DISPLAY,
+         Target::Env,
+         Kind::Text {
+-            hint: "200 to 10000",
++            hint: "200 到 10000",
+             validate: nits,
+         },
+-        "read from the display",
+-        "Peak luminance reported to the game in HDR10 mode.",
++        "读取自显示器",
++        "HDR10 模式下向游戏报告的峰值亮度。",
+     ),
+     s(
+         "LARP_HDR_PAPER_WHITE",
+-        "HDR interface brightness (nits)",
++        "HDR 界面亮度（尼特）",
+         GROUP_DISPLAY,
+         Target::Env,
+         Kind::Text {
+-            hint: "80 to 500",
++            hint: "80 到 500",
+             validate: |v| number_in(v, 80, 500),
+         },
+         "150",
+-        "Brightness of the HUD and menus when HDR10 is on.",
++        "开启 HDR10 时 HUD 和菜单的亮度。",
+     ),
+     s(
+         "LARP_UPSCALER",
+-        "Upscaler",
++        "超分辨率",
+         GROUP_UPSCALING,
+         Target::Env,
+         Kind::Choice(&[
+             ("dlss", "NVIDIA DLSS"),
+             ("fsr", "AMD FSR"),
+             ("dittosr", "DittoSR"),
+-            ("off", "Off (the game's own)"),
++            ("关闭", "关闭（使用游戏自身设置）"),
+         ]),
+-        "DLSS where it is ready, else FSR",
+-        "What answers the game's upscaler. Can also be changed while playing (F10).",
++        "可用时使用 DLSS，否则使用 FSR",
++        "游戏超分辨率请求所调用的实现。游玩时也可在 F10 菜单中更改。",
+     ),
+     s(
+         "LARP_UPSCALER_SCALE",
+-        "Upscaler quality",
++        "超分辨率质量",
+         GROUP_UPSCALING,
+         Target::Env,
+         Kind::Choice(&[
+-            ("native", "Native"),
+-            ("ultra quality", "Ultra quality"),
+-            ("quality", "Quality"),
+-            ("balanced", "Balanced"),
+-            ("performance", "Performance"),
+-            ("ultra performance", "Ultra performance"),
++            ("native", "原生"),
++            ("ultra quality", "超高质量"),
++            ("quality", "质量"),
++            ("balanced", "均衡"),
++            ("性能", "性能"),
++            ("ultra performance", "超高性能"),
+         ]),
+-        "performance",
+-        "Render size while the upscaler works. Higher quality costs frame rate.",
++        "性能",
++        "超分辨率工作时的渲染尺寸。质量越高，帧率越低。",
+     ),
+     s(
+         "LARP_FRAME_GENERATION",
+-        "Frame generation",
++        "帧生成",
+         GROUP_UPSCALING,
+         Target::Env,
+-        Kind::Choice(&[("off", "Off"), ("2x", "2x"), ("3x", "3x"), ("4x", "4x")]),
+-        "off",
+-        "Pictures generated between the game's frames. Needs an upscaler that supports it.",
++        Kind::Choice(&[("关闭", "关"), ("2x", "2x"), ("3x", "3x"), ("4x", "4x")]),
++        "关闭",
++        "在游戏帧之间生成的画面。需要支持该功能的超分辨率。",
+     ),
+     s(
+         "LARP_FRAME_GENERATOR",
+-        "Frame generator",
++        "帧生成器",
+         GROUP_UPSCALING,
+         Target::Env,
+         Kind::Choice(&[
+@@ -296,118 +296,118 @@ pub const SETTINGS: &[Setting] = &[
+             ("mvfg", "MVFG"),
+             ("ditto", "Ditto"),
+         ]),
+-        "DLSS where it can run, else FSR",
+-        "What generates the extra frames.",
++        "可运行时使用 DLSS，否则使用 FSR",
++        "生成额外帧的实现。",
+     ),
+     s(
+         "LARP_FG_BACKEND",
+-        "DLSS frame generation backend",
++        "DLSS 帧生成后端",
+         GROUP_UPSCALING,
+         Target::Env,
+         Kind::Choice(&[
+-            ("ngx", "NGX (LARP's own)"),
++            ("ngx", "NGX（LARP 自带）"),
+             ("streamline", "NVIDIA Streamline"),
+         ]),
+         "ngx",
+-        "Streamline needs the Streamline files in bin\\streamline.",
++        "Streamline 需要 bin\\streamline 目录中的 Streamline 文件。",
+     ),
+     s(
+         "LARP_REFLEX",
+         "NVIDIA Reflex",
+         GROUP_UPSCALING,
+         Target::Env,
+-        Kind::Choice(&[("on", "On"), ("boost", "On + boost"), ("off", "Off")]),
+-        "on",
+-        "Low-latency mode. Boost also holds the card at its highest clock.",
++        Kind::Choice(&[("开启", "开"), ("boost", "开启 + 加速"), ("关闭", "关")]),
++        "开启",
++        "低延迟模式。“加速”还会让显卡保持最高频率。",
+     ),
+     s(
+         "LARP_MFG_UNLOCKER",
+-        "Multi-frame generation unlocker",
++        "多帧生成解锁器",
+         GROUP_UPSCALING,
+         Target::Env,
+         Kind::Choice(ON_OFF),
+-        "off",
+-        "LARP's built-in unlocker for 2x to 6x on supported NVIDIA cards.",
++        "关闭",
++        "LARP 内置的解锁器，可在支持的 NVIDIA 显卡上启用 2 倍到 6 倍帧生成。",
+     ),
+     s(
+         "stream_budget",
+-        "Streaming budget (MB)",
++        "流式加载预算（MB）",
+         GROUP_PERFORMANCE,
+         Target::Options,
+         Kind::Text {
+-            hint: "default, or MB such as 2000",
++            hint: "default，或按 MB 填写的数值（如 2000）",
+             validate: stream_budget,
+         },
+-        "default",
+-        "Memory the game may use for streamed textures and geometry. Lower it when the card's memory fills up.",
++        "default（默认）",
++        "游戏可用于流式纹理和几何体的显存。显卡显存占满时请调低。",
+     ),
+     x(s(
+         "LARP_VRAM_RESERVE",
+-        "Keep video memory resident",
++        "保持显存常驻",
+         GROUP_PERFORMANCE,
+         Target::Env,
+         Kind::Choice(ON_OFF),
+-        "off",
+-        "Asks Windows to keep the game's card memory resident. Only does something in builds that include it.",
++        "关闭",
++        "请求 Windows 保持游戏的显存常驻。仅在包含此功能的构建中生效。",
+     )),
+     s(
+         "LARP_PRELOAD_THREADS",
+-        "Shader compile threads",
++        "着色器编译线程",
+         GROUP_PERFORMANCE,
+         Target::Env,
+         Kind::Choice(&[
+-            ("low", "Low"),
+-            ("medium", "Medium"),
+-            ("high", "High"),
+-            ("max", "Maximum"),
++            ("low", "低"),
++            ("medium", "中"),
++            ("high", "高"),
++            ("max", "最高"),
+         ]),
+-        "by processor and memory",
+-        "Worker threads for background shader and pipeline compilation.",
++        "根据处理器和内存自动决定",
++        "后台编译着色器和管线的工作线程数。",
+     ),
+     s(
+         "LARP_PIPELINE_CACHE_DIR",
+-        "Pipeline cache folder",
++        "管线缓存文件夹",
+         GROUP_PERFORMANCE,
+         Target::Env,
+         Kind::Text {
+-            hint: "a folder on a fast drive",
++            hint: "高速磁盘上的文件夹",
+             validate: folder,
+         },
+-        "pipelines inside the cache folder",
+-        "Moves only the compiled pipeline cache (several GB) to another drive.",
++        "cache 文件夹内的 pipelines",
++        "只把已编译的管线缓存（可达数 GB）移到其他磁盘。",
+     ),
+     s(
+         "LARP_CONTROLS",
+-        "Controls",
++        "操控方式",
+         GROUP_INPUT,
+         Target::Env,
+         Kind::Choice(&[
+-            ("auto", "Automatic"),
+-            ("mnk", "Keyboard and mouse"),
+-            ("direct", "Keyboard and mouse, direct bindings"),
+-            ("pad", "Gamepad only"),
++            ("auto", "自动"),
++            ("mnk", "键盘和鼠标"),
++            ("direct", "键盘和鼠标（直接绑定）"),
++            ("pad", "仅手柄"),
+         ]),
+-        "automatic",
+-        "Automatic follows the device used last.",
++        "自动",
++        "自动：跟随上次使用的设备。",
+     ),
+     s(
+         "LARP_PROMPTS",
+-        "Button prompts",
++        "按键提示",
+         GROUP_INPUT,
+         Target::Env,
+         Kind::Choice(&[
+-            ("auto", "Automatic"),
+-            ("keys", "Keyboard keys"),
++            ("auto", "自动"),
++            ("keys", "键盘按键"),
+             ("xbox", "Xbox"),
+             ("playstation", "PlayStation"),
+             ("nintendo", "Nintendo"),
+         ]),
+-        "automatic",
+-        "Which button icons the game shows.",
++        "自动",
++        "游戏显示的按键图标样式。",
+     ),
+     s(
+         "LARP_MOUSE_SENS",
+-        "Mouse sensitivity",
++        "鼠标灵敏度",
+         GROUP_INPUT,
+         Target::Env,
+         Kind::Text {
+@@ -415,65 +415,65 @@ pub const SETTINGS: &[Setting] = &[
+             validate: |v| v.parse::<f32>().is_ok_and(|f| f > 0.0 && f <= 20.0),
+         },
+         "1.0",
+-        "Mouse look multiplier.",
++        "视角旋转的鼠标倍率。",
+     ),
+     s(
+         "LARP_MOUSE_INVERT_Y",
+-        "Invert mouse Y",
++        "反转鼠标 Y 轴",
+         GROUP_INPUT,
+         Target::Env,
+         Kind::Choice(ON_OFF),
+-        "off",
+-        "Inverts vertical mouse look.",
++        "关闭",
++        "上下反转鼠标视角。",
+     ),
+     s(
+         "LARP_DS_TRIGGERS",
+-        "DualSense adaptive triggers",
++        "DualSense 自适应扳机",
+         GROUP_INPUT,
+         Target::Env,
+         Kind::Choice(ON_OFF),
+-        "on while a PlayStation pad is connected",
+-        "Adaptive triggers and light bar on a DualSense.",
++        "连接 PlayStation 手柄时开启",
++        "DualSense 手柄的自适应扳机和灯条。",
+     ),
+     s(
+         "LARP_NO_MODS",
+-        "Start without mods",
++        "不加载模组启动",
+         GROUP_MODS,
+         Target::Env,
+-        Kind::Choice(&[("1", "On (mods are not loaded)"), ("0", "Off")]),
+-        "off",
+-        "Skips every .dll and .asi in the mods folder without renaming anything.",
++        Kind::Choice(&[("1", "开（不加载模组）"), ("0", "关")]),
++        "关闭",
++        "跳过模组文件夹中的所有 .dll 和 .asi，且不重命名任何文件。",
+     ),
+     s(
+         "LARP_SAFE_MODE",
+-        "Safe mode",
++        "安全模式",
+         GROUP_MODS,
+         Target::Env,
+         Kind::Choice(ON_OFF),
+-        "off",
+-        "No mods, no frame generation, windowed. For finding what makes a start fail.",
++        "关闭",
++        "不加载模组、不启用帧生成、窗口化运行。用于排查启动失败的原因。",
+     ),
+     s(
+         "LARP_CRASH_DUMP",
+-        "Crash dumps",
++        "崩溃转储",
+         GROUP_DIAGNOSTICS,
+         Target::Env,
+-        Kind::Choice(&[("small", "Small"), ("full", "Full (large)"), ("0", "Off")]),
+-        "small",
+-        "What LARP writes next to crashes.log when the game crashes.",
++        Kind::Choice(&[("小型", "小型"), ("full", "完整（较大）"), ("0", "关")]),
++        "小型",
++        "游戏崩溃时 LARP 在 crashes.log 旁写入的内容。",
+     ),
+     s(
+         "LARP_D3D12_DRED",
+-        "Device-removed details",
++        "设备丢失详情",
+         GROUP_DIAGNOSTICS,
+         Target::Env,
+         Kind::Choice(ON_OFF),
+-        "off",
+-        "Records which command each list stopped at when the graphics device is lost. Costs some speed.",
++        "关闭",
++        "显卡设备丢失时记录每个命令列表停在哪条命令。会略微降低性能。",
+     ),
+     s(
+         "LARP_LOG",
+-        "Log filter",
++        "日志过滤",
+         GROUP_DIAGNOSTICS,
+         Target::Env,
+         Kind::Text {
+@@ -481,98 +481,98 @@ pub const SETTINGS: &[Setting] = &[
+             validate: log_filter,
+         },
+         "info",
+-        "How much goes into play.log.",
++        "写入 play.log 的详细程度。",
+     ),
+     s(
+         "LARP_LOG_FRAME_TIMES",
+-        "Log frame times",
++        "记录帧时间",
+         GROUP_DIAGNOSTICS,
+         Target::Env,
+         Kind::Choice(ON_OFF),
+-        "off",
+-        "Adds each frame's interval to the five-second frame reports.",
++        "关闭",
++        "在每 5 秒的帧报告中加入每帧的间隔。",
+     ),
+     s(
+         "profile",
+-        "Keyboard layout",
++        "键鼠布局",
+         GROUP_CONTROLS,
+         Target::Controls,
+         Kind::Choice(&[
+-            ("classic", "Classic PC"),
+-            ("modern", "Modern PC"),
+-            ("custom", "Custom (your own bindings)"),
++            ("经典 PC", "经典 PC"),
++            ("modern", "现代 PC"),
++            ("custom", "自定义（你自己的按键绑定）"),
+         ]),
+-        "classic",
+-        "The same choice as F10, Controls in the game. Key bindings themselves are edited there.",
++        "经典 PC",
++        "等同于游戏内 F10 → 操控中的选项。具体按键绑定需在该菜单中编辑。",
+     ),
+     s(
+         "sensitivity",
+-        "Mouse sensitivity (file)",
++        "鼠标灵敏度（文件）",
+         GROUP_CONTROLS,
+         Target::Controls,
+         Kind::Text {
+-            hint: "0.05 to 10",
++            hint: "0.05 到 10",
+             validate: |v| v.parse::<f32>().is_ok_and(|f| (0.05..=10.0).contains(&f)),
+         },
+-        "LARP_MOUSE_SENS, else 1.0",
+-        "A line in controls.ini wins over the switch of the same meaning in the Input group.",
++        "LARP_MOUSE_SENS，否则为 1.0",
++        "controls.ini 中的这一行优先于“输入”组中含义相同的开关。",
+     ),
+     s(
+         "invert_y",
+-        "Invert mouse Y (file)",
++        "反转鼠标 Y 轴（文件）",
+         GROUP_CONTROLS,
+         Target::Controls,
+         Kind::Choice(ON_OFF),
+-        "LARP_MOUSE_INVERT_Y, else off",
+-        "Wins over the switch in the Input group.",
++        "LARP_MOUSE_INVERT_Y，否则关闭",
++        "优先于“输入”组中的开关。",
+     ),
+     s(
+         "wheel_invert",
+-        "Invert mouse wheel",
++        "反转鼠标滚轮",
+         GROUP_CONTROLS,
+         Target::Controls,
+         Kind::Choice(ON_OFF),
+-        "off",
+-        "Swaps the direction of wheel scrolling in weapon and radio wheels.",
++        "关闭",
++        "反转武器轮盘和电台轮盘的滚轮方向。",
+     ),
+     s(
+         "vehicle_auto_center",
+-        "Vehicle camera auto-center",
++        "载具镜头自动回正",
+         GROUP_CONTROLS,
+         Target::Controls,
+         Kind::Choice(&[
+-            ("1", "On (the game's behaviour)"),
+-            ("0", "Off (the camera stays where you left it)"),
++            ("1", "开（游戏默认行为）"),
++            ("0", "关（镜头保持在你留下的位置）"),
+         ]),
+-        "set by the launch preset",
+-        "F8 cycles this while playing.",
++        "由启动预设决定",
++        "游玩时按 F8 循环切换。",
+     ),
+     s(
+         "keyboard_driving",
+-        "Keyboard driving",
++        "键盘驾驶",
+         GROUP_CONTROLS,
+         Target::Controls,
+         Kind::Choice(ON_OFF),
+-        "on in Classic PC",
+-        "At the wheel, W and S are gas and brake, A and D steer, Space is the handbrake.",
++        "经典 PC 下开启",
++        "驾驶时 W/S 为油门和刹车，A/D 转向，空格为手刹。",
+     ),
+     s(
+         "smooth_steering",
+-        "Progressive keyboard steering",
++        "渐进式键盘转向",
+         GROUP_CONTROLS,
+         Target::Controls,
+         Kind::Choice(ON_OFF),
+-        "on in Classic PC",
+-        "A and D turn the wheel gradually instead of at once.",
++        "经典 PC 下开启",
++        "A/D 会渐进转动方向盘，而不是立即打满。",
+     ),
+     s(
+         "flight_mouse",
+-        "Mouse flight control",
++        "鼠标飞行控制",
+         GROUP_CONTROLS,
+         Target::Controls,
+         Kind::Choice(ON_OFF),
+-        "off",
+-        "Pitch and roll with the mouse in the pilot seat.",
++        "关闭",
++        "在驾驶座中用鼠标控制俯仰和滚转。",
+     ),
+ ];
+ 
+@@ -612,11 +612,11 @@ impl Setting {
+     /// The label of the current value, or the raw text for something the launcher does not offer.
+     pub fn describe(&self, current: Option<&str>) -> String {
+         match (current, self.kind) {
+-            (None, _) => format!("Default ({})", self.default),
++            (None, _) => format!("默认（{}）", self.default),
+             (Some(v), Kind::Choice(options)) => options
+                 .iter()
+                 .find(|(o, _)| o.eq_ignore_ascii_case(v))
+-                .map_or_else(|| format!("{v} (set by hand)"), |(_, l)| (*l).to_owned()),
++                .map_or_else(|| format!("{v}（手动设置）"), |(_, l)| (*l).to_owned()),
+             (Some(v), Kind::Text { .. }) => v.to_owned(),
+         }
+     }
+@@ -624,7 +624,7 @@ impl Setting {
+     pub fn write(&self, file: &mut KeyValueFile, value: Option<&str>) -> Result<(), String> {
+         if let Some(v) = value {
+             if !self.accepts(v) {
+-                return Err(format!("{v:?} is not a value {} accepts.", self.label));
++                return Err(format!("{v:?} 不是 {} 可接受的值。", self.label));
+             }
+         }
+         file.set_or_remove(self.key, value.map(str::trim));
+@@ -764,7 +764,7 @@ mod tests {
+         assert_eq!(f.get("LARP_FRAME_GENERATION").as_deref(), Some("2x"));
+         let budget = Setting::by_key("stream_budget").unwrap();
+         assert!(
+-            budget.accepts("default")
++            budget.accepts("default（默认）")
+                 && budget.accepts("2000")
+                 && !budget.accepts("0")
+                 && !budget.accepts("lots")
+diff --git a/apps/launcher/src/core/stats.rs b/apps/launcher/src/core/stats.rs
+index e70bd6c..3193f83 100644
+--- a/apps/launcher/src/core/stats.rs
++++ b/apps/launcher/src/core/stats.rs
+@@ -116,7 +116,7 @@ impl Stats {
+     /// As `load`, and says when the file was there and gave nothing, and whether
+     /// sessions may be saved over it (see `config::load_own`).
+     pub fn load_checked(path: &Path) -> super::config::Loaded<Stats> {
+-        super::config::load_own(path, "statistics")
++        super::config::load_own(path, "统计")
+     }
+     /// Adds a session (the oldest drop off after `KEEP`) without saving.
+     pub fn add(&mut self, session: Session) {
+@@ -184,11 +184,11 @@ pub fn playtime_seconds(data_dir: &Path, stats: &Stats) -> u64 {
+ /// A plain-text result that reads the same from any launcher, for comparing numbers.
+ /// Only frames the game rendered are counted (LARP's reports do not include generated frames).
+ pub fn result_card(session: &Session, gpu: &str, title: &str) -> String {
+-    let fps = |v: Option<f32>| v.map_or("not measured".to_owned(), |f| format!("{f:.1}"));
++    let fps = |v: Option<f32>| v.map_or("未测量".to_owned(), |f| format!("{f:.1}"));
+     format!(
+-        "LARP run summary\r\nBuild: {}\r\nProfile: {}\r\nGraphics card: {}\r\nTitle: {}\r\nLength: {}\r\nAverage FPS (3D scene): {}\r\nLowest 5 s report: {}\r\nExit code: {}\r\n",
++        "LARP 运行摘要\r\n构建：{}\r\n配置：{}\r\n显卡：{}\r\n游戏：{}\r\n时长：{}\r\n平均 FPS（3D 场景）：{}\r\n最低 5 秒报告：{}\r\n退出码：{}\r\n",
+         if session.build.is_empty() {
+-            "unknown"
++            "未知"
+         } else {
+             &session.build
+         },
+@@ -319,6 +319,6 @@ os             Windows 10.0 build 26100\n\
+         ] {
+             assert!(card.contains(want), "{want}\n{card}");
+         }
+-        assert!(result_card(&Session::default(), "g", "t").contains("not measured"));
++        assert!(result_card(&Session::default(), "g", "t").contains("未测量"));
+     }
+ }
+diff --git a/apps/launcher/src/core/sysinfo.rs b/apps/launcher/src/core/sysinfo.rs
+index 1591623..841afa3 100644
+--- a/apps/launcher/src/core/sysinfo.rs
++++ b/apps/launcher/src/core/sysinfo.rs
+@@ -69,7 +69,7 @@ pub fn read() -> SystemInfo {
+         .unwrap_or(0)
+         >> 10;
+     SystemInfo {
+-        os: format!("{os} (kernel {})", kernel.trim()),
++        os: format!("{os}（内核 {}）", kernel.trim()),
+         cpu,
+         ram_mb,
+     }
+@@ -78,10 +78,10 @@ pub fn read() -> SystemInfo {
+ /// The text of `system-info.txt` in a report bundle.
+ pub fn report(sys: &SystemInfo, gpu: &GpuInfo, build_line: &str, profile: &str) -> String {
+     let mut out = format!(
+-        "LarpCity Launcher {}\r\nLARP build: {}\r\nProfile: {}\r\nSystem: {}\r\nProcessor: {}\r\nMemory: {} MB\r\n",
++        "LarpCity 启动器 {}\r\nLARP 构建：{}\r\n配置：{}\r\n系统：{}\r\n处理器：{}\r\n内存：{} MB\r\n",
+         crate::APP_VERSION,
+         if build_line.is_empty() {
+-            "unknown"
++            "未知"
+         } else {
+             build_line
+         },
+@@ -91,16 +91,16 @@ pub fn report(sys: &SystemInfo, gpu: &GpuInfo, build_line: &str, profile: &str)
+         sys.ram_mb
+     );
+     if gpu.adapters.is_empty() {
+-        out.push_str("Graphics: none recognised\r\n");
++        out.push_str("显卡：未识别\r\n");
+     }
+     for a in &gpu.adapters {
+         out.push_str(&format!(
+-            "Graphics: {} ({}, {} MB, driver {})\r\n",
++            "显卡：{}（{}，{} MB，驱动 {}）\r\n",
+             a.name,
+             a.vendor.label(),
+             a.vram >> 20,
+             if a.driver.is_empty() {
+-                "unknown"
++                "未知"
+             } else {
+                 &a.driver
+             }
+@@ -119,7 +119,7 @@ pub fn missing_window_library(wayland: bool, loads: &dyn Fn(&str) -> bool) -> Op
+         return None;
+     }
+     Some(
+-        "The launcher cannot open its window: the library libxkbcommon-x11 is not installed. Install the package libxkbcommon-x11-0 (Debian, Ubuntu) or libxkbcommon-x11 (Fedora, Arch), then start the launcher again."
++        "启动器无法打开窗口：未安装 libxkbcommon-x11 库。请安装 libxkbcommon-x11-0（Debian、Ubuntu）或 libxkbcommon-x11（Fedora、Arch）软件包，然后重新启动启动器。"
+             .to_owned(),
+     )
+ }
+diff --git a/apps/launcher/src/core/timefmt.rs b/apps/launcher/src/core/timefmt.rs
+index 28b5697..435b750 100644
+--- a/apps/launcher/src/core/timefmt.rs
++++ b/apps/launcher/src/core/timefmt.rs
+@@ -95,16 +95,16 @@ pub fn parse_rfc3339(s: &str) -> Option<f64> {
+ pub fn duration(seconds: u64) -> String {
+     let (h, m) = (seconds / 3600, seconds % 3600 / 60);
+     if h > 0 {
+-        format!("{h} h {m:02} min")
++        format!("{h} 小时 {m:02} 分")
+     } else {
+-        format!("{m} min")
++        format!("{m} 分钟")
+     }
+ }
+ 
+ /// How long something lasted, in a sentence: `less than a minute`, `12 min`, `1 h 05 min`.
+ pub fn span(seconds: u64) -> String {
+     if seconds < 60 {
+-        "less than a minute".into()
++        "不到一分钟".into()
+     } else {
+         duration(seconds)
+     }
+@@ -113,12 +113,12 @@ pub fn span(seconds: u64) -> String {
+ /// `Today`, `Yesterday`, `5 days ago`, or the date.
+ pub fn relative_day(unix: u64, now: u64) -> String {
+     if unix == 0 {
+-        return "Never".into();
++        return "从未".into();
+     }
+     match (now / 86_400).saturating_sub(unix / 86_400) {
+-        0 => "Today".into(),
+-        1 => "Yesterday".into(),
+-        n if n < 30 => format!("{n} days ago"),
++        0 => "今天".into(),
++        1 => "昨天".into(),
++        n if n < 30 => format!("{n} 天前"),
+         _ => date_time(unix)[..10].to_string(),
+     }
+ }
+@@ -157,8 +157,8 @@ mod tests {
+     fn formats_durations_and_sizes() {
+         assert_eq!(duration(0), "0 min");
+         assert_eq!(duration(3900), "1 h 05 min");
+-        assert_eq!(relative_day(0, 100), "Never");
+-        assert_eq!(relative_day(86_400 * 10 + 5, 86_400 * 11 + 1), "Yesterday");
++        assert_eq!(relative_day(0, 100), "从未");
++        assert_eq!(relative_day(86_400 * 10 + 5, 86_400 * 11 + 1), "昨天");
+         assert_eq!(size(512), "512 B");
+         assert_eq!(size(141_559_351), "135.0 MB");
+     }
+diff --git a/apps/launcher/src/core/update.rs b/apps/launcher/src/core/update.rs
+index d974d98..bddd94e 100644
+--- a/apps/launcher/src/core/update.rs
++++ b/apps/launcher/src/core/update.rs
+@@ -44,7 +44,7 @@ pub fn is_newer(candidate: &str, current: &str) -> bool {
+ /// a GitHub/Gitea API (`tag_name`, `html_url`, `body`), or a list of those (first entry).
+ pub fn parse_answer(json: &str, current: &str) -> Result<Option<UpdateInfo>, String> {
+     let data: serde_json::Value = serde_json::from_str(json)
+-        .map_err(|e| format!("The update answer is not valid JSON ({e})."))?;
++        .map_err(|e| format!("更新检查响应不是有效的 JSON（{e}）。"))?;
+     let obj = if data.is_array() { &data[0] } else { &data };
+     let s = |a: &str, b: &str| {
+         obj[a]
+@@ -56,7 +56,7 @@ pub fn parse_answer(json: &str, current: &str) -> Result<Option<UpdateInfo>, Str
+     };
+     let version = s("version", "tag_name");
+     if version.is_empty() {
+-        return Err("The update answer names no version.".into());
++        return Err("更新检查响应中没有版本号。".into());
+     }
+     if !is_newer(&version, current) {
+         return Ok(None);
+diff --git a/apps/launcher/src/core/ziputil.rs b/apps/launcher/src/core/ziputil.rs
+index 4cb49a6..d6d1f98 100644
+--- a/apps/launcher/src/core/ziputil.rs
++++ b/apps/launcher/src/core/ziputil.rs
+@@ -44,7 +44,7 @@ fn bad_component(name: &str) -> bool {
+ /// The relative path an entry may be written to, or an error naming the entry.
+ /// Absolute paths, drive letters, `..` and device names all fail.
+ pub fn safe_entry_path(raw: &str, enclosed: Option<PathBuf>) -> Result<PathBuf, String> {
+-    let unsafe_path = || format!("The archive has an unsafe path and was not unpacked: {raw}");
++    let unsafe_path = || format!("压缩包中包含不安全的路径，未解压：{raw}");
+     let path = enclosed.ok_or_else(unsafe_path)?;
+     if raw.contains("..\\") || raw.starts_with(['/', '\\']) || raw.contains(':') {
+         return Err(unsafe_path());
+@@ -68,11 +68,11 @@ pub fn extract(
+     progress: &dyn Fn(u64, u64),
+     cancel: &AtomicBool,
+ ) -> Result<Extracted, String> {
+-    let io = |e: io::Error| format!("Could not unpack: {e}");
++    let io = |e: io::Error| format!("无法解压：{e}");
+     let mut zip = zip::ZipArchive::new(File::open(zip_path).map_err(io)?)
+-        .map_err(|_| "The file is not a valid zip archive.".to_string())?;
++        .map_err(|_| "该文件不是有效的 zip 压缩包。".to_string())?;
+     if zip.len() > MAX_ENTRIES {
+-        return Err("The archive has too many entries and was not unpacked.".into());
++        return Err("压缩包中的条目过多，未解压。".into());
+     }
+     // Pass 1: validate every name, find the package root, add up the size.
+     let mut entries: Vec<(usize, PathBuf)> = Vec::new();
+@@ -81,7 +81,7 @@ pub fn extract(
+     for i in 0..zip.len() {
+         let f = zip
+             .by_index_raw(i)
+-            .map_err(|e| format!("The archive is damaged: {e}"))?;
++            .map_err(|e| format!("压缩包已损坏：{e}"))?;
+         let path = safe_entry_path(f.name(), f.enclosed_name())?;
+         if f.is_symlink() {
+             out.skipped_symlinks += 1;
+@@ -93,7 +93,7 @@ pub fn extract(
+         }
+     }
+     if total > MAX_UNPACKED {
+-        return Err("The archive unpacks to more than is plausible for a LARP package and was not unpacked.".into());
++        return Err("该压缩包解压后的体积超出 LARP 安装包的合理范围，未解压。".into());
+     }
+     let prefix = match strip_to {
+         None => PathBuf::new(),
+@@ -107,7 +107,7 @@ pub fn extract(
+                         .then(|| PathBuf::from(root.trim_end_matches('/')))
+                 })
+             })
+-            .ok_or("This archive is not a LARP package for this system.")?,
++            .ok_or("该压缩包不是适用于此系统的 LARP 安装包。")?,
+     };
+     // Pass 2: write.
+     let mut done = 0u64;
+@@ -128,21 +128,21 @@ pub fn extract(
+         }
+         let mut f = zip
+             .by_index(i)
+-            .map_err(|e| format!("The archive is damaged: {e}"))?;
++            .map_err(|e| format!("压缩包已损坏：{e}"))?;
+         let declared = f.size();
+         let mut file = File::create(&target).map_err(io)?;
+         let mut written = 0u64;
+         loop {
+             let n = f
+                 .read(&mut buf)
+-                .map_err(|e| format!("The archive is damaged: {e}"))?;
++                .map_err(|e| format!("压缩包已损坏：{e}"))?;
+             if n == 0 {
+                 break;
+             }
+             written += n as u64;
+             if written > declared {
+                 return Err(
+-                    "The archive holds more data than it declares and was not unpacked.".into(),
++                    "压缩包实际包含的数据超过其声明的大小，未解压。".into(),
+                 );
+             }
+             file.write_all(&buf[..n]).map_err(io)?;
+diff --git a/apps/launcher/src/ui/app.rs b/apps/launcher/src/ui/app.rs
+index b027700..ab10373 100644
+--- a/apps/launcher/src/ui/app.rs
++++ b/apps/launcher/src/ui/app.rs
+@@ -39,13 +39,13 @@ impl Page {
+     ];
+     pub fn label(self) -> &'static str {
+         match self {
+-            Page::Home => "Home",
+-            Page::Mods => "Mods",
+-            Page::Achievements => "Achievements",
+-            Page::Settings => "Settings",
+-            Page::Console => "Console",
+-            Page::Versions => "Versions",
+-            Page::About => "About",
++            Page::Home => "主页",
++            Page::Mods => "模组",
++            Page::Achievements => "成就",
++            Page::Settings => "设置",
++            Page::Console => "控制台",
++            Page::Versions => "版本",
++            Page::About => "关于",
+         }
+     }
+ }
+@@ -336,10 +336,10 @@ impl App {
+             match install::recover(&root) {
+                 Ok(_) => {
+                     let now = install::read_record(&root)
+-                        .map_or("the files from before".to_owned(), |r| r.tag);
++                        .map_or("之前的文件".to_owned(), |r| r.tag);
+                     app.notify(
+                         NoticeKind::Info,
+-                        format!("An install or a Go back was cut short last time. It has been settled: LARP is on {now}."),
++                        format!("上次的安装或回退未完成，现已处理完毕：LARP 当前版本为 {now}。"),
+                     );
+                 }
+                 Err(e) => app.notify(NoticeKind::Error, e),
+@@ -432,7 +432,7 @@ impl App {
+                 unreadable.push((
+                     target,
+                     format!(
+-                        "{} could not be read ({e}), so the launcher will not change it.",
++                        "{} 无法读取（{e}），因此启动器不会修改它。",
+                         path.display()
+                     ),
+                 ));
+@@ -486,7 +486,7 @@ impl App {
+         if let Err(e) = self.cfg.save(&self.dirs) {
+             self.notify(
+                 NoticeKind::Error,
+-                format!("Could not save the launcher's settings: {e}"),
++                format!("无法保存启动器设置：{e}"),
+             );
+         }
+     }
+@@ -614,8 +614,8 @@ impl App {
+             0 => {
+                 self.onboarding_error = Some(
+                     match self.os {
+-                        Os::Windows => "No game was found in an XboxGames folder on any drive. Choose the folder yourself.",
+-                        Os::Linux => "No game was found in an XboxGames folder on a mounted drive, or in Games in your home folder. Choose the folder yourself.",
++                        Os::Windows => "没有在任何磁盘的 XboxGames 文件夹中找到游戏。请手动选择文件夹。",
++                        Os::Linux => "没有在已挂载磁盘的 XboxGames 文件夹或主目录的 Games 文件夹中找到游戏。请手动选择文件夹。",
+                     }
+                     .into(),
+                 );
+@@ -644,11 +644,11 @@ impl App {
+     /// Files dropped on the Mods page.
+     pub fn add_mods(&mut self, files: &[PathBuf]) {
+         if self.running.is_some() {
+-            self.notify(NoticeKind::Error, "Close the game before changing mods.");
++            self.notify(NoticeKind::Error, "请先关闭游戏，再更改模组。");
+             return;
+         }
+         if !self.larp_installed() {
+-            self.notify(NoticeKind::Error, "Install LARP before adding mods.");
++            self.notify(NoticeKind::Error, "请先安装 LARP，再添加模组。");
+             return;
+         }
+         let folders = mods::Folders::of(&self.larp_root(), self.places().profile_mods);
+@@ -664,7 +664,7 @@ impl App {
+         if !added.is_empty() {
+             self.notify(
+                 NoticeKind::Success,
+-                format!("Added {} to {}.", added.join(", "), target.label()),
++                format!("已将 {} 添加到 {}。", added.join(", "), target.label()),
+             );
+         }
+         self.reload_files();
+@@ -687,7 +687,7 @@ impl App {
+         if let Some((_, why)) = self.unreadable.iter().find(|(t, _)| *t == target) {
+             return Some(why.clone());
+         }
+-        (target == Target::Controls && !self.controls_exists).then(|| "There is no controls.ini yet. The game writes one when you change a control in its F10 menu.".to_owned())
++        (target == Target::Controls && !self.controls_exists).then(|| "还没有 controls.ini。在游戏内 F10 菜单中更改按键后，游戏才会生成它。".to_owned())
+     }
+     fn file(&self, target: Target) -> &KeyValueFile {
+         match target {
+@@ -724,7 +724,7 @@ impl App {
+         if let Err(e) = self.file(target).save(&path) {
+             self.notify(
+                 NoticeKind::Error,
+-                format!("Could not write {}: {e}", path.display()),
++                format!("无法写入 {}：{e}", path.display()),
+             );
+         }
+     }
+@@ -776,7 +776,7 @@ impl App {
+             self.notify(
+                 NoticeKind::Error,
+                 format!(
+-                    "{}: the settings file cannot hold a value with ; or # in it.",
++                    "{}：设置文件中的值不能包含 ; 或 #。",
+                     setting.label
+                 ),
+             );
+@@ -817,7 +817,7 @@ impl App {
+         self.edits.clear();
+         self.notify(
+             NoticeKind::Success,
+-            format!("{n} settings are back to LARP's defaults. Your other lines were kept."),
++            format!("已将 {n} 项设置恢复为 LARP 默认值，你的其他行均已保留。"),
+         );
+     }
+     /// Whether the input presets do anything here: LARP's Linux start script does
+@@ -829,7 +829,7 @@ impl App {
+         if !self.input_presets_used() {
+             self.notify(
+                 NoticeKind::Error,
+-                format!("Input preset: {}", settings_schema::NOT_ON_LINUX),
++                format!("输入预设：{}", settings_schema::NOT_ON_LINUX),
+             );
+             return;
+         }
+@@ -841,16 +841,16 @@ impl App {
+ 
+     pub fn can_play(&self) -> Result<(), String> {
+         if self.running.is_some() {
+-            return Err("The game is already running.".into());
++            return Err("游戏已在运行。".into());
+         }
+         if self.task.is_some() {
+-            return Err("Wait for the current download or install to finish.".into());
++            return Err("请等待当前的下载或安装完成。".into());
+         }
+         if self.game.is_none() {
+-            return Err("Choose your game folder first (Settings).".into());
++            return Err("请先在设置中选择游戏文件夹。".into());
+         }
+         if !self.larp_installed() {
+-            return Err("LARP is not installed yet. Open Versions to install it.".into());
++            return Err("LARP 尚未安装。请打开“版本”页面进行安装。".into());
+         }
+         Ok(())
+     }
+@@ -858,12 +858,12 @@ impl App {
+     pub fn play(&mut self) {
+         let result = (|| {
+             self.can_play()?;
+-            let game = self.game.clone().ok_or("No game folder.")?;
++            let game = self.game.clone().ok_or("未设置游戏文件夹。")?;
+             let root = self.larp_root();
+             // A folder holding files of two versions is never started.
+             install::recover(&root)?;
+             larp::write_game_dir(&root, &game.dir)
+-                .map_err(|e| format!("Could not write game-dir.txt: {e}"))?;
++                .map_err(|e| format!("无法写入 game-dir.txt：{e}"))?;
+             let plan = larp::launch_plan(
+                 &root,
+                 self.os,
+@@ -872,7 +872,7 @@ impl App {
+                 &game.exe,
+             )?;
+             self.console.push(format!(
+-                "[launcher] starting {} as {}",
++                "[启动器] 正在启动 {}（{}）",
+                 self.larp_version().unwrap_or_else(|| "LARP".into()),
+                 self.cfg.profile.label()
+             ));
+@@ -885,7 +885,7 @@ impl App {
+                         .as_ref()
+                         .map_or(String::new(), |g| g.title.clone())
+                 } else {
+-                    "Playing with LARP".to_owned()
++                    "正在通过 LARP 游玩".to_owned()
+                 };
+                 self.presence = discord::Presence::connect(&self.cfg.discord_client_id).ok();
+                 if let Some(p) = &mut self.presence {
+@@ -899,7 +899,7 @@ impl App {
+     pub fn stop(&mut self) {
+         if let Some(run) = &mut self.running {
+             run.stop();
+-            self.console.push("[launcher] stopped by the player");
++            self.console.push("[启动器] 已被玩家停止");
+         }
+     }
+ 
+@@ -929,26 +929,26 @@ impl App {
+         if let Some(mut p) = self.presence.take() {
+             let _ = p.clear();
+         }
+-        const REPORT: &str = "Open Console and choose \"Collect logs for a bug report\" to get a zip for the report.";
++        const REPORT: &str = "请打开“控制台”并选择“收集日志用于问题反馈”，以获取用于反馈的 zip 压缩包。";
+         if ended.stopped {
+             self.notify(
+                 NoticeKind::Info,
+-                format!("Stopped after {}.", timefmt::span(seconds)),
++                format!("已停止，运行时长：{}。", timefmt::span(seconds)),
+             );
+         } else if let Some(signal) = ended.signal {
+             self.notify(
+                 NoticeKind::Error,
+-                format!("The game was ended by signal {signal}. {REPORT}"),
++                format!("游戏被信号 {signal} 终止。{REPORT}"),
+             );
+         } else if code == 0 {
+             self.notify(
+                 NoticeKind::Info,
+-                format!("The game closed after {}.", timefmt::span(seconds)),
++                format!("游戏已关闭，运行时长：{}。", timefmt::span(seconds)),
+             );
+         } else {
+             self.notify(
+                 NoticeKind::Error,
+-                format!("The game ended with code {code}. {REPORT}"),
++                format!("游戏已退出，退出码 {code}。{REPORT}"),
+             );
+         }
+         self.achievements = achievements::load(
+@@ -963,7 +963,7 @@ impl App {
+     pub fn refresh_releases(&mut self, force: bool) {
+         let (tx, wake, net) = (self.tx.clone(), self.wake.clone(), self.net.clone());
+         let (sources, cache) = (self.cfg.sources.clone(), self.dirs.release_cache());
+-        self.releases_note = "Looking for versions...".into();
++        self.releases_note = "正在查找版本……".into();
+         std::thread::spawn(move || {
+             let _ = tx.send(Msg::Releases(releases::load_releases(
+                 &sources,
+@@ -990,7 +990,7 @@ impl App {
+         if self.running.is_some() || self.task.is_some() {
+             self.notify(
+                 NoticeKind::Error,
+-                "Close the game and wait for other jobs before installing.",
++                "请先关闭游戏并等待其他任务完成后再安装。",
+             );
+             return;
+         }
+@@ -1004,12 +1004,12 @@ impl App {
+         let Some(asset) = release.asset(flavor, kind).cloned() else {
+             self.notify(
+                 NoticeKind::Error,
+-                format!("{} has no {} build.", release.tag, flavor.label()),
++                format!("{} 没有 {} 构建。", release.tag, flavor.label()),
+             );
+             return;
+         };
+         let task = Task {
+-            label: format!("Installing {}", release.tag),
++            label: format!("正在安装 {}", release.tag),
+             done: Default::default(),
+             total: Arc::new(AtomicU64::new(asset.size)),
+             cancel: Default::default(),
+@@ -1057,7 +1057,7 @@ impl App {
+                     let _ = std::fs::remove_file(old.path());
+                 }
+                 Ok(format!(
+-                    "{} is installed ({} files replaced, {} added, {} of yours kept). The checksum matched.",
++                    "{} 已安装（替换 {} 个文件，新增 {} 个，保留你的 {} 个文件）。校验和一致。",
+                     release.tag, report.replaced, report.added, report.kept
+                 ))
+             })();
+@@ -1068,22 +1068,22 @@ impl App {
+ 
+     pub fn rollback(&mut self) {
+         if self.running.is_some() {
+-            self.notify(NoticeKind::Error, "Close the game first.");
++            self.notify(NoticeKind::Error, "请先关闭游戏。");
+             return;
+         }
+         if self.task.is_some() {
+             self.notify(
+                 NoticeKind::Error,
+-                "Wait for the current download or install to finish.",
++                "请等待当前的下载或安装完成。",
+             );
+             return;
+         }
+         let result = install::rollback(&self.larp_root());
+         self.report(result, |prev| {
+             format!(
+-                "Back on {}.",
++                "已回退到 {}。",
+                 prev.as_ref()
+-                    .map_or("the previous files", |p| p.tag.as_str())
++                    .map_or("之前的文件", |p| p.tag.as_str())
+             )
+         });
+         self.reload_files();
+@@ -1101,13 +1101,13 @@ impl App {
+             self.reload_files();
+             self.notify(
+                 NoticeKind::Success,
+-                format!("Using the LARP in {}.", path.display()),
++                format!("正在使用 {} 中的 LARP。", path.display()),
+             );
+         } else {
+             let marker = larp::package_markers(self.os)[0];
+             self.notify(
+                 NoticeKind::Error,
+-                format!("That folder is not a Larp folder (it has no {marker})."),
++                format!("该文件夹不是 Larp 文件夹（缺少 {marker}）。"),
+             );
+         }
+     }
+@@ -1123,7 +1123,7 @@ impl App {
+         );
+         self.report(result, |p| {
+             format!(
+-                "Saves backed up to {}.",
++                "存档已备份到 {}。",
+                 p.file_name().unwrap_or_default().to_string_lossy()
+             )
+         });
+@@ -1132,7 +1132,7 @@ impl App {
+ 
+     pub fn restore_saves(&mut self, archive: &Path) {
+         if self.running.is_some() {
+-            self.notify(NoticeKind::Error, "Close the game before restoring saves.");
++            self.notify(NoticeKind::Error, "请先关闭游戏，再恢复存档。");
+             return;
+         }
+         let result = saves::restore(
+@@ -1143,10 +1143,10 @@ impl App {
+         );
+         self.report(result, |safety| match safety {
+             Some(p) => format!(
+-                "Saves restored. What was there before is in {}.",
++                "存档已恢复。恢复前的存档保存在 {}。",
+                 p.file_name().unwrap_or_default().to_string_lossy()
+             ),
+-            None => "Saves restored.".to_owned(),
++            None => "存档已恢复。".to_owned(),
+         });
+         self.backups = saves::list(&self.dirs.save_backups());
+     }
+@@ -1192,7 +1192,7 @@ impl App {
+ 
+     pub fn check_update(&mut self) {
+         if self.cfg.update_url.trim().is_empty() {
+-            self.notify(NoticeKind::Info, "No update address is set (Settings, Launcher updates), so nothing was checked. The launcher never updates itself.");
++            self.notify(NoticeKind::Info, "未设置更新地址（设置 → 启动器更新与链接），因此未检查更新。启动器不会自行更新。");
+             return;
+         }
+         let (tx, wake, net, url) = (
+@@ -1243,21 +1243,21 @@ impl App {
+             match msg {
+                 Msg::Releases(Ok((cache, fresh))) => {
+                     self.releases_note = match fresh {
+-                        Freshness::Cached => format!("List from {} (checked {}).", cache.source, timefmt::date_time(cache.fetched_unix)),
+-                        Freshness::NotModified => format!("Nothing new at {}.", cache.source),
+-                        Freshness::Fetched => format!("List updated from {}.", cache.source),
+-                        Freshness::Stale => format!("Could not reach {}. Showing the list from {}.", cache.source, timefmt::date_time(cache.fetched_unix)),
++                        Freshness::Cached => format!("版本列表来自 {}（检查于 {}）。", cache.source, timefmt::date_time(cache.fetched_unix)),
++                        Freshness::NotModified => format!("{} 没有新内容。", cache.source),
++                        Freshness::Fetched => format!("版本列表已从 {} 更新。", cache.source),
++                        Freshness::Stale => format!("无法连接到 {}。正在显示 {} 的列表。", cache.source, timefmt::date_time(cache.fetched_unix)),
+                     };
+                     self.releases = Some(cache);
+                 }
+                 Msg::Releases(Err(e)) => {
+-                    self.releases_note = "No version list could be loaded.".into();
++                    self.releases_note = "无法加载版本列表。".into();
+                     self.notify(NoticeKind::Error, e);
+                 }
+                 Msg::Installed(result) => {
+                     self.task = None;
+                     match result {
+-                        Err(e) if e == download::CANCELLED => self.notify(NoticeKind::Info, "Cancelled. The part already downloaded is kept and the next try continues from it."),
++                        Err(e) if e == download::CANCELLED => self.notify(NoticeKind::Info, "已取消。已下载的部分会保留，下次会从中断处继续。"),
+                         other => {
+                             if self.report(other, |m| m.clone()).is_some() {
+                                 self.cfg.larp_root = self.larp_root().to_string_lossy().into_owned();
+@@ -1268,7 +1268,7 @@ impl App {
+                     self.reload_files();
+                 }
+                 Msg::Report(result) => {
+-                    if let Some(bundle) = self.report(result, |b| format!("Report written: {} ({} files, personal paths replaced). Check it before you share it.", b.path.display(), b.files.len())) {
++                    if let Some(bundle) = self.report(result, |b| format!("报告已生成：{}（共 {} 个文件，已替换个人路径）。分享前请先检查内容。", b.path.display(), b.files.len())) {
+                         if let Some(dir) = bundle.path.parent() {
+                             let dir = dir.to_owned();
+                             self.open_folder(&dir);
+@@ -1277,8 +1277,8 @@ impl App {
+                 }
+                 Msg::Update(result) => {
+                     if let Some(info) = self.report(result, |u| match u {
+-                        Some(u) => format!("Launcher {} is available. Open About to see where to get it.", u.version),
+-                        None => "This launcher is up to date.".to_owned(),
++                        Some(u) => format!("启动器 {} 已发布。打开“关于”查看获取方式。", u.version),
++                        None => "启动器已是最新版本。".to_owned(),
+                     }) {
+                         self.update = info;
+                     }
+@@ -1340,122 +1340,122 @@ impl App {
+         let mut out = vec![
+             if self.running.is_some() {
+                 e(
+-                    "Stop the game",
+-                    "quit close kill end",
+-                    "Action",
++                    "停止游戏",
++                    "退出 关闭 结束 停止",
++                    "操作",
+                     Action::Stop,
+                 )
+             } else {
+-                e("Play", "start launch run game", "Action", Action::Play)
++                e("开始游戏", "开始 启动 运行 游戏", "操作", Action::Play)
+             },
+-            e("Home", "main start", "Page", Action::Go(Page::Home)),
+-            e("Mods", "dll asi plugins", "Page", Action::Go(Page::Mods)),
++            e("主页", "主页 主界面 开始", "页面", Action::Go(Page::Home)),
++            e("模组", "dll asi 插件", "页面", Action::Go(Page::Mods)),
+             e(
+-                "Browse mods",
+-                "list links find more plugins",
+-                "Page",
++                "浏览模组",
++                "列表 链接 查找 更多 插件",
++                "页面",
+                 Action::BrowseMods,
+             ),
+             e(
+-                "Achievements",
+-                "trophies progress",
+-                "Page",
++                "成就",
++                "奖杯 进度 成就",
++                "页面",
+                 Action::Go(Page::Achievements),
+             ),
+             e(
+-                "Settings",
+-                "options preferences configuration",
+-                "Page",
++                "设置",
++                "选项 偏好 配置 设置",
++                "页面",
+                 Action::Go(Page::Settings),
+             ),
+             e(
+-                "Console",
+-                "log output terminal",
+-                "Page",
++                "控制台",
++                "日志 输出 终端 控制台",
++                "页面",
+                 Action::Go(Page::Console),
+             ),
+             e(
+-                "Versions",
+-                "install update download rollback release build",
+-                "Page",
++                "版本",
++                "安装 更新 下载 回退 发布 构建 版本",
++                "页面",
+                 Action::Go(Page::Versions),
+             ),
+             e(
+-                "About",
+-                "credits license version links",
+-                "Page",
++                "关于",
++                "致谢 许可 版本 链接 关于",
++                "页面",
+                 Action::Go(Page::About),
+             ),
+             e(
+-                "Collect logs for a bug report",
+-                "zip diagnostics play.log crash dump report debug",
+-                "Action",
++                "收集日志用于问题反馈",
++                "zip 诊断 play.log 崩溃 转储 报告 调试 日志",
++                "操作",
+                 Action::CollectLogs,
+             ),
+             e(
+-                "Back up saves",
+-                "backup save game progress",
+-                "Action",
++                "备份存档",
++                "备份 存档 游戏 进度",
++                "操作",
+                 Action::BackupSaves,
+             ),
+             e(
+-                "Open saves folder",
+-                "data save",
+-                "Folder",
++                "打开存档文件夹",
++                "data 存档 数据",
++                "文件夹",
+                 Action::OpenSaves,
+             ),
+-            e("Open logs folder", "play.log", "Folder", Action::OpenLogs),
+-            e("Open mods folder", "dll asi", "Folder", Action::OpenMods),
++            e("打开日志文件夹", "play.log", "文件夹", Action::OpenLogs),
++            e("打开模组文件夹", "dll asi 模组", "文件夹", Action::OpenMods),
+             e(
+-                "Open Larp folder",
+-                "install root bin",
+-                "Folder",
++                "打开 Larp 文件夹",
++                "安装 目录 根目录 bin",
++                "文件夹",
+                 Action::OpenLarp,
+             ),
+             e(
+-                "Check for new LARP versions",
+-                "update release refresh",
+-                "Action",
++                "检查新的 LARP 版本",
++                "更新 发布 刷新",
++                "操作",
+                 Action::RefreshReleases,
+             ),
+             e(
+-                "Check for launcher updates",
+-                "update self",
+-                "Action",
++                "检查启动器更新",
++                "更新 启动器 自身",
++                "操作",
+                 Action::CheckUpdates,
+             ),
+             e(
+-                "Switch between light and dark",
+-                "theme look appearance",
+-                "Action",
++                "切换浅色/深色主题",
++                "主题 外观 浅色 深色",
++                "操作",
+                 Action::ToggleTheme,
+             ),
+             e(
+-                "Support on Ko-fi",
+-                "donate coffee tip",
+-                "Link",
++                "在 Ko-fi 上支持作者",
++                "捐赠 咖啡 打赏 支持",
++                "链接",
+                 Action::OpenUrl(crate::KOFI_URL.to_owned()),
+             ),
+             e(
+-                "Website",
+-                "larpcity.xyz guide docs",
+-                "Link",
++                "网站",
++                "larpcity.xyz 指南 文档",
++                "链接",
+                 Action::OpenUrl(crate::WEBSITE_URL.to_owned()),
+             ),
+         ];
+         if !self.cfg.fluxer_invite.is_empty() {
+             out.push(e(
+-                "Join Fluxer",
+-                "community chat invite",
+-                "Link",
++                "加入 Fluxer",
++                "社区 聊天 邀请",
++                "链接",
+                 Action::OpenUrl(self.cfg.fluxer_invite.clone()),
+             ));
+         }
+         out.extend(settings_schema::SETTINGS.iter().map(|s| {
+             e(
+                 s.label,
+-                &format!("{} {} setting", s.key, s.group),
+-                "Setting",
++                &format!("{} {} 设置", s.key, s.group),
++                "设置",
+                 Action::Setting(s.key),
+             )
+         }));
+@@ -1533,7 +1533,7 @@ fn pick_folder_dialog() -> Result<Option<String>, String> {
+ 
+ #[cfg(windows)]
+ fn pick_picture_dialog(start: &str) -> Result<Option<String>, String> {
+-    let mut dialog = rfd::FileDialog::new().add_filter("Pictures", &["png", "jpg", "jpeg"]);
++    let mut dialog = rfd::FileDialog::new().add_filter("图片", &["png", "jpg", "jpeg"]);
+     if Path::new(start).is_dir() {
+         dialog = dialog.set_directory(start);
+     }
+diff --git a/apps/launcher/src/ui/theme.rs b/apps/launcher/src/ui/theme.rs
+index 5469ced..456e8f2 100644
+--- a/apps/launcher/src/ui/theme.rs
++++ b/apps/launcher/src/ui/theme.rs
+@@ -13,6 +13,13 @@ const INTER_REGULAR: &[u8] = include_bytes!("../../assets/fonts/Inter-Regular.tt
+ const INTER_SEMIBOLD: &[u8] = include_bytes!("../../assets/fonts/Inter-SemiBold.ttf");
+ const INTER_BOLD: &[u8] = include_bytes!("../../assets/fonts/Inter-Bold.ttf");
+ 
++/// Noto Sans SC (SIL Open Font License 1.1, see `assets/fonts/OFL-NotoSansSC.txt`),
++/// subset to GB2312 and the punctuation the Chinese UI uses. Inter has no CJK
++/// glyphs, so these fonts come right after it in every family as the fall-back
++/// for Chinese text.
++const NOTO_REGULAR: &[u8] = include_bytes!("../../assets/fonts/NotoSansSC-Regular.ttf");
++const NOTO_BOLD: &[u8] = include_bytes!("../../assets/fonts/NotoSansSC-Bold.ttf");
++
+ pub fn semibold() -> FontFamily {
+     FontFamily::Name("semibold".into())
+ }
+@@ -45,19 +52,43 @@ pub fn install_fonts(ctx: &egui::Context, before_first_pass: bool) {
+         .get(&FontFamily::Proportional)
+         .cloned()
+         .unwrap_or_default();
+-    for (name, bytes, family) in [
+-        ("inter", INTER_REGULAR, FontFamily::Proportional),
+-        ("inter-semibold", INTER_SEMIBOLD, semibold()),
+-        ("inter-bold", INTER_BOLD, bold()),
++    fonts.font_data.insert(
++        "noto-sans-sc".to_owned(),
++        Arc::new(egui::FontData::from_static(NOTO_REGULAR)),
++    );
++    fonts.font_data.insert(
++        "noto-sans-sc-bold".to_owned(),
++        Arc::new(egui::FontData::from_static(NOTO_BOLD)),
++    );
++    for (name, bytes, cjk, family) in [
++        (
++            "inter",
++            INTER_REGULAR,
++            "noto-sans-sc",
++            FontFamily::Proportional,
++        ),
++        (
++            "inter-semibold",
++            INTER_SEMIBOLD,
++            "noto-sans-sc-bold",
++            semibold(),
++        ),
++        ("inter-bold", INTER_BOLD, "noto-sans-sc-bold", bold()),
+     ] {
+         fonts.font_data.insert(
+             name.to_owned(),
+             Arc::new(egui::FontData::from_static(bytes)),
+         );
+-        let mut list = vec![name.to_owned()];
++        let mut list = vec![name.to_owned(), cjk.to_owned()];
+         list.extend(fallbacks.iter().cloned());
+         fonts.families.insert(family, list);
+     }
++    // Console lines and file names may hold Chinese comments (user.env, options.ini).
++    if let Some(mono) = fonts.families.get_mut(&FontFamily::Monospace) {
++        if !mono.iter().any(|n| n == "noto-sans-sc") {
++            mono.push("noto-sans-sc".to_owned());
++        }
++    }
+     ctx.set_fonts(fonts);
+     ctx.data_mut(|d| d.insert_temp(fonts_flag(), before_first_pass));
+ }
+diff --git a/apps/launcher/src/ui/views.rs b/apps/launcher/src/ui/views.rs
+index e6c208a..c758663 100644
+--- a/apps/launcher/src/ui/views.rs
++++ b/apps/launcher/src/ui/views.rs
+@@ -144,7 +144,7 @@ impl Shell {
+                             Page::About => padded(ui, |ui| pages::about(ui, app, art, &p)),
+                         }
+                     });
+-                    w::scroll_bar(ui, &p, &page, "Page scroll bar");
++                    w::scroll_bar(ui, &p, &page, "页面滚动条");
+                     footer(ui, footer_rect, app, &p);
+                 });
+             toasts(ctx, app, &p, footer_rect.height() + 28.0);
+@@ -218,17 +218,17 @@ fn folder_row(ui: &mut Ui, app: &mut App, p: &Palette, label: &str, pick: Pick)
+         _ => (app.cfg.cache_dir.clone(), "cache"),
+     };
+     let value = if custom.is_empty() {
+-        format!("Default · {default_name}")
++        format!("默认 · {default_name}")
+     } else {
+         custom.clone()
+     };
+     let lower = label.to_lowercase();
+-    let action = format!("Choose another {lower} folder");
++    let action = format!("选择其他{lower}文件夹");
+     if w::nav_row(ui, p, label, &value, &action).clicked() {
+         app.pick_folder(pick);
+     }
+     if !custom.is_empty()
+-        && w::text_button(ui, &format!("Use the default {lower} folder")).clicked()
++        && w::text_button(ui, &format!("使用默认{lower}文件夹")).clicked()
+     {
+         match pick {
+             Pick::Saves => app.cfg.saves_dir.clear(),
+@@ -242,9 +242,9 @@ fn folder_row(ui: &mut Ui, app: &mut App, p: &Palette, label: &str, pick: Pick)
+ fn folder_rows(ui: &mut Ui, app: &mut App, p: &Palette) {
+     w::card(ui, p, |ui| {
+         ui.spacing_mut().item_spacing.y = 4.0;
+-        folder_row(ui, app, p, "Saves", Pick::Saves);
++        folder_row(ui, app, p, "存档", Pick::Saves);
+         ui.separator();
+-        folder_row(ui, app, p, "Cache", Pick::Cache);
++        folder_row(ui, app, p, "缓存", Pick::Cache);
+     });
+ }
+ 
+@@ -260,7 +260,7 @@ fn game_icon(ui: &mut Ui, app: &App, art: &mut Art, p: &Palette, size: f32) {
+                 egui::Image::new(&t)
+                     .fit_to_exact_size(Vec2::splat(size))
+                     .corner_radius(CornerRadius::same(8))
+-                    .alt_text("Game icon"),
++                    .alt_text("游戏图标"),
+             );
+         }
+         None => {
+@@ -277,7 +277,7 @@ fn game_icon(ui: &mut Ui, app: &App, art: &mut Art, p: &Palette, size: f32) {
+ fn game_title(app: &App) -> String {
+     app.game
+         .as_ref()
+-        .map_or_else(|| "No game selected".to_owned(), |g| g.title.clone())
++        .map_or_else(|| "未选择游戏".to_owned(), |g| g.title.clone())
+ }
+ 
+ // -------------------------------------------------------------------- frame of the main window
+@@ -317,9 +317,9 @@ fn top_bar(ctx: &egui::Context, app: &mut App, art: &Art, p: &Palette) {
+                         ui.separator();
+                     }
+                     let search = if compact_search {
+-                        w::icon_button(ui, "🔍", "Search Launcher (Ctrl+K)")
++                        w::icon_button(ui, "🔍", "搜索启动器 (Ctrl+K)")
+                     } else {
+-                        ui.button("🔍 Search Launcher   Ctrl+K")
++                        ui.button("🔍 搜索启动器   Ctrl+K")
+                     };
+                     if search.clicked() {
+                         app.search_open = true;
+@@ -375,22 +375,22 @@ fn footer(ui: &mut Ui, rect: egui::Rect, app: &mut App, p: &Palette) {
+     let short = |long: &'static str, short: &'static str| if compact { short } else { long };
+     if named_button(
+         ui,
+-        short("☕ Support on Ko-fi", "☕ Ko-fi"),
+-        "Support on Ko-fi",
++        short("☕ 在 Ko-fi 上支持作者", "☕ Ko-fi"),
++        "在 Ko-fi 上支持作者",
+     )
+     .on_hover_text(crate::KOFI_URL)
+     .clicked()
+     {
+         app.open_url(crate::KOFI_URL);
+     }
+-    if named_button(ui, short("🌐 Website", "🌐"), "Website")
++    if named_button(ui, short("🌐 网站", "🌐"), "网站")
+         .on_hover_text(crate::WEBSITE_URL)
+         .clicked()
+     {
+         app.open_url(crate::WEBSITE_URL);
+     }
+     if !app.cfg.fluxer_invite.is_empty()
+-        && named_button(ui, short("💬 Join Fluxer", "💬"), "Join Fluxer")
++        && named_button(ui, short("💬 加入 Fluxer", "💬"), "加入 Fluxer")
+             .on_hover_text(&app.cfg.fluxer_invite)
+             .clicked()
+     {
+@@ -406,8 +406,8 @@ fn footer(ui: &mut Ui, rect: egui::Rect, app: &mut App, p: &Palette) {
+                 ));
+             }
+         }
+-        let check = named_button(ui, short("⟳ Check for Updates", "⟳"), "Check for Updates")
+-            .on_hover_text("Looks for a newer LARP version");
++        let check = named_button(ui, short("⟳ 检查更新", "⟳"), "检查更新")
++            .on_hover_text("查找较新的 LARP 版本");
+         if check.clicked() {
+             app.run_action(Action::RefreshReleases);
+             if !app.cfg.update_url.trim().is_empty() {
+@@ -444,12 +444,12 @@ fn task_strip(ui: &mut Ui, app: &mut App, p: &Palette) {
+                 let frac = (done as f32 / total as f32).clamp(0.0, 1.0);
+                 w::progress(ui, p, frac, 240.0);
+                 ui.label(format!(
+-                    "{} of {} ({:.0} %)",
++                    "{} / {}（{:.0}%）",
+                     timefmt::size(done),
+                     timefmt::size(total),
+                     frac * 100.0
+                 ));
+-                cancel = ui.button("Cancel").clicked();
++                cancel = ui.button("取消").clicked();
+             });
+         });
+     if cancel {
+@@ -487,9 +487,9 @@ fn toasts(ctx: &egui::Context, app: &mut App, p: &Palette, above: f32) {
+             ui.set_width(width);
+             for (i, n) in app.notices.iter().enumerate() {
+                 let (word, glyph, colour) = match n.kind {
+-                    NoticeKind::Info => ("Note", "ℹ", p.accent_text),
+-                    NoticeKind::Success => ("Done", "✔", p.success),
+-                    NoticeKind::Error => ("Problem", "⚠", p.danger),
++                    NoticeKind::Info => ("提示", "ℹ", p.accent_text),
++                    NoticeKind::Success => ("完成", "✔", p.success),
++                    NoticeKind::Error => ("问题", "⚠", p.danger),
+                 };
+                 let card = egui::Frame::new()
+                     .fill(p.surface)
+@@ -523,7 +523,7 @@ fn toasts(ctx: &egui::Context, app: &mut App, p: &Palette, above: f32) {
+                                     ui.add_space(4.0);
+                                 },
+                             );
+-                            let close = w::text_button(ui, "Dismiss");
++                            let close = w::text_button(ui, "关闭");
+                             focus_inside |= close.has_focus();
+                             if close.clicked() {
+                                 dismiss = Some(i);
+diff --git a/apps/launcher/src/ui/views/home.rs b/apps/launcher/src/ui/views/home.rs
+index 7062683..bfdd6ba 100644
+--- a/apps/launcher/src/ui/views/home.rs
++++ b/apps/launcher/src/ui/views/home.rs
+@@ -20,7 +20,7 @@ pub fn home(ui: &mut Ui, app: &mut App, art: &mut Art, p: &Palette) {
+         if app.game.is_none() {
+             ui.label(
+                 RichText::new(
+-                    "Note: no game folder is set. Choose it in Settings, under Game and folders.",
++                    "提示：尚未设置游戏文件夹。请在“设置 → 游戏与文件夹”中选择。",
+                 )
+                 .color(p.text_muted),
+             );
+@@ -67,11 +67,11 @@ fn banner(ui: &mut Ui, app: &mut App, art: &mut Art, p: &Palette) {
+         None => w::empty_banner(ui, rect, p, art, app.cfg.theme == Theme::Dark),
+     }
+     resp.context_menu(|ui| {
+-        if ui.button("Change banner…").clicked() {
++        if ui.button("更换横幅图片…").clicked() {
+             app.pick_folder(Pick::Banner);
+             ui.close();
+         }
+-        if !app.cfg.banner.is_empty() && ui.button("Use the game's own picture").clicked() {
++        if !app.cfg.banner.is_empty() && ui.button("使用游戏自带的图片").clicked() {
+             app.cfg.banner.clear();
+             app.save_cfg();
+             ui.close();
+@@ -81,7 +81,7 @@ fn banner(ui: &mut Ui, app: &mut App, art: &mut Art, p: &Palette) {
+ 
+ fn setup_guide(ui: &mut Ui, app: &mut App) {
+     if ui
+-        .button("Open Setup Guide ↗")
++        .button("打开安装指南 ↗")
+         .on_hover_text(crate::SETUP_GUIDE_URL)
+         .clicked()
+     {
+@@ -97,12 +97,12 @@ fn version_chip(ui: &mut Ui, app: &mut App) {
+             .filter(|v| !v.is_empty()),
+         app.larp_version(),
+     ) {
+-        (Some(game), Some(larp)) => format!("Version {game} · LARP {larp}"),
+-        (Some(game), None) => format!("Version {game} · LARP not installed"),
++        (Some(game), Some(larp)) => format!("游戏版本 {game} · LARP {larp}"),
++        (Some(game), None) => format!("游戏版本 {game} · LARP 未安装"),
+         (None, Some(larp)) => format!("LARP {larp}"),
+-        (None, None) => "LARP not installed".to_owned(),
++        (None, None) => "LARP 未安装".to_owned(),
+     };
+-    if ui.button(chip).on_hover_text("Open Versions").clicked() {
++    if ui.button(chip).on_hover_text("打开“版本”页面").clicked() {
+         app.run_action(Action::Go(Page::Versions));
+     }
+ }
+@@ -115,7 +115,7 @@ fn title_row(ui: &mut Ui, app: &mut App, art: &mut Art, p: &Palette, wide: bool)
+         ui.vertical(|ui| {
+             ui.spacing_mut().item_spacing.y = 0.0;
+             ui.label(
+-                theme::strong("CURRENT GAME")
++                theme::strong("当前游戏")
+                     .size(11.0)
+                     .color(p.text_muted)
+                     .extra_letter_spacing(0.8),
+@@ -154,17 +154,17 @@ fn console_choice(ui: &mut Ui, app: &mut App) -> egui::Response {
+             }
+         })
+         .response
+-        .on_hover_text("The console profile the game is started with")
++        .on_hover_text("启动游戏时使用的主机配置")
+ }
+ 
+ fn mods_shortcut(ui: &mut Ui, app: &mut App) {
+-    if w::icon_button(ui, "🔌", "Mods").clicked() {
++    if w::icon_button(ui, "🔌", "模组").clicked() {
+         app.run_action(Action::Go(Page::Mods));
+     }
+ }
+ 
+ fn settings_shortcut(ui: &mut Ui, app: &mut App) {
+-    if w::icon_button(ui, "⚙", "Settings").clicked() {
++    if w::icon_button(ui, "⚙", "设置").clicked() {
+         app.run_action(Action::Go(Page::Settings));
+     }
+ }
+@@ -172,13 +172,13 @@ fn settings_shortcut(ui: &mut Ui, app: &mut App) {
+ fn play_row(ui: &mut Ui, app: &mut App, p: &Palette, wide: bool) {
+     ui.horizontal(|ui| {
+         if app.running.is_some() {
+-            if w::primary_pill(ui, p, "■  STOP", 140.0).clicked() {
++            if w::primary_pill(ui, p, "■  停止", 140.0).clicked() {
+                 app.stop();
+             }
+         } else if app.larp_installed() {
+             let ready = app.can_play();
+             let resp = ui
+-                .add_enabled_ui(ready.is_ok(), |ui| w::primary_pill(ui, p, "▶  PLAY", 140.0))
++                .add_enabled_ui(ready.is_ok(), |ui| w::primary_pill(ui, p, "▶  开始游戏", 140.0))
+                 .inner;
+             if let Err(why) = &ready {
+                 resp.clone().on_disabled_hover_text(why);
+@@ -186,21 +186,21 @@ fn play_row(ui: &mut Ui, app: &mut App, p: &Palette, wide: bool) {
+             if resp.clicked() {
+                 app.play();
+             }
+-        } else if w::primary_pill(ui, p, "⬇  INSTALL LARP", 190.0).clicked() {
++        } else if w::primary_pill(ui, p, "⬇  安装 LARP", 190.0).clicked() {
+             app.run_action(Action::Go(Page::Versions));
+         }
+         ui.add_space(16.0);
+         let now = timefmt::now_unix();
+         let playtime = crate::core::stats::playtime_seconds(&app.data_dir(), &app.stats);
+         let (unlocked, total) = achievements::summary(&app.achievements);
+-        w::stat(ui, p, "Playtime", &timefmt::duration(playtime));
++        w::stat(ui, p, "游玩时长", &timefmt::duration(playtime));
+         ui.add_space(16.0);
+         w::stat(
+             ui,
+             p,
+-            "Last Played",
++            "上次游玩",
+             &if app.running.is_some() {
+-                "Now".to_owned()
++                "现在".to_owned()
+             } else {
+                 timefmt::relative_day(app.stats.last_played(), now)
+             },
+@@ -209,11 +209,11 @@ fn play_row(ui: &mut Ui, app: &mut App, p: &Palette, wide: bool) {
+         w::stat(
+             ui,
+             p,
+-            "Achievements",
++            "成就",
+             &if total == 0 {
+                 "—".to_owned()
+             } else {
+-                format!("{unlocked} of {total}")
++                format!("{unlocked} / {total}")
+             },
+         );
+         if wide {
+@@ -223,14 +223,14 @@ fn play_row(ui: &mut Ui, app: &mut App, p: &Palette, wide: bool) {
+                 mods_shortcut(ui, app);
+                 ui.add_space(8.0);
+                 let choice = console_choice(ui, app);
+-                let label = ui.label("Console");
++                let label = ui.label("主机配置");
+                 choice.labelled_by(label.id);
+             });
+         }
+     });
+     if !wide {
+         ui.horizontal(|ui| {
+-            let label = ui.label("Console");
++            let label = ui.label("主机配置");
+             console_choice(ui, app).labelled_by(label.id);
+             mods_shortcut(ui, app);
+             settings_shortcut(ui, app);
+@@ -239,17 +239,17 @@ fn play_row(ui: &mut Ui, app: &mut App, p: &Palette, wide: bool) {
+ }
+ 
+ fn statistics(ui: &mut Ui, app: &mut App, p: &Palette) {
+-    w::heading(ui, p, "Statistics");
++    w::heading(ui, p, "统计数据");
+     ui.columns(3, |cols| {
+         let fps = app
+             .stats
+             .average_fps()
+             .map_or("—".to_owned(), |f| format!("{f:.0}"));
+-        w::stat(&mut cols[0], p, "Average FPS", &fps);
++        w::stat(&mut cols[0], p, "平均帧率", &fps);
+         w::stat(
+             &mut cols[1],
+             p,
+-            "Longest Session",
++            "最长单次游玩",
+             &app.stats
+                 .longest()
+                 .map_or("—".to_owned(), timefmt::duration),
+@@ -257,7 +257,7 @@ fn statistics(ui: &mut Ui, app: &mut App, p: &Palette) {
+         w::stat(
+             &mut cols[2],
+             p,
+-            "Sessions Played",
++            "游玩次数",
+             &app.stats.count().to_string(),
+         );
+     });
+@@ -267,14 +267,14 @@ fn statistics(ui: &mut Ui, app: &mut App, p: &Palette) {
+                 ui,
+                 p,
+                 format!(
+-                    "Last run: {}, average {} FPS in the 3D scene.",
++                    "上次运行：{}，3D 场景平均 {} FPS。",
+                     timefmt::span(last.seconds),
+                     last.average_fps
+-                        .map_or("not measured".to_owned(), |f| format!("{f:.1}"))
++                        .map_or("未测量".to_owned(), |f| format!("{f:.1}"))
+                 ),
+             );
+-            if w::text_button(ui, "Copy run summary")
+-                .on_hover_text("A plain-text result to compare with other setups")
++            if w::text_button(ui, "复制运行摘要")
++                .on_hover_text("纯文本结果，便于与其他配置对比")
+                 .clicked()
+             {
+                 ui.ctx().copy_text(crate::core::stats::result_card(
+@@ -292,15 +292,15 @@ fn achievement_strip(ui: &mut Ui, app: &mut App, p: &Palette) {
+     ui.add_space(16.0);
+     ui.horizontal(|ui| {
+         ui.label(
+-            theme::strong("ACHIEVEMENTS")
++            theme::strong("成就")
+                 .size(12.0)
+                 .color(p.text_muted)
+                 .extra_letter_spacing(0.8),
+         );
+         if !app.achievements.is_empty() {
+             ui.with_layout(Layout::right_to_left(Align::Center), |ui| {
+-                if w::text_button(ui, "View all ›")
+-                    .on_hover_text("Open the Achievements page")
++                if w::text_button(ui, "查看全部 ›")
++                    .on_hover_text("打开“成就”页面")
+                     .clicked()
+                 {
+                     app.run_action(Action::Go(Page::Achievements));
+@@ -313,7 +313,7 @@ fn achievement_strip(ui: &mut Ui, app: &mut App, p: &Palette) {
+         w::muted(
+             ui,
+             p,
+-            "Nothing recorded yet. Progress appears here once LARP writes it while you play.",
++            "暂无记录。游玩过程中 LARP 写入进度后会显示在这里。",
+         );
+         return;
+     }
+@@ -337,7 +337,7 @@ fn achievement_strip(ui: &mut Ui, app: &mut App, p: &Palette) {
+                         Layout::left_to_right(Align::Center),
+                         |ui| {
+                             if a.unlocked() {
+-                                w::muted(ui, p, "Unlocked ✔");
++                                w::muted(ui, p, "已解锁 ✔");
+                             } else {
+                                 w::progress(
+                                     ui,
+diff --git a/apps/launcher/src/ui/views/onboarding.rs b/apps/launcher/src/ui/views/onboarding.rs
+index 1b3558f..8d5f8d1 100644
+--- a/apps/launcher/src/ui/views/onboarding.rs
++++ b/apps/launcher/src/ui/views/onboarding.rs
+@@ -36,11 +36,11 @@ pub fn show(ctx: &egui::Context, app: &mut App, art: &mut Art, p: &Palette) {
+                     ui.add_space(32.0);
+                     // The pager says where you are in words as well as dots.
+                     w::pager(ui, p, app.onboarding_step, 3);
+-                    w::muted(ui, p, format!("Step {} of 3", app.onboarding_step + 1));
++                    w::muted(ui, p, format!("第 {} 步，共 3 步", app.onboarding_step + 1));
+                     ui.add_space(16.0);
+                 });
+             });
+-            w::scroll_bar(ui, p, &page, "Page scroll bar");
++            w::scroll_bar(ui, p, &page, "页面滚动条");
+         });
+ }
+ 
+@@ -70,18 +70,18 @@ fn step_folder(ui: &mut Ui, app: &mut App, art: &Art, p: &Palette) {
+             .fit_to_exact_size(Vec2::splat(72.0))
+             .alt_text("LarpCity"),
+     );
+-    title(ui, "Select Your Game Folder");
++    title(ui, "选择游戏文件夹");
+     ui.label(
+-        RichText::new("Choose the folder containing appxmanifest.xml and your game executable.")
++        RichText::new("选择包含 appxmanifest.xml 和游戏可执行文件的文件夹。")
+             .color(p.text_muted),
+     );
+     ui.add_space(16.0);
+     centred_row(ui, 350.0, 46.0, |ui| {
+-        if w::primary_pill(ui, p, "Choose Folder", 190.0).clicked() {
++        if w::primary_pill(ui, p, "选择文件夹", 190.0).clicked() {
+             app.pick_folder(Pick::Game);
+         }
+-        if w::secondary_pill(ui, "Find it for me")
+-            .on_hover_text("Looks in the XboxGames folder of each drive")
++        if w::secondary_pill(ui, "帮我查找")
++            .on_hover_text("在每个磁盘的 XboxGames 文件夹中查找")
+             .clicked()
+         {
+             app.find_game();
+@@ -94,7 +94,7 @@ fn step_folder(ui: &mut Ui, app: &mut App, art: &Art, p: &Palette) {
+         let width = (ui.available_width() - 320.0).clamp(220.0, 420.0);
+         let edit = w::labelled_edit(
+             ui,
+-            "Or type the folder path:",
++            "或输入文件夹路径：",
+             &mut app.path_input,
+             "D:\\Games\\MyGame",
+             width,
+@@ -102,18 +102,18 @@ fn step_folder(ui: &mut Ui, app: &mut App, art: &Art, p: &Palette) {
+         go = edit.lost_focus() && ui.input(|i| i.key_pressed(Key::Enter));
+         // The filled button is the one that will work.
+         go |= if found == Some(true) {
+-            w::primary(ui, p, "Use this folder").clicked()
++            w::primary(ui, p, "使用此文件夹").clicked()
+         } else {
+-            ui.button("Use this folder").clicked()
++            ui.button("使用此文件夹").clicked()
+         };
+     });
+     // Said in words under the field while typing, before anything is pressed.
+     match found {
+         Some(true) => {
+-            status(ui, p, "✔", p.success, "appxmanifest.xml found");
++            status(ui, p, "✔", p.success, "已找到 appxmanifest.xml");
+         }
+         Some(false) => {
+-            w::muted(ui, p, "appxmanifest.xml not found here");
++            w::muted(ui, p, "此处未找到 appxmanifest.xml");
+         }
+         None => {}
+     }
+@@ -125,7 +125,7 @@ fn step_folder(ui: &mut Ui, app: &mut App, art: &Art, p: &Palette) {
+     }
+     if app.found_games.len() > 1 {
+         ui.add_space(8.0);
+-        w::muted(ui, p, "More than one game was found. Choose one:");
++        w::muted(ui, p, "找到多个游戏，请选择一个：");
+         let mut chosen = None;
+         for g in &app.found_games {
+             let text = format!("{}  ·  {}", g.title, g.dir.display());
+@@ -143,7 +143,7 @@ fn step_folder(ui: &mut Ui, app: &mut App, art: &Art, p: &Palette) {
+     }
+     if let Some(e) = &app.onboarding_error {
+         ui.add_space(8.0);
+-        status(ui, p, "⚠", p.danger, &format!("Problem: {e}"));
++        status(ui, p, "⚠", p.danger, &format!("问题：{e}"));
+     }
+ }
+ 
+@@ -155,10 +155,10 @@ fn step_game(ui: &mut Ui, app: &mut App, art: &mut Art, p: &Palette) {
+     ui.allocate_ui(Vec2::new(width, 0.0), |ui| folder_rows(ui, app, p));
+     ui.add_space(16.0);
+     centred_row(ui, 282.0, 46.0, |ui| {
+-        if w::secondary_pill(ui, "Back").clicked() {
++        if w::secondary_pill(ui, "返回").clicked() {
+             app.onboarding_step = 0;
+         }
+-        if w::primary_pill(ui, p, "Continue", 190.0).clicked() {
++        if w::primary_pill(ui, p, "继续", 190.0).clicked() {
+             app.onboarding_step = 2;
+         }
+     });
+@@ -167,12 +167,12 @@ fn step_game(ui: &mut Ui, app: &mut App, art: &mut Art, p: &Palette) {
+ fn step_look(ui: &mut Ui, app: &mut App, art: &Art, p: &Palette) {
+     let dark = app.cfg.theme == Theme::Dark;
+     ui.label(RichText::new(if dark { "🌙" } else { "☀" }).size(64.0));
+-    title(ui, "Choose Your Look");
++    title(ui, "选择外观");
+     ui.add_space(8.0);
+     // The two cards are one centred pair, each with its name under it.
+     centred_row(ui, 424.0, 156.0, |ui| {
+         ui.spacing_mut().item_spacing.x = 24.0;
+-        for (look, name) in [(Theme::Light, "Light"), (Theme::Dark, "Dark")] {
++        for (look, name) in [(Theme::Light, "浅色"), (Theme::Dark, "深色")] {
+             ui.allocate_ui_with_layout(
+                 Vec2::new(200.0, 156.0),
+                 Layout::top_down(Align::Center),
+@@ -188,10 +188,10 @@ fn step_look(ui: &mut Ui, app: &mut App, art: &Art, p: &Palette) {
+     });
+     ui.add_space(16.0);
+     centred_row(ui, 282.0, 46.0, |ui| {
+-        if w::secondary_pill(ui, "Back").clicked() {
++        if w::secondary_pill(ui, "返回").clicked() {
+             app.onboarding_step = 1;
+         }
+-        if w::primary_pill(ui, p, "Get Started", 190.0).clicked() {
++        if w::primary_pill(ui, p, "开始使用", 190.0).clicked() {
+             app.finish_onboarding();
+         }
+     });
+diff --git a/apps/launcher/src/ui/views/overlays.rs b/apps/launcher/src/ui/views/overlays.rs
+index 16bf12c..9377221 100644
+--- a/apps/launcher/src/ui/views/overlays.rs
++++ b/apps/launcher/src/ui/views/overlays.rs
+@@ -17,11 +17,11 @@ pub fn search(ctx: &egui::Context, app: &mut App, p: &Palette) {
+     let modal = egui::Modal::new(egui::Id::new("search")).show(ctx, |ui| {
+         ui.set_width((ctx.content_rect().width() - 64.0).min(560.0));
+         ui.spacing_mut().item_spacing.y = 8.0;
+-        let l = ui.label(theme::strong("Search Launcher"));
++        let l = ui.label(theme::strong("搜索启动器"));
+         let edit = ui
+             .add(
+                 w::edit(&mut app.search_query, f32::INFINITY)
+-                    .hint_text("Type a page, an action or a setting"),
++                    .hint_text("输入页面、操作或设置名称"),
+             )
+             .labelled_by(l.id);
+         if app.focus_search {
+@@ -46,7 +46,7 @@ pub fn search(ctx: &egui::Context, app: &mut App, p: &Palette) {
+         }
+         ui.add_space(4.0);
+         if hits.is_empty() {
+-            w::muted(ui, p, "Nothing matches.");
++            w::muted(ui, p, "没有匹配项。");
+         }
+         ui.spacing_mut().item_spacing.y = 2.0;
+         for (i, hit) in hits.iter().enumerate() {
+@@ -58,7 +58,7 @@ pub fn search(ctx: &egui::Context, app: &mut App, p: &Palette) {
+             }
+         }
+         ui.add_space(4.0);
+-        w::muted(ui, p, "Up and Down to choose, Enter to open, Esc to close");
++        w::muted(ui, p, "上下方向键选择，回车打开，Esc 关闭");
+     });
+     if let Some(action) = run {
+         app.search_open = false;
+@@ -74,22 +74,22 @@ pub fn confirm(ctx: &egui::Context, app: &mut App, p: &Palette) {
+     };
+     let (title, body, yes) = match &what {
+         Confirm::RestoreSaves(path) => (
+-            "Restore this backup?",
++            "恢复此备份？",
+             format!(
+-                "Your current saves are backed up first, then replaced by {}.",
++                "会先备份当前存档，然后用 {} 替换。",
+                 path.file_name().unwrap_or_default().to_string_lossy()
+             ),
+-            "Restore",
++            "恢复",
+         ),
+         Confirm::Rollback => (
+-            "Go back to the previous version?",
+-            "The program files of the last update are put back. Saves, cache and your settings are not touched.".to_owned(),
+-            "Go back",
++            "回退到上一个版本？",
++            "将还原上次更新替换的程序文件。存档、缓存和你的设置不受影响。".to_owned(),
++            "回退",
+         ),
+         Confirm::ResetSettings => (
+-            "Reset LARP settings?",
+-            "Every setting on this page returns to LARP's default. Other lines in user.env, options.ini and controls.ini are kept.".to_owned(),
+-            "Reset",
++            "重置 LARP 设置？",
++            "本页所有设置都会恢复为 LARP 默认值。user.env、options.ini 和 controls.ini 中的其他行会保留。".to_owned(),
++            "重置",
+         ),
+     };
+     let mut choice = None;
+@@ -99,7 +99,7 @@ pub fn confirm(ctx: &egui::Context, app: &mut App, p: &Palette) {
+         ui.label(body);
+         ui.add_space(8.0);
+         ui.horizontal(|ui| {
+-            if ui.button("Cancel").clicked() {
++            if ui.button("取消").clicked() {
+                 choice = Some(false);
+             }
+             if w::primary(ui, p, yes).clicked() {
+diff --git a/apps/launcher/src/ui/views/pages.rs b/apps/launcher/src/ui/views/pages.rs
+index 3bdfb64..d9266d2 100644
+--- a/apps/launcher/src/ui/views/pages.rs
++++ b/apps/launcher/src/ui/views/pages.rs
+@@ -14,12 +14,12 @@ use eframe::egui::{
+ };
+ 
+ pub fn mods(ui: &mut Ui, app: &mut App, p: &Palette) {
+-    ui.heading("Mods");
++    ui.heading("模组");
+     ui.add_space(4.0);
+     ui.horizontal(|ui| {
+         for (tab, text, name) in [
+-            (ModsTab::Installed, "Installed", "Installed mods"),
+-            (ModsTab::Browse, "Browse mods", "Browse mods"),
++            (ModsTab::Installed, "已安装", "已安装的模组"),
++            (ModsTab::Browse, "浏览模组", "浏览模组"),
+         ] {
+             if w::nav_tab(ui, p, app.mods_tab == tab, "", text, name).clicked() {
+                 app.mods_tab = tab;
+@@ -41,12 +41,12 @@ fn installed_mods(ui: &mut Ui, app: &mut App, p: &Palette) {
+         ui,
+         p,
+         format!(
+-            "LARP loads the .dll and .asi files in three folders: {}, {} and {}. Switching one off renames it to .off so it is skipped; nothing is deleted.{}",
++            "LARP 会加载三个文件夹中的 .dll 和 .asi 文件：{}、{} 和 {}。关闭某个模组会将其重命名为 .off 以跳过加载，不会删除任何文件。{}",
+             Place::Larp.label(),
+             Place::Bin.label(),
+             Place::Profile.label(),
+             if no_mods_unused.is_none() {
+-                " \"Start without any mods\" makes LARP skip all three."
++                "“不加载任何模组启动”会让 LARP 跳过这三个文件夹。"
+             } else {
+                 ""
+             }
+@@ -54,17 +54,17 @@ fn installed_mods(ui: &mut Ui, app: &mut App, p: &Palette) {
+     );
+     ui.add_space(8.0);
+     ui.horizontal_wrapped(|ui| {
+-        if ui.button("Open mods folder").clicked() {
++        if ui.button("打开模组文件夹").clicked() {
+             app.run_action(Action::OpenMods);
+         }
+-        if ui.button("Refresh").clicked() {
++        if ui.button("刷新").clicked() {
+             app.reload_files();
+         }
+         ui.add_space(8.0);
+         let mut off = app.setting_value(no_mods).as_deref() == Some("1");
+-        let name = "Start without any mods";
++        let name = "不加载任何模组启动";
+         let about = no_mods_unused.unwrap_or(
+-            "Writes LARP_NO_MODS=1: LARP then loads nothing from any of the three folders. Your mods stay as they are.",
++            "写入 LARP_NO_MODS=1：LARP 将不加载这三个文件夹中的任何模组，模组文件保持不变。",
+         );
+         let changed = ui
+             .add_enabled_ui(no_mods_unused.is_none(), |ui| {
+@@ -79,12 +79,12 @@ fn installed_mods(ui: &mut Ui, app: &mut App, p: &Palette) {
+         }
+     });
+     if let Some(why) = no_mods_unused {
+-        w::muted(ui, p, format!("Start without any mods: {why}"));
++        w::muted(ui, p, format!("不加载任何模组启动：{why}"));
+     }
+     ui.add_space(4.0);
+     // Where a file dropped on the page goes.
+     ui.horizontal_wrapped(|ui| {
+-        w::muted(ui, p, "Dropped files go to");
++        w::muted(ui, p, "拖入的文件放入");
+         let target = app.drop_target();
+         for place in Place::ALL {
+             if app.mod_folders.get(place).is_none() {
+@@ -94,7 +94,7 @@ fn installed_mods(ui: &mut Ui, app: &mut App, p: &Palette) {
+             let resp = ui
+                 .radio(selected, place.label())
+                 .on_hover_text(place.about());
+-            let name = format!("Add dropped files to {}", place.label());
++            let name = format!("将拖入的文件添加到 {}", place.label());
+             resp.widget_info(move || {
+                 WidgetInfo::selected(WidgetType::RadioButton, true, selected, &name)
+             });
+@@ -108,7 +108,7 @@ fn installed_mods(ui: &mut Ui, app: &mut App, p: &Palette) {
+         ui.add_space(8.0);
+         w::card(ui, p, |ui| {
+             ui.set_width(ui.available_width());
+-            ui.label(theme::strong("Script hook installed in bin\\"));
++            ui.label(theme::strong("安装在 bin 文件夹的脚本钩子"));
+             w::muted(ui, p, hook.note());
+         });
+     }
+@@ -120,14 +120,14 @@ fn installed_mods(ui: &mut Ui, app: &mut App, p: &Palette) {
+             ui.set_width(ui.available_width());
+             ui.vertical_centered(|ui| {
+                 ui.add_space(24.0);
+-                ui.label(theme::strong("No mods yet"));
++                ui.label(theme::strong("还没有模组"));
+                 w::muted(
+                     ui,
+                     p,
+-                    "Drop .dll or .asi files here, or put them in the mods folder.",
++                    "将 .dll 或 .asi 文件拖到这里，或放入模组文件夹。",
+                 );
+                 ui.add_space(8.0);
+-                if ui.button("Open the mods folder").clicked() {
++                if ui.button("打开模组文件夹").clicked() {
+                     app.run_action(Action::OpenMods);
+                 }
+                 ui.add_space(24.0);
+@@ -149,8 +149,8 @@ fn installed_mods(ui: &mut Ui, app: &mut App, p: &Palette) {
+             ui.horizontal(|ui| {
+                 ui.label(theme::strong(place.label()));
+                 ui.with_layout(Layout::right_to_left(Align::Center), |ui| {
+-                    let resp = w::text_button(ui, "Open folder");
+-                    let name = format!("Open folder {}", place.label());
++                    let resp = w::text_button(ui, "打开文件夹");
++                    let name = format!("打开文件夹 {}", place.label());
+                     resp.widget_info(move || WidgetInfo::labeled(WidgetType::Button, true, &name));
+                     if resp.clicked() {
+                         open = Some(dir.to_owned());
+@@ -171,7 +171,7 @@ fn installed_mods(ui: &mut Ui, app: &mut App, p: &Palette) {
+                     let name = if place == Place::Larp {
+                         m.name.clone()
+                     } else {
+-                        format!("{} in {}", m.name, place.label())
++                        format!("{}（位于 {}）", m.name, place.label())
+                     };
+                     ui.horizontal(|ui| {
+                         let mut on = m.enabled;
+@@ -187,7 +187,7 @@ fn installed_mods(ui: &mut Ui, app: &mut App, p: &Palette) {
+                             ui,
+                             p,
+                             format!(
+-                                "Not loaded: {} has a file of the same name, and LARP takes that one.",
++                                "未加载：{} 中有同名文件，LARP 会使用那一个。",
+                                 first.label()
+                             ),
+                         );
+@@ -196,11 +196,11 @@ fn installed_mods(ui: &mut Ui, app: &mut App, p: &Palette) {
+             });
+             ui.add_space(8.0);
+         }
+-        w::muted(ui, p, "Drop .dll or .asi files on this page to add them.");
++        w::muted(ui, p, "将 .dll 或 .asi 文件拖到此页面即可添加。");
+     }
+     if let Some((i, on)) = toggle {
+         if app.running.is_some() {
+-            app.notify(NoticeKind::Error, "Close the game before changing mods.");
++            app.notify(NoticeKind::Error, "请先关闭游戏，再更改模组。");
+         } else if let Err(e) = crate::core::mods::set_enabled(&app.mods[i], on) {
+             app.notify(NoticeKind::Error, e);
+         }
+@@ -223,7 +223,7 @@ fn installed_mods(ui: &mut Ui, app: &mut App, p: &Palette) {
+         ui.painter().text(
+             area.center(),
+             egui::Align2::CENTER_CENTER,
+-            format!("Drop to add to {}", app.drop_target().label()),
++            format!("松开即可添加到 {}", app.drop_target().label()),
+             egui::FontId::new(20.0, theme::bold()),
+             p.text,
+         );
+@@ -236,7 +236,7 @@ fn browse_mods(ui: &mut Ui, app: &mut App, p: &Palette) {
+     w::muted(
+         ui,
+         p,
+-        "Mods made by other people. Each button opens the author's own page in your browser. The launcher does not download, install or check any of them, and none ships with it: read the page before you install anything, and back up your saves first.",
++        "由其他玩家制作的模组。每个按钮都会在浏览器中打开作者自己的页面。启动器不会下载、安装或检查其中任何一个，也没有内置任何模组：安装前请先阅读页面说明，并提前备份存档。",
+     );
+     let mut open = None;
+     for (category, entries) in catalog::built_in().by_category() {
+@@ -251,8 +251,8 @@ fn browse_mods(ui: &mut Ui, app: &mut App, p: &Palette) {
+                 ui.horizontal(|ui| {
+                     // The button takes its place on the right first; the words wrap in what is left.
+                     ui.with_layout(Layout::right_to_left(Align::Min), |ui| {
+-                        let resp = ui.button("Open page").on_hover_text(m.url.as_str());
+-                        let name = format!("Open page: {}", m.name);
++                        let resp = ui.button("打开页面").on_hover_text(m.url.as_str());
++                        let name = format!("打开页面：{}", m.name);
+                         resp.widget_info(move || {
+                             WidgetInfo::labeled(WidgetType::Button, true, &name)
+                         });
+@@ -262,16 +262,16 @@ fn browse_mods(ui: &mut Ui, app: &mut App, p: &Palette) {
+                         ui.with_layout(Layout::top_down(Align::Min), |ui| {
+                             ui.horizontal_wrapped(|ui| {
+                                 ui.label(theme::strong(m.name.as_str()));
+-                                w::muted(ui, p, format!("by {}", m.author));
++                                w::muted(ui, p, format!("作者：{}", m.author));
+                             });
+                             ui.label(m.about.as_str());
+-                            let mut facts = format!("Licence: {}.", m.licence);
++                            let mut facts = format!("许可协议：{}。", m.licence);
+                             if !m.needs.is_empty() {
+-                                facts.push_str(&format!(" Needs {}.", m.needs));
++                                facts.push_str(&format!(" 需要 {}。", m.needs));
+                             }
+                             w::muted(ui, p, facts);
+                             if !m.note.is_empty() {
+-                                w::muted(ui, p, format!("Note: {}", m.note));
++                                w::muted(ui, p, format!("说明：{}", m.note));
+                             }
+                         });
+                     });
+@@ -285,22 +285,22 @@ fn browse_mods(ui: &mut Ui, app: &mut App, p: &Palette) {
+ }
+ 
+ pub fn achievements(ui: &mut Ui, app: &mut App, art: &mut Art, p: &Palette) {
+-    ui.heading("Achievements");
++    ui.heading("成就");
+     let (unlocked, total) = progress::summary(&app.achievements);
+     w::muted(
+         ui,
+         p,
+-        "Local progress recorded by LARP on this PC. The launcher ships no names or pictures: they come from an achievement pack folder you supply (achievements.json and icons), otherwise only numbers are shown.",
++        "LARP 在本机记录的进度。启动器不内置任何成就名称或图片：它们来自你提供的成就包文件夹（achievements.json 和图标），否则只显示数字。",
+     );
+     ui.add_space(8.0);
+     ui.horizontal_wrapped(|ui| {
+-        ui.label(theme::strong(format!("{unlocked} of {total} unlocked")));
++        ui.label(theme::strong(format!("已解锁 {unlocked} / {total}")));
+         ui.add_space(8.0);
+-        if ui.button("Choose pack folder").clicked() {
++        if ui.button("选择成就包文件夹").clicked() {
+             app.pick_folder(Pick::AchievementPack);
+         }
+         if !app.cfg.achievements_pack.is_empty() {
+-            if w::text_button(ui, "Remove pack").clicked() {
++            if w::text_button(ui, "移除成就包").clicked() {
+                 app.cfg.achievements_pack.clear();
+                 app.save_cfg();
+                 app.reload_files();
+@@ -349,7 +349,7 @@ pub fn achievements(ui: &mut Ui, app: &mut App, art: &mut Art, p: &Palette) {
+                             |ui| {
+                                 ui.set_width(96.0);
+                                 if a.unlocked() {
+-                                    ui.label(RichText::new("Unlocked ✔").color(p.success));
++                                    ui.label(RichText::new("已解锁 ✔").color(p.success));
+                                 } else {
+                                     ui.label(format!("{} %", a.percent));
+                                 }
+@@ -364,43 +364,43 @@ pub fn achievements(ui: &mut Ui, app: &mut App, art: &mut Art, p: &Palette) {
+ }
+ 
+ pub fn console(ui: &mut Ui, app: &mut App, p: &Palette) {
+-    ui.heading("Console");
++    ui.heading("控制台");
+     // Windows keeps the log in the Larp folder; on Linux it is where the start script puts it.
+     let log = match app.os {
+-        crate::core::Os::Windows => "logs\\play.log in the Larp folder".to_owned(),
++        crate::core::Os::Windows => "Larp 文件夹中的 logs\\play.log".to_owned(),
+         crate::core::Os::Linux => app.places().play_log.display().to_string(),
+     };
+     w::muted(
+         ui,
+         p,
+         format!(
+-            "What LARP's launcher prints while the game runs, plus the launcher's own messages. The full log is {log}."
++            "游戏运行时 LARP 的启动器输出的内容，以及本启动器自己的消息。完整日志位于 {log}。"
+         ),
+     );
+     ui.add_space(8.0);
+     ui.horizontal_wrapped(|ui| {
+         if ui
+-            .button("Collect logs for a bug report")
++            .button("收集日志用于问题反馈")
+             .on_hover_text(
+-                "Zips play.log, crash lists, settings and system information, with personal paths replaced",
++                "将 play.log、崩溃列表、设置和系统信息打包为 zip，并替换其中的个人路径",
+             )
+             .clicked()
+         {
+             app.collect_logs();
+         }
+-        if ui.button("Open logs folder").clicked() {
++        if ui.button("打开日志文件夹").clicked() {
+             app.run_action(Action::OpenLogs);
+         }
+-        if ui.button("Copy all").clicked() {
++        if ui.button("全部复制").clicked() {
+             ui.ctx().copy_text(app.console.snapshot().join("\n"));
+         }
+-        if w::text_button(ui, "Clear").clicked() {
++        if w::text_button(ui, "清空").clicked() {
+             app.console.clear();
+         }
+         ui.add_space(8.0);
+-        let name = "Include the newest crash dump";
++        let name = "包含最新的崩溃转储";
+         if w::toggle(ui, p, &mut app.cfg.include_dumps_in_reports, name, name)
+-            .on_hover_text("Large, and it holds the game's memory at the moment of the crash")
++            .on_hover_text("文件较大，包含崩溃时游戏的内存内容")
+             .changed()
+         {
+             app.save_cfg();
+@@ -424,26 +424,26 @@ pub fn console(ui: &mut Ui, app: &mut App, p: &Palette) {
+                 .stick_to_bottom(true)
+                 .show_rows(ui, row, lines.len().max(1), |ui, range| {
+                     if lines.is_empty() {
+-                        ui.monospace("(nothing yet)");
++                        ui.monospace("（暂无内容）");
+                     }
+                     for line in lines.iter().skip(range.start).take(range.len()) {
+                         ui.add(egui::Label::new(RichText::new(line).monospace()).selectable(true));
+                     }
+                 });
+-            w::scroll_bar(ui, p, &lines_area, "Log lines scroll bar");
++            w::scroll_bar(ui, p, &lines_area, "日志滚动条");
+         });
+ }
+ 
+ pub fn versions(ui: &mut Ui, app: &mut App, p: &Palette) {
+-    ui.heading("Versions");
++    ui.heading("版本");
+     ui.add_space(8.0);
+     w::card(ui, p, |ui| {
+         ui.set_width(ui.available_width());
+-        ui.label(format!("Graphics card: {}", app.gpu.summary()));
++        ui.label(format!("显卡：{}", app.gpu.summary()));
+         ui.horizontal(|ui| {
+-            let l = ui.label("Build for");
++            let l = ui.label("适用构建");
+             let shown = if app.cfg.gpu_override.is_empty() {
+-                format!("Detected ({})", app.vendor().label())
++                format!("自动检测（{}）", app.vendor().label())
+             } else {
+                 app.vendor().label().to_owned()
+             };
+@@ -451,7 +451,7 @@ pub fn versions(ui: &mut Ui, app: &mut App, p: &Palette) {
+                 .selected_text(shown)
+                 .show_ui(ui, |ui| {
+                     for (value, text) in [
+-                        ("", "Detect automatically"),
++                        ("", "自动检测"),
+                         ("nvidia", "NVIDIA"),
+                         ("amd", "AMD"),
+                         ("arc", "Intel Arc"),
+@@ -470,28 +470,28 @@ pub fn versions(ui: &mut Ui, app: &mut App, p: &Palette) {
+         });
+         let installed = app.larp_version();
+         ui.label(match &installed {
+-            Some(v) => format!("Installed: {v} in {}", app.larp_root().display()),
++            Some(v) => format!("已安装：{v}，位置 {}", app.larp_root().display()),
+             None => format!(
+-                "Not installed. A download goes to {}",
++                "未安装。下载位置：{}",
+                 app.larp_root().display()
+             ),
+         });
+         ui.horizontal_wrapped(|ui| {
+-            if ui.button("⟳ Check for new versions").clicked() {
++            if ui.button("⟳ 检查新版本").clicked() {
+                 app.refresh_releases(true);
+             }
+             if let Some(prev) = install::rollback_target(&app.larp_root()) {
+                 if ui
+-                    .button(format!("Go back to {prev}"))
++                    .button(format!("回退到 {prev}"))
+                     .on_hover_text(
+-                        "Puts back the program files the last update replaced. Saves, cache and settings are not touched.",
++                        "还原上次更新替换的程序文件。存档、缓存和设置不受影响。",
+                     )
+                     .clicked()
+                 {
+                     app.confirm = Some(Confirm::Rollback);
+                 }
+             }
+-            if ui.button("Use an existing Larp folder…").clicked() {
++            if ui.button("使用现有的 Larp 文件夹…").clicked() {
+                 app.pick_folder(Pick::LarpRoot);
+             }
+         });
+@@ -505,9 +505,9 @@ pub fn versions(ui: &mut Ui, app: &mut App, p: &Palette) {
+             ui,
+             p,
+             if app.releases.is_some() {
+-                "No version has a build for this PC. Check \"Build for\" above."
++                "没有适用于本机的版本构建。请检查上方的“适用构建”。"
+             } else {
+-                "Press \"Check for new versions\" to load the list."
++                "点击“检查新版本”以加载列表。"
+             },
+         );
+     }
+@@ -518,16 +518,16 @@ pub fn versions(ui: &mut Ui, app: &mut App, p: &Palette) {
+             ui.horizontal(|ui| {
+                 ui.label(theme::strong(&release.name).size(16.0));
+                 if release.prerelease {
+-                    ui.label(RichText::new("[Pre-release]").color(p.text_muted));
++                    ui.label(RichText::new("[预发布]").color(p.text_muted));
+                 }
+                 if installed.as_deref() == Some(release.tag.as_str()) {
+-                    ui.label(RichText::new("[Installed] ✔").color(p.success));
++                    ui.label(RichText::new("[已安装] ✔").color(p.success));
+                 }
+                 w::muted(ui, p, release.published.get(..10).unwrap_or("").to_owned());
+                 ui.with_layout(Layout::right_to_left(Align::Center), |ui| {
+                     if !release.page_url.is_empty()
+-                        && w::text_button(ui, "Notes ↗")
+-                            .on_hover_text(format!("Release notes of {}", release.tag))
++                        && w::text_button(ui, "更新说明 ↗")
++                            .on_hover_text(format!("{} 的发布说明", release.tag))
+                             .clicked()
+                     {
+                         app.open_url(&release.page_url);
+@@ -538,14 +538,14 @@ pub fn versions(ui: &mut Ui, app: &mut App, p: &Palette) {
+                         };
+                         let is_installed = installed.as_deref() == Some(release.tag.as_str());
+                         let verb = if is_installed {
+-                            "Repair"
++                            "修复"
+                         } else if installed.is_some() {
+-                            "Switch to"
++                            "切换到"
+                         } else {
+-                            "Install"
++                            "安装"
+                         };
+                         let text = format!(
+-                            "{verb} {} ({}, {})",
++                            "{verb} {}（{}，{}）",
+                             release.tag,
+                             flavor.label(),
+                             timefmt::size(full.size)
+@@ -575,48 +575,48 @@ pub fn about(ui: &mut Ui, app: &mut App, art: &Art, p: &Palette) {
+         ui.add(
+             egui::Image::new(&art.badge)
+                 .fit_to_exact_size(Vec2::splat(80.0))
+-                .alt_text("LarpCity badge"),
++                .alt_text("LarpCity 徽标"),
+         );
+         ui.add_space(8.0);
+         ui.vertical(|ui| {
+             ui.heading(crate::APP_NAME);
+-            ui.label(format!("Version {}", crate::APP_VERSION));
++            ui.label(format!("版本 {}", crate::APP_VERSION));
+             w::muted(
+                 ui,
+                 p,
+-                "Sets up, updates and starts LARP. No telemetry, no background service, no account.",
++                "安装、更新并启动 LARP。无遥测、无后台服务、无需账号。",
+             );
+         });
+     });
+     if let Some(u) = app.update.clone() {
+         w::card(ui, p, |ui| {
+             ui.label(theme::strong(format!(
+-                "Note: launcher {} is available.",
++                "提示：启动器 {} 已发布。",
+                 u.version
+             )));
+             if !u.notes.is_empty() {
+                 w::muted(ui, p, u.notes.clone());
+             }
+             if let Some(url) = &u.page_url {
+-                if ui.button("Open its page ↗").clicked() {
++                if ui.button("打开发布页面 ↗").clicked() {
+                     app.open_url(url);
+                 }
+             }
+         });
+     }
+-    w::heading(ui, p, "Links");
++    w::heading(ui, p, "相关链接");
+     ui.horizontal_wrapped(|ui| {
+-        if ui.button("☕ Support on Ko-fi").clicked() {
++        if ui.button("☕ 在 Ko-fi 上支持作者").clicked() {
+             app.open_url(crate::KOFI_URL);
+         }
+-        if ui.button("🌐 Website").clicked() {
++        if ui.button("🌐 网站").clicked() {
+             app.open_url(crate::WEBSITE_URL);
+         }
+-        if !app.cfg.fluxer_invite.is_empty() && ui.button("💬 Join Fluxer").clicked() {
++        if !app.cfg.fluxer_invite.is_empty() && ui.button("💬 加入 Fluxer").clicked() {
+             let url = app.cfg.fluxer_invite.clone();
+             app.open_url(&url);
+         }
+-        if ui.button("Check for launcher updates").clicked() {
++        if ui.button("检查启动器更新").clicked() {
+             app.check_update();
+         }
+     });
+@@ -625,14 +625,14 @@ pub fn about(ui: &mut Ui, app: &mut App, art: &Art, p: &Palette) {
+         p,
+         format!("{}   ·   {}", crate::KOFI_URL, crate::WEBSITE_URL),
+     );
+-    w::heading(ui, p, "Credits");
+-    ui.label("Backend design (card and system detection, release selection, install and launch contracts): Hi_Voltag3's larp-launcher, github.com/C650Server/larpcity-launcher.");
+-    ui.label("Interface design, the palm badge and the larpcity wordmark: owsware.");
+-    ui.label("LARP itself: the LarpCity contributors.");
+-    ui.label("Typeface: Inter, by The Inter Project Authors, under the SIL Open Font License 1.1.");
+-    w::heading(ui, p, "Licence");
+-    ui.label("GPL-3.0-or-later. The game's name, icon and pictures shown here are read from your own game folder and are not part of this program.");
+-    w::heading(ui, p, "This PC");
++    w::heading(ui, p, "致谢");
++    ui.label("后端设计（显卡与系统检测、版本选择、安装与启动约定）：Hi_Voltag3 的 larp-launcher，github.com/C650Server/larpcity-launcher。");
++    ui.label("界面设计、棕榈叶徽标和 larpcity 字标：owsware。");
++    ui.label("LARP 本体：LarpCity 贡献者。");
++    ui.label("字体：Inter（The Inter Project Authors）；中文回退字体 Noto Sans SC（Google / Adobe）。二者均以 SIL Open Font License 1.1 授权。");
++    w::heading(ui, p, "许可协议");
++    ui.label("GPL-3.0-or-later。此处显示的游戏名称、图标和图片读取自你自己的游戏文件夹，不属于本程序。");
++    w::heading(ui, p, "本机");
+     w::muted(
+         ui,
+         p,
+diff --git a/apps/launcher/src/ui/views/settings.rs b/apps/launcher/src/ui/views/settings.rs
+index e6bbf19..2d9810d 100644
+--- a/apps/launcher/src/ui/views/settings.rs
++++ b/apps/launcher/src/ui/views/settings.rs
+@@ -21,25 +21,25 @@ const FIND_MARK: std::time::Duration = std::time::Duration::from_secs(4);
+ /// The longest a jump to a section takes to scroll.
+ const JUMP_TIME: std::time::Duration = std::time::Duration::from_millis(700);
+ 
+-const LOOK: &str = "Look and accessibility";
+-const GAME: &str = "Game and folders";
+-const SAVES: &str = "Save backups";
+-const SOURCES: &str = "Release sources";
+-const DISCORD: &str = "Discord rich presence";
+-const LAUNCHER: &str = "Launcher updates and links";
++const LOOK: &str = "外观与辅助功能";
++const GAME: &str = "游戏与文件夹";
++const SAVES: &str = "存档备份";
++const SOURCES: &str = "版本来源";
++const DISCORD: &str = "Discord 动态状态";
++const LAUNCHER: &str = "启动器更新与链接";
+ 
+ /// The short name of a section on its jump link.
+ fn short(section: &'static str) -> &'static str {
+     match section {
+-        LOOK => "Look",
+-        GAME => "Game & folders",
+-        settings_schema::GROUP_UPSCALING => "Upscaling",
+-        settings_schema::GROUP_MODS => "Mods & safety",
+-        settings_schema::GROUP_CONTROLS => "Controls",
+-        SAVES => "Saves",
+-        SOURCES => "Sources",
++        LOOK => "外观",
++        GAME => "游戏与文件夹",
++        settings_schema::GROUP_UPSCALING => "超分辨率",
++        settings_schema::GROUP_MODS => "模组与安全",
++        settings_schema::GROUP_CONTROLS => "操控",
++        SAVES => "存档",
++        SOURCES => "来源",
+         DISCORD => "Discord",
+-        LAUNCHER => "Updates & links",
++        LAUNCHER => "更新与链接",
+         other => other,
+     }
+ }
+@@ -70,7 +70,7 @@ fn section(ui: &mut Ui, app: &mut App, p: &Palette, name: &'static str) {
+ /// An on/off row of the grid: the switch says "On" or "Off" beside it.
+ fn switch_row(ui: &mut Ui, p: &Palette, label: &str, help: &str, value: &mut bool) -> bool {
+     w::field(ui, p, label, "", help, "", |ui, _| {
+-        let caption = if *value { "On" } else { "Off" };
++        let caption = if *value { "开" } else { "关" };
+         w::toggle(ui, p, value, label, caption).changed()
+     })
+     .1
+@@ -99,12 +99,12 @@ fn setting_row(ui: &mut Ui, app: &mut App, p: &Palette, setting: &'static Settin
+     // with the reason in place of its explanation.
+     let unused = app.setting_unused(setting);
+     let tag = match (unused, setting.experimental) {
+-        (Some(_), _) => "[Not on Linux]",
+-        (None, true) => "[Experimental]",
++        (Some(_), _) => "[Linux 不可用]",
++        (None, true) => "[实验性]",
+         (None, false) => "",
+     };
+     // The name of the line in the file is for those who edit by hand: it is in the tooltip.
+-    let tip = format!("{} (LARP's default: {})", setting.key, setting.default);
++    let tip = format!("{}（LARP 默认值：{}）", setting.key, setting.default);
+     let (resp, ()) = w::field(
+         ui,
+         p,
+@@ -126,7 +126,7 @@ fn setting_row(ui: &mut Ui, app: &mut App, p: &Palette, setting: &'static Settin
+                             if ui
+                                 .selectable_label(
+                                     current.is_none(),
+-                                    format!("Default ({})", setting.default),
++                                    format!("默认（{}）", setting.default),
+                                 )
+                                 .clicked()
+                             {
+@@ -158,13 +158,13 @@ fn setting_row(ui: &mut Ui, app: &mut App, p: &Palette, setting: &'static Settin
+                             .labelled_by(label);
+                         let entered = edit.lost_focus() && ui.input(|i| i.key_pressed(Key::Enter));
+                         let value = text.trim().to_owned();
+-                        if ui.button("Apply").clicked() || entered {
++                        if ui.button("应用").clicked() || entered {
+                             app.set_setting(setting, (!value.is_empty()).then_some(value.as_str()));
+                         }
+                         if current.is_some()
+-                            && w::text_button(ui, "Default")
++                            && w::text_button(ui, "默认")
+                                 .on_hover_text(format!(
+-                                    "Remove the line; LARP then uses {}",
++                                    "移除该行，LARP 将使用默认值 {}",
+                                     setting.default
+                                 ))
+                                 .clicked()
+@@ -205,7 +205,7 @@ pub fn links(ui: &mut Ui, app: &mut App, p: &Palette) {
+             ui.set_width(ui.available_width());
+             // A low window keeps the links only; the tab above already says "Settings".
+             if ui.ctx().content_rect().height() >= 520.0 {
+-                ui.heading("Settings");
++                ui.heading("设置");
+             }
+             ui.horizontal_wrapped(|ui| {
+                 ui.spacing_mut().item_spacing = egui::vec2(4.0, 4.0);
+@@ -215,7 +215,7 @@ pub fn links(ui: &mut Ui, app: &mut App, p: &Palette) {
+                 let current = app.section_in_view.unwrap_or(LOOK);
+                 for name in sections {
+                     if w::nav_tab(ui, p, current == name, "", short(name), short(name))
+-                        .on_hover_text(format!("Go to {name}"))
++                        .on_hover_text(format!("转到{name}"))
+                         .clicked()
+                     {
+                         app.jump_to = Some(name);
+@@ -240,10 +240,10 @@ pub fn page(ui: &mut Ui, app: &mut App, p: &Palette) {
+     let groups = settings_schema::groups();
+ 
+     section(ui, app, p, LOOK);
+-    w::field(ui, p, "Look", "", "", "", |ui, _| {
++    w::field(ui, p, "外观", "", "", "", |ui, _| {
+         ui.horizontal(|ui| {
+             ui.spacing_mut().item_spacing.x = 16.0;
+-            for (look, name) in [(Theme::Dark, "Dark"), (Theme::Light, "Light")] {
++            for (look, name) in [(Theme::Dark, "深色"), (Theme::Light, "浅色")] {
+                 if ui.radio_value(&mut app.cfg.theme, look, name).changed() {
+                     app.save_cfg();
+                 }
+@@ -253,9 +253,9 @@ pub fn page(ui: &mut Ui, app: &mut App, p: &Palette) {
+     w::field(
+         ui,
+         p,
+-        "Text size",
++        "文字大小",
+         "",
+-        "Scales the whole window.",
++        "缩放整个窗口。",
+         "",
+         |ui, label| {
+             let now = (app.cfg.text_scale * 100.0).round() as u32;
+@@ -280,8 +280,8 @@ pub fn page(ui: &mut Ui, app: &mut App, p: &Palette) {
+     if switch_row(
+         ui,
+         p,
+-        "Reduce motion",
+-        "No animations.",
++        "减少动画",
++        "关闭界面动画。",
+         &mut app.cfg.reduced_motion,
+     ) {
+         app.save_cfg();
+@@ -289,8 +289,8 @@ pub fn page(ui: &mut Ui, app: &mut App, p: &Palette) {
+     if switch_row(
+         ui,
+         p,
+-        "Use the system title bar",
+-        "Takes effect at the next start.",
++        "使用系统标题栏",
++        "下次启动时生效。",
+         &mut app.cfg.system_title_bar,
+     ) {
+         app.save_cfg();
+@@ -298,19 +298,19 @@ pub fn page(ui: &mut Ui, app: &mut App, p: &Palette) {
+     w::field(
+         ui,
+         p,
+-        "Banner picture",
++        "横幅图片",
+         "",
+-        "The picture at the top of Home. Only its path is remembered; nothing is copied.",
++        "主页顶部的图片。只记录其路径，不会复制文件。",
+         "",
+         |ui, _| {
+             ui.horizontal_wrapped(|ui| {
+-                if ui.button("Change banner…").clicked() {
++                if ui.button("更换横幅图片…").clicked() {
+                     app.pick_folder(Pick::Banner);
+                 }
+                 if app.cfg.banner.is_empty() {
+-                    w::muted(ui, p, "The game's own picture");
++                    w::muted(ui, p, "游戏自带的图片");
+                 } else {
+-                    if w::text_button(ui, "Use the game's own picture").clicked() {
++                    if w::text_button(ui, "使用游戏自带的图片").clicked() {
+                         app.cfg.banner.clear();
+                         app.save_cfg();
+                     }
+@@ -324,9 +324,9 @@ pub fn page(ui: &mut Ui, app: &mut App, p: &Palette) {
+     w::field(
+         ui,
+         p,
+-        "Game folder",
++        "游戏文件夹",
+         "",
+-        "The folder with appxmanifest.xml and the game's executable.",
++        "包含 appxmanifest.xml 和游戏可执行文件的文件夹。",
+         "",
+         |ui, label| {
+             ui.horizontal_wrapped(|ui| {
+@@ -339,15 +339,15 @@ pub fn page(ui: &mut Ui, app: &mut App, p: &Palette) {
+                 if !app.path_input.is_empty() {
+                     edit.on_hover_text(app.path_input.clone());
+                 }
+-                if ui.button("Apply").clicked() {
++                if ui.button("应用").clicked() {
+                     let dir = app.path_input.clone();
+                     if app.choose_game_dir(&dir) {
+-                        app.notify(NoticeKind::Success, "Game folder set.");
++                        app.notify(NoticeKind::Success, "游戏文件夹已设置。");
+                     } else if let Some(e) = app.onboarding_error.take() {
+                         app.notify(NoticeKind::Error, e);
+                     }
+                 }
+-                if ui.button("Browse…").clicked() {
++                if ui.button("浏览…").clicked() {
+                     app.pick_folder(Pick::Game);
+                 }
+             });
+@@ -358,16 +358,16 @@ pub fn page(ui: &mut Ui, app: &mut App, p: &Palette) {
+     w::field(
+         ui,
+         p,
+-        "Larp folder",
++        "Larp 文件夹",
+         "",
+-        "Where LARP itself is installed.",
++        "LARP 本体的安装位置。",
+         "",
+         |ui, _| {
+             ui.horizontal_wrapped(|ui| {
+-                if ui.button("Open").clicked() {
++                if ui.button("打开").clicked() {
+                     app.run_action(Action::OpenLarp);
+                 }
+-                if ui.button("Use another Larp folder…").clicked() {
++                if ui.button("使用其他 Larp 文件夹…").clicked() {
+                     app.pick_folder(Pick::LarpRoot);
+                 }
+                 w::muted(ui, p, app.larp_root().display().to_string());
+@@ -377,8 +377,8 @@ pub fn page(ui: &mut Ui, app: &mut App, p: &Palette) {
+     if switch_row(
+         ui,
+         p,
+-        "Keep the game's intro video",
+-        "Off skips it at every start.",
++        "保留游戏开场动画",
++        "关闭后每次启动都会跳过。",
+         &mut app.cfg.keep_intro,
+     ) {
+         app.save_cfg();
+@@ -386,14 +386,14 @@ pub fn page(ui: &mut Ui, app: &mut App, p: &Palette) {
+     w::field(
+         ui,
+         p,
+-        "Input preset",
++        "输入预设",
+         if app.input_presets_used() {
+             ""
+         } else {
+-            "[Not on Linux]"
++            "[Linux 不可用]"
+         },
+         if app.input_presets_used() {
+-            "Sets the same switches as LARP's own keyboard and gamepad launchers."
++            "设置与 LARP 自带的键盘和手柄启动脚本相同的开关。"
+         } else {
+             settings_schema::NOT_ON_LINUX
+         },
+@@ -405,7 +405,7 @@ pub fn page(ui: &mut Ui, app: &mut App, p: &Palette) {
+             let now = InputPreset::detect(&app.env);
+             egui::ComboBox::from_id_salt("input-preset")
+                 .width(CONTROL_WIDTH)
+-                .selected_text(now.map_or("Custom (set by hand)", InputPreset::label))
++                .selected_text(now.map_or("自定义（手动设置）", InputPreset::label))
+                 .show_ui(ui, |ui| {
+                     for preset in InputPreset::ALL {
+                         if ui
+@@ -422,7 +422,7 @@ pub fn page(ui: &mut Ui, app: &mut App, p: &Palette) {
+     );
+ 
+     for (_, why) in app.unreadable.clone() {
+-        ui.label(egui::RichText::new(format!("Problem: {why}")).color(p.danger));
++        ui.label(egui::RichText::new(format!("问题：{why}")).color(p.danger));
+     }
+     for group in groups {
+         section(ui, app, p, group);
+@@ -434,7 +434,7 @@ pub fn page(ui: &mut Ui, app: &mut App, p: &Palette) {
+         // shows why, with its rows disabled.
+         let blocked = app.write_blocked(settings[0].target);
+         if let Some(why) = &blocked {
+-            w::muted(ui, p, format!("Note: {why}"));
++            w::muted(ui, p, format!("提示：{why}"));
+             ui.add_space(8.0);
+         }
+         ui.add_enabled_ui(blocked.is_none(), |ui| {
+@@ -452,13 +452,13 @@ pub fn page(ui: &mut Ui, app: &mut App, p: &Palette) {
+             .request_repaint_after(std::time::Duration::from_millis(100));
+     }
+     ui.horizontal_wrapped(|ui| {
+-        if ui.button("Reset LARP settings to defaults").clicked() {
++        if ui.button("将 LARP 设置恢复为默认值").clicked() {
+             app.confirm = Some(Confirm::ResetSettings);
+         }
+         w::muted(
+             ui,
+             p,
+-            "Removes only the lines this page manages; anything else in user.env, options.ini and controls.ini stays, key bindings included.",
++            "只移除本页管理的配置行；user.env、options.ini 和 controls.ini 中的其他内容（包括按键绑定）都会保留。",
+         );
+     });
+ 
+@@ -466,22 +466,22 @@ pub fn page(ui: &mut Ui, app: &mut App, p: &Palette) {
+     w::field(
+         ui,
+         p,
+-        "Back up saves",
++        "备份存档",
+         "",
+-        "A zip of every profile's saves and storage folders. The name is optional.",
++        "将所有存档配置的 saves 和 storage 文件夹打包为 zip。名称可选。",
+         "",
+         |ui, _| {
+             ui.horizontal_wrapped(|ui| {
+-                w::labelled_edit(ui, "Name", &mut app.backup_label, "before-update", 160.0);
+-                if ui.button("Back up saves now").clicked() {
++                w::labelled_edit(ui, "名称", &mut app.backup_label, "before-update", 160.0);
++                if ui.button("立即备份存档").clicked() {
+                     app.backup_saves();
+                 }
+             });
+             ui.horizontal_wrapped(|ui| {
+-                if ui.button("Open saves folder").clicked() {
++                if ui.button("打开存档文件夹").clicked() {
+                     app.run_action(Action::OpenSaves);
+                 }
+-                if ui.button("Open backups folder").clicked() {
++                if ui.button("打开备份文件夹").clicked() {
+                     let dir = app.dirs.save_backups();
+                     app.open_folder(&dir);
+                 }
+@@ -489,7 +489,7 @@ pub fn page(ui: &mut Ui, app: &mut App, p: &Palette) {
+         },
+     );
+     if app.backups.is_empty() {
+-        w::muted(ui, p, "No backups yet.");
++        w::muted(ui, p, "还没有备份。");
+     }
+     let mut restore = None;
+     for b in app.backups.iter().take(12) {
+@@ -505,8 +505,8 @@ pub fn page(ui: &mut Ui, app: &mut App, p: &Palette) {
+                 ),
+             );
+             if ui
+-                .button("Restore")
+-                .on_hover_text(format!("Restore {}", b.name))
++                .button("恢复")
++                .on_hover_text(format!("恢复 {}", b.name))
+                 .clicked()
+             {
+                 restore = Some(b.path.clone());
+@@ -521,7 +521,7 @@ pub fn page(ui: &mut Ui, app: &mut App, p: &Palette) {
+     w::muted(
+         ui,
+         p,
+-        "Where LARP versions are looked up, tried in order. Only https:// addresses are used and every download must match its published SHA-256.",
++        "查找 LARP 版本的地址，按顺序尝试。仅使用 https:// 地址，且每个下载都必须与公布的 SHA-256 匹配。",
+     );
+     ui.add_space(8.0);
+     let mut remove = None;
+@@ -529,8 +529,8 @@ pub fn page(ui: &mut Ui, app: &mut App, p: &Palette) {
+         ui.horizontal_wrapped(|ui| {
+             ui.label(s);
+             if app.cfg.sources.len() > 1
+-                && w::text_button(ui, "Remove")
+-                    .on_hover_text(format!("Remove {s}"))
++                && w::text_button(ui, "移除")
++                    .on_hover_text(format!("移除 {s}"))
+                     .clicked()
+             {
+                 remove = Some(i);
+@@ -541,14 +541,14 @@ pub fn page(ui: &mut Ui, app: &mut App, p: &Palette) {
+         app.cfg.sources.remove(i);
+         app.save_cfg();
+     }
+-    w::field(ui, p, "Add a source", "", "", "", |ui, label| {
++    w::field(ui, p, "添加来源", "", "", "", |ui, label| {
+         ui.horizontal_wrapped(|ui| {
+             ui.add(
+                 w::edit(&mut app.source_input, CONTROL_WIDTH)
+                     .hint_text("https://host/owner/repository"),
+             )
+             .labelled_by(label);
+-            if ui.button("Add").clicked() {
++            if ui.button("添加").clicked() {
+                 match crate::core::releases::Source::parse(&app.source_input, &app.net) {
+                     Ok(src) => {
+                         app.cfg.sources.push(src.url);
+@@ -563,8 +563,8 @@ pub fn page(ui: &mut Ui, app: &mut App, p: &Palette) {
+     if switch_row(
+         ui,
+         p,
+-        "Show pre-release versions",
+-        "Release candidates appear in Versions.",
++        "显示预发布版本",
++        "版本页面中会显示候选发布版。",
+         &mut app.cfg.show_prereleases,
+     ) {
+         app.save_cfg();
+@@ -574,8 +574,8 @@ pub fn page(ui: &mut Ui, app: &mut App, p: &Palette) {
+     if switch_row(
+         ui,
+         p,
+-        "Show that I am playing in Discord",
+-        "Off unless you turn it on.",
++        "在 Discord 中显示我正在游玩",
++        "默认关闭，除非你手动开启。",
+         &mut app.cfg.discord_presence,
+     ) {
+         app.save_cfg();
+@@ -585,16 +585,16 @@ pub fn page(ui: &mut Ui, app: &mut App, p: &Palette) {
+         save |= text_row(
+             ui,
+             p,
+-            "Discord application ID",
+-            "The application the activity is shown under.",
+-            "digits",
++            "Discord 应用 ID",
++            "动态状态显示在其名下的应用。",
++            "数字",
+             &mut app.cfg.discord_client_id,
+         );
+         save |= switch_row(
+             ui,
+             p,
+-            "Include the game's title",
+-            "Read from your game folder.",
++            "包含游戏标题",
++            "读取自你的游戏文件夹。",
+             &mut app.cfg.discord_show_title,
+         );
+     });
+@@ -603,16 +603,16 @@ pub fn page(ui: &mut Ui, app: &mut App, p: &Palette) {
+     save |= text_row(
+         ui,
+         p,
+-        "Update check address",
+-        "The launcher only tells you when a newer version exists; it never downloads or replaces itself. Empty: nothing is checked.",
+-        "https://… (empty: off)",
++        "更新检查地址",
++        "启动器只会在有新版本时提示，从不下载或替换自身。留空则不检查。",
++        "https://…（留空则关闭）",
+         &mut app.cfg.update_url,
+     );
+     save |= text_row(
+         ui,
+         p,
+-        "Fluxer invite link",
+-        "Empty: the Join Fluxer button is hidden.",
++        "Fluxer 邀请链接",
++        "留空则隐藏“加入 Fluxer”按钮。",
+         "https://…",
+         &mut app.cfg.fluxer_invite,
+     );
+diff --git a/apps/launcher/src/ui/widgets.rs b/apps/launcher/src/ui/widgets.rs
+index fc36a0d..75c3923 100644
+--- a/apps/launcher/src/ui/widgets.rs
++++ b/apps/launcher/src/ui/widgets.rs
+@@ -164,8 +164,8 @@ pub enum WindowButton {
+ /// pointer, red for close.
+ pub fn window_button(ui: &mut Ui, p: &Palette, which: WindowButton) -> Response {
+     let name = match which {
+-        WindowButton::Minimise => "Minimise",
+-        WindowButton::Close => "Close",
++        WindowButton::Minimise => "最小化",
++        WindowButton::Close => "关闭",
+     };
+     let (rect, resp) = ui.allocate_exact_size(Vec2::new(44.0, 32.0), Sense::click());
+     let enabled = ui.is_enabled();
+@@ -740,7 +740,7 @@ pub fn resize_grip(ui: &mut Ui, p: &Palette) -> Response {
+             Stroke::new(1.5_f32, p.text_muted),
+         );
+     }
+-    resp.on_hover_text("Drag to resize the window")
++    resp.on_hover_text("拖动以调整窗口大小")
+ }
+ 
+ /// A vertical scroll area whose content is not itself a Tab stop: it scrolls by wheel,
