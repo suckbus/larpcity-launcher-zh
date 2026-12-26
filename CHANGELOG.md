@@ -1,5 +1,10 @@
 # Changelog
 
+## 附件命名调整（2026-12-27）
+
+- Release 的 exe 附件统一改名为 `larpcity-launcher.exe`（与目标文件名一致，下载后直接覆盖 `Larp\larpcity-launcher.exe` 即可，无需改名）：`v1.4-rc.4-zh`、`v1.4-rc.3-zh` 均已上传同名附件，内容与各自原附件逐字节相同。
+- README 顶部新增作者 B 站：<https://space.bilibili.com/192426856>。
+
 ## v1.4-rc.4-zh (2026-12-27)
 
 跟进官方 LarpCity **v1.4-rc.4**（[Test]，相对 rc.3 合并 379 个 PR；启动器 31,478 行 / 63 文件 +18,081/−535）。官方启动器仍无语言选项，本次从上游 tag `v1.4-rc.4`（`794fb7151d`）源码重新汉化编译。
