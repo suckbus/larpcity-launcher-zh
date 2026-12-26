@@ -6,7 +6,7 @@
 >
 > 说明：游戏本体 **F9 性能面板 / F10 设置菜单 / 顶部通知** 的中文是官方引擎自带的（`locales/*.json`）：游戏内 **F10 → 显示语言（language）→ 简体中文**，或用 **F10 → 游戏语言（game language）** 单独设游戏文本/字幕；也可在 `Larp\user.env` 写 `LARP_LANGUAGE=zh-CN`。本仓库只汉化**启动器**这一层。
 
-> 作者 B 站： https://space.bilibili.com/192426856
+> 作者 B 站：[DDBirds](https://space.bilibili.com/192426856)
 
 ## 版本对照
 

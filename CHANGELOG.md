@@ -2,7 +2,7 @@
 
 ## 文档与署名调整（2026-12-27）
 
-- README 作者 B 站行统一为纯链接写法：`> 作者 B 站： https://space.bilibili.com/192426856`。
+- README 作者 B 站行统一为 Markdown 链接写法：`> 作者 B 站：[DDBirds](https://space.bilibili.com/192426856)`。
 - 文档只保留上游项目名称：移除 README、`THIRD_PARTY_NOTICES.md` 与两份 `NOTES.md` 中的上游仓库 / 发布页链接，构建命令的 clone 地址改为占位符。
 - README「致谢与许可」、`THIRD_PARTY_NOTICES.md` 与 Release 说明补充对 LarpCity 项目及贡献者（含 Hi_Voltag3、owsware、字体作者）的致谢。
 - 修正 `v1.4-rc.4/NOTES.md` 中源码包名与实际附件名不一致的问题（`larpcity-launcher-zh-src-v1.4-rc.4.zip`）。
