@@ -15,7 +15,7 @@
 | **v1.4-rc.4** | `larpcity-launcher` 0.1.0（相对 rc.3 合并 379 个 PR；新增推荐设置与还原、小型显卡配置、存档导入、双 PC 存档同步、游戏文件检查、旧着色器缓存复制、四步引导（含全屏/窗口）、游戏运行时最小化、新文件夹版本切换、F10 协同设置等） | [`v1.4-rc.4/larpcity-launcher-zh-v1.4-rc.4.patch`](v1.4-rc.4/larpcity-launcher-zh-v1.4-rc.4.patch) · 52 文件 +1254/−1221，另加字体、推荐说明与授权文件 | [v1.4-rc.4/NOTES.md](v1.4-rc.4/NOTES.md) | Release 附件 `larpcity-launcher.exe` · 11,074,560 B · SHA-256 `2ae5e97b…3dfa` |
 | **v1.4-rc.3**（zh.2 修复版） | `larpcity-launcher` 0.1.0（首个官方启动器：首次引导 3 步、主页、模组、成就、设置 36 项、控制台、版本、关于） | [`v1.4-rc.3/larpcity-launcher-zh-v1.4-rc.3.patch`](v1.4-rc.3/larpcity-launcher-zh-v1.4-rc.3.patch) · 31 文件 +842/−809，另加字体与授权文件 | [v1.4-rc.3/NOTES.md](v1.4-rc.3/NOTES.md) | Release 附件 `larpcity-launcher.exe` · 10,520,576 B · SHA-256 `eb36e69e…5fb813` |
 
-补丁分别针对上游对应 tag 源码树（rc.4 `794fb7151d`，rc.3 `5b93652c7`）。完整可编译源码在 [`v1.4-rc.4/src/`](v1.4-rc.4/src) 与 [`v1.4-rc.3/src/`](v1.4-rc.3/src)。各 Release 的 exe 附件统一命名为 `larpcity-launcher.exe`，下载后可直接覆盖 `Larp\larpcity-launcher.exe`，无需改名（历史遗留的带版本后缀 exe 附件为同一构建的重复文件，忽略即可）。
+补丁分别针对上游对应 tag 源码树（rc.4 `794fb7151d`，rc.3 `5b93652c7`）。完整可编译源码在 [`v1.4-rc.4/src/`](v1.4-rc.4/src) 与 [`v1.4-rc.3/src/`](v1.4-rc.3/src)。各 Release 的 exe 附件统一命名为 `larpcity-launcher.exe`，下载后可直接覆盖 `Larp\larpcity-launcher.exe`，无需改名。
 
 > **rc.3 重要修复（zh.2）**：初版 zh.1 把设置表里作为配置**取值**的英文（`off` / `on` / `windowed` / `performance` / `classic` / `small` / `default`）误当文案翻译，写回 `user.env` / `options.ini` / `controls.ini` 的值会变成中文而导致设置不生效。zh.2 已从上游原版重建 `settings_schema.rs`，只翻显示字段，取值保持英文原值（53 组取值逐项比对一致）。**rc.3 用户请换用 zh.2 修复版**（对应 Release 的 `larpcity-launcher.exe` 附件，SHA-256 `eb36e69e…5fb813`）；rc.4 从源头采用同一做法。
 

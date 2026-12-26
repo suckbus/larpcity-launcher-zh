@@ -2,7 +2,7 @@
 
 ## 附件命名调整（2026-12-27）
 
-- Release 的 exe 附件统一改名为 `larpcity-launcher.exe`（与目标文件名一致，下载后直接覆盖 `Larp\larpcity-launcher.exe` 即可，无需改名）：`v1.4-rc.4-zh`、`v1.4-rc.3-zh` 均已上传同名附件，内容与各自原附件逐字节相同。
+- Release 的 exe 附件统一为 `larpcity-launcher.exe`（与目标文件名一致，下载后直接覆盖 `Larp\larpcity-launcher.exe` 即可，无需改名）：`v1.4-rc.4-zh`、`v1.4-rc.3-zh` 每个 Release 现只保留 `larpcity-launcher.exe` 与源码 zip 两个附件；旧的带版本后缀附件、rc.3 的 zh.1 缺陷版 exe 与旧源码包已删除。
 - README 顶部新增作者 B 站：<https://space.bilibili.com/192426856>。
 
 ## v1.4-rc.4-zh (2026-12-27)
