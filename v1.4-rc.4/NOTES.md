@@ -4,7 +4,7 @@
 
 | 项目 | 值 |
 |---|---|
-| 项目 | LarpCity / LARP — <https://git.larpcity.xyz/larpcity/larp> |
+| 项目 | LarpCity / LARP |
 | 标签 | `v1.4-rc.4`（2026-12-25 发布，[Test] 预发布测试版） |
 | 提交 | `794fb7151d08cc192cee9cf484ca7f388ecf7731` |
 | 启动器 | `apps/launcher`（独立 crate `larpcity-launcher` 0.1.0，`edition 2024`，`rust-version 1.98`） |
@@ -65,7 +65,7 @@ cargo build --release      # 通过
 
 界面巡检：`--demo <空目录> --screenshots <输出目录>` 渲染 28 个画面/尺寸/缩放 × 深/浅两套共 **56 张 PNG**（新增引导第 3 步“窗口/全屏”、存档同步关闭/已同步/冲突选择等），逐张核对：中文无缺字方块、无截断遮挡、深浅色与 1024×640 / 150% 缩放正常；存档同步选择对话框与消息提示均已中文。`--screenshots` 演示夹具里游戏打印的英文（示例游戏标题、演示脚本输出）保留原样，不属于启动器界面文案。
 
-独立源码包：`larpcity-launcher-zh-src.zip`（3,506,634 B，SHA-256 `a5740ccb9586955b1d542ce180b24b59e04f520f6532f1c68a4f36e374d4eb27`）内含精简 workspace（`apps/launcher` + `crates/larp-archives` + `crates/larp-recommend` + 精简 `Cargo.toml`），已在干净 target 目录下 `cargo build --release` 通过，产物与发布 exe 同尺寸。
+独立源码包：`larpcity-launcher-zh-src-v1.4-rc.4.zip`（3,506,634 B，SHA-256 `a5740ccb9586955b1d542ce180b24b59e04f520f6532f1c68a4f36e374d4eb27`）内含精简 workspace（`apps/launcher` + `crates/larp-archives` + `crates/larp-recommend` + 精简 `Cargo.toml`），已在干净 target 目录下 `cargo build --release` 通过，产物与发布 exe 同尺寸。
 
 **未验证**：真实存档/真实游戏目录下的安装、更新、回退、存档同步、文件检查与推荐设置应用全流程（界面巡检在 `--demo` 沙箱完成）；上游 `cargo test` 断言英文文案，汉化后这些文案断言不再适用（未逐条适配）。
 
@@ -74,3 +74,4 @@ cargo build --release      # 通过
 - 上游启动器源码：GPL-3.0-or-later；本汉化修改同样 GPL-3.0-or-later。
 - Noto Sans SC、Inter：SIL Open Font License 1.1。
 - `assets/locales-zh.json` 中 16 条来自上游 `locales/zh-CN.json`（GPL-3.0-or-later），其余 23 条为本汉化翻译。
+- 致谢：LarpCity 项目及贡献者；Hi_Voltag3（launcher 设计）；owsware（外观、徽标与字标）。

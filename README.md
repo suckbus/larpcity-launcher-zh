@@ -1,12 +1,12 @@
 # LarpCity 启动器汉化（larpcity-launcher.exe）
 
-给 [LarpCity](https://git.larpcity.xyz/larpcity/larp) 官方桌面启动器 `larpcity-launcher.exe`（Rust + egui，自 **v1.4-rc.3** 随包发布）做的简体中文汉化补丁、源码与预编译 exe。
+给 LarpCity 官方桌面启动器 `larpcity-launcher.exe`（Rust + egui，自 **v1.4-rc.3** 随包发布）做的简体中文汉化补丁、源码与预编译 exe。
 
 > **非官方汉化。** 与 LarpCity 作者及上游项目无关，不是官方发行版，也不包含任何游戏文件。问题请提到本仓库的 Issues，不要去上游反馈。
 >
 > 说明：游戏本体 **F9 性能面板 / F10 设置菜单 / 顶部通知** 的中文是官方引擎自带的（`locales/*.json`）：游戏内 **F10 → 显示语言（language）→ 简体中文**，或用 **F10 → 游戏语言（game language）** 单独设游戏文本/字幕；也可在 `Larp\user.env` 写 `LARP_LANGUAGE=zh-CN`。本仓库只汉化**启动器**这一层。
 
-> 作者 B 站：[DDBirds](https://space.bilibili.com/192426856)
+> 作者 B 站： https://space.bilibili.com/192426856
 
 ## 版本对照
 
@@ -18,8 +18,6 @@
 补丁分别针对上游对应 tag 源码树（rc.4 `794fb7151d`，rc.3 `5b93652c7`）。完整可编译源码在 [`v1.4-rc.4/src/`](v1.4-rc.4/src) 与 [`v1.4-rc.3/src/`](v1.4-rc.3/src)。各 Release 的 exe 附件统一命名为 `larpcity-launcher.exe`，下载后可直接覆盖 `Larp\larpcity-launcher.exe`，无需改名。
 
 > **rc.3 重要修复（zh.2）**：初版 zh.1 把设置表里作为配置**取值**的英文（`off` / `on` / `windowed` / `performance` / `classic` / `small` / `default`）误当文案翻译，写回 `user.env` / `options.ini` / `controls.ini` 的值会变成中文而导致设置不生效。zh.2 已从上游原版重建 `settings_schema.rs`，只翻显示字段，取值保持英文原值（53 组取值逐项比对一致）。**rc.3 用户请换用 zh.2 修复版**（对应 Release 的 `larpcity-launcher.exe` 附件，SHA-256 `eb36e69e…5fb813`）；rc.4 从源头采用同一做法。
-
-上游发布页：<https://git.larpcity.xyz/larpcity/larp/releases/tag/v1.4-rc.4> · <https://git.larpcity.xyz/larpcity/larp/releases/tag/v1.4-rc.3>
 
 ## 预览（v1.4-rc.4）
 
@@ -66,10 +64,13 @@ v1.4-rc.3 的样张见 [`v1.4-rc.3/preview/`](v1.4-rc.3/preview/)。样张由汉
 
 ## 构建方法（从源码复现）
 
-**方式 1：补丁 + 上游仓库**（需要完整仓库以解析新依赖 `crates/larp-archives`、`crates/larp-recommend`）
+> 本仓库不提供上游仓库链接，请通过上游官方渠道获取对应 tag（`v1.4-rc.4`）源码树。
+
+**方式 1：补丁 + 上游源码**（需要完整上游源码树以解析新依赖 `crates/larp-archives`、`crates/larp-recommend`）
 
 ```bash
-git clone --depth 1 --branch v1.4-rc.4 https://git.larpcity.xyz/larpcity/larp.git larp-src
+# 将 <LarpCity 源码仓库地址> 替换为你自备的上游源码仓库地址
+git clone --depth 1 --branch v1.4-rc.4 <LarpCity 源码仓库地址> larp-src
 cd larp-src
 git apply ../v1.4-rc.4/larpcity-launcher-zh-v1.4-rc.4.patch
 # 新文件（字体 / 授权 / 推荐说明）从本仓库 v1.4-rc.4/src 复制：
@@ -94,6 +95,7 @@ cargo build --release     # Rust 1.98.1 x86_64-pc-windows-msvc；profile 为上�
 
 ## 致谢与许可
 
-- 启动器：LarpCity 项目（`apps/launcher`，GPL-3.0-or-later）。后端沿用 Hi_Voltag3 的 launcher 设计；外观、徽标与字标由 owsware 制作。
+- **致谢**：感谢 LarpCity 项目及贡献者开源的官方启动器；启动器后端沿用 Hi_Voltag3 的 launcher 设计，外观、徽标与字标由 owsware 制作。
+- 启动器：LarpCity 项目（`apps/launcher`，GPL-3.0-or-later）。
 - 字体：Inter（The Inter Project Authors，SIL OFL 1.1）；Noto Sans SC（Google / Adobe，SIL OFL 1.1）。
 - 本仓库汉化修改同样以 **GPL-3.0-or-later** 发布，见 [LICENSE](LICENSE) 与 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。

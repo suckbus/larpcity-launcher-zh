@@ -4,7 +4,7 @@
 
 ## LarpCity / LARP
 
-- 项目：LarpCity（LARP），<https://git.larpcity.xyz/larpcity/larp>
+- 项目：LarpCity（LARP）
 - 源码基线：标签 `v1.4-rc.3`（`5b93652c714aeb6d8fda39e1b26be3501d85e054`）与 `v1.4-rc.4`（`794fb7151d08cc192cee9cf484ca7f388ecf7731`）
 - 许可：GPL-3.0-or-later（全文见仓库根目录 `LICENSE`）
 - 启动器说明（上游 `apps/launcher/README.md`）：后端沿用 Hi_Voltag3 的 launcher 设计；外观、徽标与字标由 owsware 制作。
@@ -21,3 +21,8 @@
 - 本仓库与 LarpCity 项目及其贡献者无关，不代表官方立场。
 - 本仓库不包含任何游戏文件；启动器显示的游戏名称、图标与图片均读取自用户自己的游戏目录。
 - 预编译 `larpcity-launcher.exe` 为本地自编译的未签名 release 构建，未使用上游的签名或发布基础设施。
+
+## 致谢 / Acknowledgements
+
+- 感谢 LarpCity 项目及其贡献者开源的官方启动器（`apps/launcher`）；启动器说明（上游 `apps/launcher/README.md`）注明后端沿用 Hi_Voltag3 的 launcher 设计，外观、徽标与字标由 owsware 制作。
+- 感谢 Inter（The Inter Project Authors，SIL OFL 1.1）与 Noto Sans SC（Google / Adobe，SIL OFL 1.1）字体作者。

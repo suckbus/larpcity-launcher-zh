@@ -4,7 +4,7 @@
 
 | 项目 | 值 |
 |---|---|
-| 项目 | LarpCity / LARP — <https://git.larpcity.xyz/larpcity/larp> |
+| 项目 | LarpCity / LARP |
 | 标签 | `v1.4-rc.3` |
 | 提交 | `5b93652c714aeb6d8fda39e1b26be3501d85e054` |
 | 启动器 | `apps/launcher`（独立 crate `larpcity-launcher` 0.1.0，`edition 2024`，`rust-version 1.98`） |
@@ -59,6 +59,7 @@ cargo build --release      # 通过，产物 10,520,576 B
 - 本汉化修改：GPL-3.0-or-later（与上游一致）。
 - Noto Sans SC：SIL OFL 1.1。
 - Inter（上游自带）：SIL OFL 1.1。
+- 致谢：LarpCity 项目及贡献者；Hi_Voltag3（launcher 设计）；owsware（外观、徽标与字标）。
 
 ## zh.2 修复（2026-12-27，建议所有 rc.3 用户更新）
 
