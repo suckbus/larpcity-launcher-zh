@@ -47,7 +47,7 @@ cargo build --release      # 通过，产物 10,520,576 B
 产物 `target/release/larpcity-launcher.exe`：
 
 - 大小 10,520,576 B（官方原版 6,064,128 B；差值约 4.46 MB 为两份 Noto Sans SC 子集字体）
-- SHA-256 `28051ba3e379126efa23d19f60289e670f1b7f890f60c850eb86807f46638093`
+- SHA-256 `eb36e69e69dfaa6a31b742271d8db44849189a4fad98f499526519f63f5fb813`（zh.2 修复后重建；zh.1 为 `28051ba3e379126efa23d19f60289e670f1b7f890f60c850eb86807f46638093`）
 
 界面巡检：`larpcity-launcher.exe --demo <全新空目录> --screenshots <输出目录>` 在演示沙箱中自动走过 24 个画面/窗口尺寸/150% 缩放（深色 + 浅色各一套，共 48 张 PNG），已逐张核对：中文无缺字方块、无截断遮挡、深浅色对比正常、1024×640 与 150% 布局正常、Ctrl+K 搜索可用中文结果显示。注意 `--demo` 生成的演示控制台里，模拟游戏本身打印的英文（`LarpCity demo build - this is a stand-in...`）是上游演示脚本输出，不属于启动器界面文案。
 
@@ -59,3 +59,12 @@ cargo build --release      # 通过，产物 10,520,576 B
 - 本汉化修改：GPL-3.0-or-later（与上游一致）。
 - Noto Sans SC：SIL OFL 1.1。
 - Inter（上游自带）：SIL OFL 1.1。
+
+## zh.2 修复（2026-12-27，建议所有 rc.3 用户更新）
+
+初版 zh.1 的词典把 `core/settings_schema.rs` 中作为配置**取值**的英文单词（`off` / `on` / `windowed` / `performance` / `classic` / `small` / `default`）也当作显示文案替换成了中文，导致：
+
+- 设置页写回 `user.env` / `options.ini` / `controls.ini` 的取值会变成中文（如 `LARP_DISPLAY_MODE=窗口化`、`frame_rate...`、`profile=经典 PC`、`LARP_CRASH_DUMP=小型`、`LARP_REFLEX=开启`、`LARP_UPSCALER=关闭`、`LARP_FRAME_GENERATION=关闭`、`stream_budget=default（默认）` 校验失效）；
+- LARP 不认这些值，表现为对应设置不生效或回退。
+
+zh.2 已从上游原版 `settings_schema.rs` 重新生成，只翻译显示字段：官方 53 组 `("value","label")` 第一项（取值）完全一致，`v == "default"` 等判断保持英文原文。界面显示与 zh.1 相同。修复后 exe 10,520,576 B，SHA-256 `eb36e69e69dfaa6a31b742271d8db44849189a4fad98f499526519f63f5fb813`；v1.4-rc.4-zh 起已从源头避免该问题。

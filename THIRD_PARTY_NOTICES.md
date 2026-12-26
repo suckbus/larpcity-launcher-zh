@@ -5,7 +5,7 @@
 ## LarpCity / LARP
 
 - 项目：LarpCity（LARP），<https://git.larpcity.xyz/larpcity/larp>
-- 源码基线：标签 `v1.4-rc.3`，提交 `5b93652c714aeb6d8fda39e1b26be3501d85e054`
+- 源码基线：标签 `v1.4-rc.3`（`5b93652c714aeb6d8fda39e1b26be3501d85e054`）与 `v1.4-rc.4`（`794fb7151d08cc192cee9cf484ca7f388ecf7731`）
 - 许可：GPL-3.0-or-later（全文见仓库根目录 `LICENSE`）
 - 启动器说明（上游 `apps/launcher/README.md`）：后端沿用 Hi_Voltag3 的 launcher 设计；外观、徽标与字标由 owsware 制作。
 - 本仓库保留了上游的启动器源代码、构建配置与图片资源（`badge-256.png`、`mark-128.png`、`wordmark-mono.png`、`wordmark-pink.png`），未作修改；汉化修改仅限界面文案、内置模组目录文案与字体配置。
@@ -13,6 +13,7 @@
 ## 字体
 
 - **Inter**（`Inter-Regular.ttf`、`Inter-SemiBold.ttf`、`Inter-Bold.ttf`，上游自带）：The Inter Project Authors，SIL Open Font License 1.1（见 `v1.4-rc.3/src/assets/fonts/OFL.txt`）。
+- **推荐设置说明**（`v1.4-rc.4/src/assets/locales-zh.json`）：39 条 `recommend.*` 文本中 16 条来自上游 `locales/zh-CN.json`（GPL-3.0-or-later），其余 23 条为本汉化翻译。
 - **Noto Sans SC**（`NotoSansSC-Regular.ttf`、`NotoSansSC-Bold.ttf`，本仓库新增子集）：© 2014-2021 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'；SIL Open Font License 1.1（见 `v1.4-rc.3/src/assets/fonts/OFL-NotoSansSC.txt`）。由系统自带可变字体 `NotoSansSC-VF.ttf` 在 wght=400 / 700 实例化并裁剪字符集得到，未修改字形轮廓。
 
 ## 声明

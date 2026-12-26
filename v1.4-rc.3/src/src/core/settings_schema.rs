@@ -132,7 +132,7 @@ fn resolution(v: &str) -> bool {
             .is_some_and(|(w, h)| number_in(w, 320, 16_384) && number_in(h, 200, 16_384))
 }
 fn stream_budget(v: &str) -> bool {
-    v == "default（默认）" || number_in(v, 1, 9_999_999)
+    v == "default" || number_in(v, 1, 9_999_999)
 }
 fn nits(v: &str) -> bool {
     number_in(v, 80, 10_000)
@@ -207,10 +207,10 @@ pub const SETTINGS: &[Setting] = &[
         GROUP_DISPLAY,
         Target::Env,
         Kind::Choice(&[
-            ("窗口化", "窗口化"),
+            ("windowed", "窗口化"),
             ("borderless", "无边框全屏"),
         ]),
-        "窗口化",
+        "windowed",
         "无边框模式铺满显示器且没有边框。游玩时按 Alt+Enter 切换。",
     ),
     s(
@@ -219,7 +219,7 @@ pub const SETTINGS: &[Setting] = &[
         GROUP_DISPLAY,
         Target::Env,
         Kind::Choice(ON_OFF),
-        "关闭",
+        "off",
         "需要在 Windows 中开启 HDR。",
     ),
     s(
@@ -255,7 +255,7 @@ pub const SETTINGS: &[Setting] = &[
             ("dlss", "NVIDIA DLSS"),
             ("fsr", "AMD FSR"),
             ("dittosr", "DittoSR"),
-            ("关闭", "关闭（使用游戏自身设置）"),
+            ("off", "关闭（使用游戏自身设置）"),
         ]),
         "可用时使用 DLSS，否则使用 FSR",
         "游戏超分辨率请求所调用的实现。游玩时也可在 F10 菜单中更改。",
@@ -270,10 +270,10 @@ pub const SETTINGS: &[Setting] = &[
             ("ultra quality", "超高质量"),
             ("quality", "质量"),
             ("balanced", "均衡"),
-            ("性能", "性能"),
+            ("performance", "性能"),
             ("ultra performance", "超高性能"),
         ]),
-        "性能",
+        "performance",
         "超分辨率工作时的渲染尺寸。质量越高，帧率越低。",
     ),
     s(
@@ -281,8 +281,8 @@ pub const SETTINGS: &[Setting] = &[
         "帧生成",
         GROUP_UPSCALING,
         Target::Env,
-        Kind::Choice(&[("关闭", "关"), ("2x", "2x"), ("3x", "3x"), ("4x", "4x")]),
-        "关闭",
+        Kind::Choice(&[("off", "关"), ("2x", "2x"), ("3x", "3x"), ("4x", "4x")]),
+        "off",
         "在游戏帧之间生成的画面。需要支持该功能的超分辨率。",
     ),
     s(
@@ -316,8 +316,8 @@ pub const SETTINGS: &[Setting] = &[
         "NVIDIA Reflex",
         GROUP_UPSCALING,
         Target::Env,
-        Kind::Choice(&[("开启", "开"), ("boost", "开启 + 加速"), ("关闭", "关")]),
-        "开启",
+        Kind::Choice(&[("on", "开"), ("boost", "开启 + 加速"), ("off", "关")]),
+        "on",
         "低延迟模式。“加速”还会让显卡保持最高频率。",
     ),
     s(
@@ -326,7 +326,7 @@ pub const SETTINGS: &[Setting] = &[
         GROUP_UPSCALING,
         Target::Env,
         Kind::Choice(ON_OFF),
-        "关闭",
+        "off",
         "LARP 内置的解锁器，可在支持的 NVIDIA 显卡上启用 2 倍到 6 倍帧生成。",
     ),
     s(
@@ -338,7 +338,7 @@ pub const SETTINGS: &[Setting] = &[
             hint: "default，或按 MB 填写的数值（如 2000）",
             validate: stream_budget,
         },
-        "default（默认）",
+        "default",
         "游戏可用于流式纹理和几何体的显存。显卡显存占满时请调低。",
     ),
     x(s(
@@ -347,7 +347,7 @@ pub const SETTINGS: &[Setting] = &[
         GROUP_PERFORMANCE,
         Target::Env,
         Kind::Choice(ON_OFF),
-        "关闭",
+        "off",
         "请求 Windows 保持游戏的显存常驻。仅在包含此功能的构建中生效。",
     )),
     s(
@@ -423,7 +423,7 @@ pub const SETTINGS: &[Setting] = &[
         GROUP_INPUT,
         Target::Env,
         Kind::Choice(ON_OFF),
-        "关闭",
+        "off",
         "上下反转鼠标视角。",
     ),
     s(
@@ -441,7 +441,7 @@ pub const SETTINGS: &[Setting] = &[
         GROUP_MODS,
         Target::Env,
         Kind::Choice(&[("1", "开（不加载模组）"), ("0", "关")]),
-        "关闭",
+        "off",
         "跳过模组文件夹中的所有 .dll 和 .asi，且不重命名任何文件。",
     ),
     s(
@@ -450,7 +450,7 @@ pub const SETTINGS: &[Setting] = &[
         GROUP_MODS,
         Target::Env,
         Kind::Choice(ON_OFF),
-        "关闭",
+        "off",
         "不加载模组、不启用帧生成、窗口化运行。用于排查启动失败的原因。",
     ),
     s(
@@ -458,8 +458,8 @@ pub const SETTINGS: &[Setting] = &[
         "崩溃转储",
         GROUP_DIAGNOSTICS,
         Target::Env,
-        Kind::Choice(&[("小型", "小型"), ("full", "完整（较大）"), ("0", "关")]),
-        "小型",
+        Kind::Choice(&[("small", "小型"), ("full", "完整（较大）"), ("0", "关")]),
+        "small",
         "游戏崩溃时 LARP 在 crashes.log 旁写入的内容。",
     ),
     s(
@@ -468,7 +468,7 @@ pub const SETTINGS: &[Setting] = &[
         GROUP_DIAGNOSTICS,
         Target::Env,
         Kind::Choice(ON_OFF),
-        "关闭",
+        "off",
         "显卡设备丢失时记录每个命令列表停在哪条命令。会略微降低性能。",
     ),
     s(
@@ -489,7 +489,7 @@ pub const SETTINGS: &[Setting] = &[
         GROUP_DIAGNOSTICS,
         Target::Env,
         Kind::Choice(ON_OFF),
-        "关闭",
+        "off",
         "在每 5 秒的帧报告中加入每帧的间隔。",
     ),
     s(
@@ -498,11 +498,11 @@ pub const SETTINGS: &[Setting] = &[
         GROUP_CONTROLS,
         Target::Controls,
         Kind::Choice(&[
-            ("经典 PC", "经典 PC"),
+            ("classic", "经典 PC"),
             ("modern", "现代 PC"),
             ("custom", "自定义（你自己的按键绑定）"),
         ]),
-        "经典 PC",
+        "classic",
         "等同于游戏内 F10 → 操控中的选项。具体按键绑定需在该菜单中编辑。",
     ),
     s(
@@ -532,7 +532,7 @@ pub const SETTINGS: &[Setting] = &[
         GROUP_CONTROLS,
         Target::Controls,
         Kind::Choice(ON_OFF),
-        "关闭",
+        "off",
         "反转武器轮盘和电台轮盘的滚轮方向。",
     ),
     s(
@@ -571,7 +571,7 @@ pub const SETTINGS: &[Setting] = &[
         GROUP_CONTROLS,
         Target::Controls,
         Kind::Choice(ON_OFF),
-        "关闭",
+        "off",
         "在驾驶座中用鼠标控制俯仰和滚转。",
     ),
 ];
@@ -764,7 +764,7 @@ mod tests {
         assert_eq!(f.get("LARP_FRAME_GENERATION").as_deref(), Some("2x"));
         let budget = Setting::by_key("stream_budget").unwrap();
         assert!(
-            budget.accepts("default（默认）")
+            budget.accepts("default")
                 && budget.accepts("2000")
                 && !budget.accepts("0")
                 && !budget.accepts("lots")
