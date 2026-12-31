@@ -1,0 +1,332 @@
+{
+  "about": "由其他玩家制作的模组链接，用于模组页面的“浏览模组”标签。这里只提供链接：启动器不会下载或安装其中任何一个。所有地址均为作者在下列网站上自己的页面。",
+  "hosts": [
+    "github.com"
+  ],
+  "categories": [
+    "脚本钩子与加载器",
+    "体验优化",
+    "画面",
+    "界面与 HUD",
+    "手柄与输入",
+    "性能与诊断",
+    "镜头",
+    "玩法",
+    "音频",
+    "字幕",
+    "修改器与模组菜单"
+  ],
+  "mods": [
+    {
+      "name": "ViceHook",
+      "author": "0x000NULL",
+      "url": "https://github.com/0x000NULL/vicehook",
+      "category": "脚本钩子与加载器",
+      "licence": "MIT",
+      "about": "用于 .asi 和 Lua 插件的脚本钩子与加载器。此处列出的许多模组都需要它。",
+      "note": "其安装程序会询问是否添加模组菜单。普通安装请选择不要：install.bat -Menu None"
+    },
+    {
+      "name": "VISE",
+      "author": "letilav0",
+      "url": "https://github.com/letilav0/VISE",
+      "category": "脚本钩子与加载器",
+      "licence": "MIT",
+      "about": "脚本扩展器：支持 Luau 脚本、C 和 C++ 插件，以及数据与纹理覆盖。",
+      "note": "其安装程序会提供菜单选项：普通安装请在 Install-VISE.cmd 中选择 None。它安装在 larp.exe 旁，因此“不加载任何模组启动”不会将其关闭。"
+    },
+    {
+      "name": "x3GPS",
+      "author": "Alexr03",
+      "url": "https://github.com/Alexr03/x3GPS",
+      "category": "体验优化",
+      "licence": "MIT",
+      "about": "更好的 GPS 导航：道路上的箭头指示和路线规划。"
+    },
+    {
+      "name": "Rotating Quicksave",
+      "author": "JiggsNephron",
+      "url": "https://github.com/JiggsNephron/rotating-quicksave",
+      "category": "体验优化",
+      "licence": "GPL-3.0",
+      "about": "按 F6 快速存档，可选的定时自动存档，以及循环保留的存档历史。",
+      "note": "它会写入存档文件夹：请先备份存档。"
+    },
+    {
+      "name": "NativeQuit",
+      "author": "0xAuro",
+      "url": "https://github.com/0xAuro/NativeQuit",
+      "category": "体验优化",
+      "licence": "GPL-3.0",
+      "needs": "VISE",
+      "about": "在暂停菜单中添加“退出游戏”，并带确认提示。"
+    },
+    {
+      "name": "CompletionistVI",
+      "author": "bigFloofster",
+      "url": "https://github.com/bigFloofster/completionistVI",
+      "category": "体验优化",
+      "licence": "MIT",
+      "needs": "VISE",
+      "about": "游戏内完成度菜单：还差什么、在哪里，以及路线。"
+    },
+    {
+      "name": "Persistent Cars",
+      "author": "affifuddin-hazam",
+      "url": "https://github.com/affifuddin-hazam/persistent-cars",
+      "category": "体验优化",
+      "licence": "GPL-3.0",
+      "needs": "ViceHook",
+      "about": "保留的车辆会带着改装部件回到你的安全屋。"
+    },
+    {
+      "name": "hdr-larp",
+      "author": "sov87",
+      "url": "https://github.com/sov87/hdr-larp",
+      "category": "画面",
+      "licence": "GPL-3.0",
+      "needs": "ReShade 6.8 或更新版本（需支持插件）",
+      "about": "启用并修复 HDR10 和 scRGB 输出的 ReShade 插件。"
+    },
+    {
+      "name": "No Filter",
+      "author": "keiranross",
+      "url": "https://github.com/keiranross/nofilter",
+      "category": "画面",
+      "licence": "GPL-3.0",
+      "needs": "VISE",
+      "about": "去除屏幕暗角和偏黄绿色调，可分别开关。"
+    },
+    {
+      "name": "VIbrant",
+      "author": "properrrr",
+      "url": "https://github.com/properrrr/VIbrant",
+      "category": "画面",
+      "licence": "GPL-3.0",
+      "needs": "VISE",
+      "about": "警灯闪烁模式、周围环境的光照溢出以及警笛控制。"
+    },
+    {
+      "name": "VI-CopBlips",
+      "author": "IkBrian",
+      "url": "https://github.com/IkBrian/VI-CopBlips",
+      "category": "界面与 HUD",
+      "licence": "MIT",
+      "about": "把小地图上的警察标记加回来。",
+      "note": "它提供两种构建，只安装其中一种即可。"
+    },
+    {
+      "name": "SumoNoir Achievements",
+      "author": "Sumo1433",
+      "url": "https://github.com/Sumo1433/SumoNoir-Achievements",
+      "category": "界面与 HUD",
+      "licence": "MIT（代码）",
+      "about": "游戏内的解锁提示、进度列表和完成清单。"
+    },
+    {
+      "name": "Local Achievements",
+      "author": "Kindeeer",
+      "url": "https://github.com/Kindeeer/local-achievements",
+      "category": "界面与 HUD",
+      "licence": "GPL-3.0",
+      "about": "成就、完成清单，以及带地点照片的地图。"
+    },
+    {
+      "name": "Meritline",
+      "author": "iamdopamine",
+      "url": "https://github.com/iamdopamine/Meritline",
+      "category": "界面与 HUD",
+      "licence": "未声明许可",
+      "about": "成就叠加显示。",
+      "note": "它会从自己的发布页面自动更新。"
+    },
+    {
+      "name": "Side Mission Markers",
+      "author": "Peron4TheWin",
+      "url": "https://github.com/Peron4TheWin/SideMissionMarkers",
+      "category": "界面与 HUD",
+      "licence": "MIT",
+      "needs": "ViceHook",
+      "about": "地图上的支线任务标记及说明卡片。"
+    },
+    {
+      "name": "ImpulseTriggersVI",
+      "author": "okone1995",
+      "url": "https://github.com/okone1995/ImpulseTriggersVI",
+      "category": "手柄与输入",
+      "licence": "GPL-3.0",
+      "about": "为 Xbox 手柄提供刹车、抓地、换挡和碰撞的脉冲扳机触觉反馈。"
+    },
+    {
+      "name": "gVIro Aim",
+      "author": "SixEyedVixen",
+      "url": "https://github.com/SixEyedVixen/gVIro-Aim",
+      "category": "手柄与输入",
+      "licence": "GPL-3.0",
+      "about": "为 DualShock 4、DualSense 及其他体感手柄提供陀螺仪瞄准和倾斜转向。"
+    },
+    {
+      "name": "WheelFFB",
+      "author": "gorys4121",
+      "url": "https://github.com/gorys4121/Larp-FFB-mod",
+      "category": "手柄与输入",
+      "licence": "未声明许可",
+      "about": "方向盘、踏板、H 档换挡、力反馈和驾驶舱视角。"
+    },
+    {
+      "name": "ViceCrash",
+      "author": "PEVsufferer",
+      "url": "https://github.com/PEVsufferer/ViceCrash",
+      "category": "性能与诊断",
+      "licence": "GPL-3.0",
+      "about": "崩溃捕获工具，可指出出错的模组，并附带显卡设备崩溃报告查看器。"
+    },
+    {
+      "name": "ViceMon",
+      "author": "PEVsufferer",
+      "url": "https://github.com/PEVsufferer/ViceMon",
+      "category": "性能与诊断",
+      "licence": "GPL-3.0",
+      "about": "帧时间和显存占用叠加显示，可将基准测试日志导出为 CSV。"
+    },
+    {
+      "name": "fp-drivecam",
+      "author": "reqlay",
+      "url": "https://github.com/reqlay/fp-drivecam",
+      "category": "镜头",
+      "licence": "MIT",
+      "about": "动态第一人称驾驶镜头。"
+    },
+    {
+      "name": "Simple Camera",
+      "author": "crxhvrd",
+      "url": "https://github.com/crxhvrd/simplecameraVI",
+      "category": "镜头",
+      "licence": "MIT",
+      "needs": "ViceHook 或 VISE",
+      "about": "镜头调整：视野范围和偏移。"
+    },
+    {
+      "name": "ViceCam",
+      "author": "PEVsufferer",
+      "url": "https://github.com/PEVsufferer/ViceCam",
+      "category": "镜头",
+      "licence": "GPL-3.0",
+      "about": "自由镜头、保存拍照位置以及脚本化的基准测试路线。"
+    },
+    {
+      "name": "x3Inferno",
+      "author": "Alexr03",
+      "url": "https://github.com/Alexr03/x3Inferno",
+      "category": "玩法",
+      "licence": "MIT",
+      "about": "更真实的飞机坠毁效果。"
+    },
+    {
+      "name": "Help Me!",
+      "author": "keiranross",
+      "url": "https://github.com/keiranross/HelpMe",
+      "category": "玩法",
+      "licence": "GPL-3.0",
+      "needs": "VISE",
+      "about": "用游戏内手机呼叫警察、消防或救护车。"
+    },
+    {
+      "name": "Sorry Officer!",
+      "author": "keiranross",
+      "url": "https://github.com/keiranross/SorryOfficer",
+      "category": "玩法",
+      "licence": "GPL-3.0",
+      "needs": "VISE",
+      "about": "超速或闯红灯时警察会拦停你。"
+    },
+    {
+      "name": "lightbar",
+      "author": "keiranross",
+      "url": "https://github.com/keiranross/lightbar",
+      "category": "玩法",
+      "licence": "GPL-3.0",
+      "needs": "VISE",
+      "about": "警车上的分阶段警灯与警笛。"
+    },
+    {
+      "name": "Real Garages VI",
+      "author": "korpsicle",
+      "url": "https://github.com/korpsicle/real-garages-vi",
+      "category": "玩法",
+      "licence": "MIT",
+      "needs": "VISE 及其 phone-kit 插件",
+      "about": "通过公司系统购买地块和车库。"
+    },
+    {
+      "name": "Fight Club VI",
+      "author": "eyedeuh",
+      "url": "https://github.com/eyedeuh/Fight-Club-VI",
+      "category": "玩法",
+      "licence": "保留所有权利",
+      "needs": "ViceHook",
+      "about": "带冠军腰带的地下拳赛之夜。"
+    },
+    {
+      "name": "Spotify Radio",
+      "author": "alexguale0508",
+      "url": "https://github.com/alexguale0508/LARP-SpotifyRadio",
+      "category": "音频",
+      "licence": "GPL-3.0",
+      "needs": "ViceHook 或 VISE",
+      "about": "将 Spotify、YouTube Music 和本地文件作为游戏内电台播放，支持空间音频。",
+      "note": "它需要通过自己的安装程序安装。"
+    },
+    {
+      "name": "KeepHeadphones",
+      "author": "realdegrees",
+      "url": "https://github.com/realdegrees/KeepHeadphones",
+      "category": "音频",
+      "licence": "MIT",
+      "needs": "VISE",
+      "about": "在带收音机的载具中保持耳机播放。"
+    },
+    {
+      "name": "VolumeTiers",
+      "author": "realdegrees",
+      "url": "https://github.com/realdegrees/VolumeTiers",
+      "category": "音频",
+      "licence": "MIT",
+      "needs": "VISE",
+      "about": "为收音机和耳机提供低、中、高三档音量。"
+    },
+    {
+      "name": "Radio Volume Control",
+      "author": "SpurgtFuglen",
+      "url": "https://github.com/SpurgtFuglen/Radio-Volume-Control",
+      "category": "音频",
+      "licence": "MIT",
+      "about": "车载收音机的音量控制。",
+      "note": "它以 winmm.dll 的形式安装在 larp.exe 旁，同一文件名只能被一个模组使用。"
+    },
+    {
+      "name": "radio-subs",
+      "author": "Kronik19",
+      "url": "https://github.com/Kronik19/radio-subs",
+      "category": "字幕",
+      "licence": "GPL-3.0",
+      "about": "电台访谈节目的字幕。"
+    },
+    {
+      "name": "GameSub Overlay",
+      "author": "jimokulou2-ops",
+      "url": "https://github.com/jimokulou2-ops/gamesub-overlay",
+      "category": "字幕",
+      "licence": "GPL-3.0",
+      "about": "通过匹配游戏音频生成字幕。它是独立程序，不是模组文件。"
+    },
+    {
+      "name": "Kerosene",
+      "author": "ACDevkit",
+      "url": "https://github.com/ACDevkit/Kerosene",
+      "category": "修改器与模组菜单",
+      "licence": "MIT",
+      "about": "修改器和模组菜单，仅限单人游戏使用。"
+    }
+  ]
+}
